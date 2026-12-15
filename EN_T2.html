@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>松山東雲高等学校 推薦入試【英語】大問(二) 対策ドリル（即時解答・解説版）</title>
+<style>
+  :root {
+    --primary: #1e40af;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --accent-light: #f0fdfa;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #cbd5e1;
+    --correct: #15803d;
+    --correct-bg: #dcfce7;
+    --wrong: #b91c1c;
+    --wrong-bg: #fee2e2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    margin: 0;
+    padding: 20px;
+  }
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  header {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: #fff;
+    padding: 24px 28px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.15);
+  }
+  header h1 {
+    margin: 0 0 8px 0;
+    font-size: 1.45rem;
+  }
+  header p {
+    margin: 0;
+    font-size: 0.95rem;
+    opacity: 0.92;
+  }
+  .status-bar {
+    position: sticky;
+    top: 10px;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(6px);
+    border: 1.5px solid var(--primary);
+    border-radius: 10px;
+    padding: 12px 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  }
+  .score-summary {
+    font-weight: bold;
+    font-size: 1.05rem;
+    color: var(--primary);
+  }
+  .score-summary span {
+    display: inline-block;
+    margin-right: 14px;
+  }
+  .btn-reset-top {
+    background: #e2e8f0;
+    color: #334155;
+    border: none;
+    border-radius: 6px;
+    padding: 7px 14px;
+    font-size: 0.88rem;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  .btn-reset-top:hover {
+    background: #cbd5e1;
+  }
+  .point-box {
+    background: var(--accent-light);
+    border-left: 5px solid var(--accent);
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+  }
+  .point-box h2 {
+    margin: 0 0 8px 0;
+    font-size: 1.05rem;
+    color: var(--accent);
+  }
+  .point-box ul {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 0.93rem;
+  }
+  .section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+  }
+  .section-title {
+    font-size: 1.12rem;
+    font-weight: bold;
+    color: var(--primary);
+    border-bottom: 2px solid var(--primary-light);
+    padding-bottom: 8px;
+    margin: 0 0 16px 0;
+  }
+  .q-item {
+    padding: 18px 0;
+    border-bottom: 1px dashed #e2e8f0;
+  }
+  .q-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+  .q-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+  }
+  .q-num {
+    font-weight: bold;
+    color: var(--primary);
+    font-size: 1.05rem;
+  }
+  .q-theme {
+    font-size: 0.82rem;
+    color: var(--muted);
+    margin-left: 8px;
+  }
+  .q-badge {
+    font-size: 0.82rem;
+    font-weight: bold;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: #f1f5f9;
+    color: var(--muted);
+  }
+  .q-badge.ok {
+    background: var(--correct-bg);
+    color: var(--correct);
+  }
+  .q-badge.ng {
+    background: var(--wrong-bg);
+    color: var(--wrong);
+  }
+  .pair-box {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 1.08rem;
+    background: #f1f5f9;
+    padding: 14px 18px;
+    border-radius: 8px;
+    margin: 6px 0 12px 0;
+    line-height: 1.85;
+  }
+  .pair-row {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .pair-label {
+    font-family: "Hiragino Kaku Gothic ProN", sans-serif;
+    font-weight: bold;
+    font-size: 0.85rem;
+    color: var(--primary);
+    min-width: 24px;
+  }
+  .blank-input {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 1.05rem;
+    font-weight: bold;
+    width: 130px;
+    padding: 3px 8px;
+    margin: 0 4px;
+    border: none;
+    border-bottom: 2px solid var(--primary);
+    background: #fff;
+    border-radius: 4px 4px 0 0;
+    text-align: center;
+    color: #0f172a;
+    outline: none;
+    transition: all 0.15s;
+  }
+  .blank-input:focus {
+    background: var(--primary-light);
+    border-bottom-color: #1d4ed8;
+  }
+  .blank-input.is-correct {
+    border-bottom-color: var(--correct);
+    background: var(--correct-bg);
+    color: var(--correct);
+  }
+  .blank-input.is-wrong {
+    border-bottom-color: var(--wrong);
+    background: var(--wrong-bg);
+    color: var(--wrong);
+  }
+  .input-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+  }
+  .btn-check {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 16px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  .btn-check:hover {
+    background: #1d4ed8;
+  }
+  .btn-hint {
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-size: 0.85rem;
+    cursor: pointer;
+  }
+  .btn-hint:hover {
+    background: #e2e8f0;
+  }
+  .hint-text {
+    display: none;
+    font-size: 0.88rem;
+    color: var(--accent);
+    background: var(--accent-light);
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin-top: 6px;
+  }
+  .feedback {
+    display: none;
+    margin-top: 12px;
+    padding: 13px 16px;
+    border-radius: 8px;
+    font-size: 0.94rem;
+    animation: fadeIn 0.2s ease-out;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .feedback.correct {
+    display: block;
+    background: var(--correct-bg);
+    color: var(--correct);
+    border: 1px solid #86efac;
+  }
+  .feedback.wrong {
+    display: block;
+    background: var(--wrong-bg);
+    color: var(--wrong);
+    border: 1px solid #fca5a5;
+  }
+  .controls {
+    display: flex;
+    justify-content: center;
+    margin: 28px 0;
+  }
+  .btn-reset {
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #e2e8f0;
+    color: #334155;
+  }
+  .btn-reset:hover {
+    background: #cbd5e1;
+  }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .status-bar, .controls, .input-actions, .hint-text { display: none !important; }
+    .section { box-shadow: none; border: 1px solid #999; page-break-inside: avoid; }
+    .blank-input { border: none; border-bottom: 1.5px solid #000; background: transparent; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>松山東雲高等学校 推薦入試【英語】大問(二) 対策演習</h1>
+    <p>二文を同じ意味にする空所補充（1語記述）｜入力して「判定する」または Enter キーで即解説！（全12問）</p>
+  </header>
+
+  <div class="status-bar">
+    <div class="score-summary">
+      <span>解答済み：<strong id="answered-count">0</strong> / 12問</span>
+      <span>正解数：<strong id="correct-count">0</strong>問</span>
+    </div>
+    <button type="button" class="btn-reset-top" onclick="resetQuiz()">すべてリセット</button>
+  </div>
+
+  <div class="point-box">
+    <h2>大問(二) 出題傾向と攻略の3大ポイント</h2>
+    <ul>
+      <li><strong>出題形式：</strong>上の文と下の文がほぼ同じ意味になるように、下の文の（　）に<strong>適当な1語</strong>を補う記述問題です（本番は4〜5問出題）。</li>
+      <li><strong>頻出の書き換えパターン：</strong>
+        ① <code>too 〜 to ...</code> ⇔ <code>not ... enough to 〜</code>（令和8年度出題）<br>
+        ② 間接疑問文 <code>where S lives</code> ⇔ 名詞1語 <code>address</code>（令和8年度出題）<br>
+        ③ 現在完了進行形・継続 <code>started 〜 ago and is still ...ing</code> ⇔ <code>has been ...ing</code>（令和8年度出題）<br>
+        ④ 形式主語 <code>It is 〜 to ...</code> ⇔ 動名詞主語 <code>...ing is 〜</code>、その他 <code>show O1 O2</code> ⇔ <code>show O2 to O1</code>、受動態・比較・不定詞の書き換えなど。
+      </li>
+      <li><strong>スペル・語形ミスに注意：</strong>文頭の1語なら大文字で始めること、動詞の原形・過去分詞・<code>-ing</code>形（<code>t</code> を重ねる <code>getting</code> など）を正確に書くことが得点源になります。</li>
+    </ul>
+  </div>
+
+  <!-- パート1：基本パターン（本番レベル6問） -->
+  <div class="section">
+    <div class="section-title">【実戦演習 1】次の1〜6のA, B二つの文がほぼ同じ意味を表すように、（　）に適当な1語を英語で書きなさい。</div>
+
+    <div class="q-item" data-ans="enough" data-hint="「〜するのに十分〜ではない」を表す形容詞の後ろに置く副詞は？" data-exp="「とても若いので一人で旅行できない（too young to travel）」＝「一人で旅行するほど十分年をとっていない（not old enough to travel）」と書き換えます。enough は形容詞・副詞の後ろに置きます。">
+      <div class="q-header">
+        <div><span class="q-num">1</span><span class="q-theme">［too 〜 to … の書き換え］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="pair-box">
+        <div class="pair-row"><span class="pair-label">A:</span><span>Ken is too young to travel alone.</span></div>
+        <div class="pair-row"><span class="pair-label">B:</span><span>Ken is not old (<input type="text" class="blank-input" autocomplete="off" spellcheck="false">) to travel alone.</span></div>
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item" data-ans="been" data-hint="「ずっと〜し続けている」を表す現在完了進行形 have (has) ＋ 過去分詞 ＋ -ing の形にします。" data-exp="「2時間前に雨を降らせ始め、今も降り続いている」＝「2時間ずっと雨が降り続けている（has been raining）」という現在完了進行形（継続用法）にします。">
+      <div class="q-header">
+        <div><span class="q-num">2</span><span class="q-theme">［現在完了進行形・継続］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="pair-box">
+        <div class="pair-row"><span class="pair-label">A:</span><span>It started raining two hours ago, and it is still raining.</span></div>
+        <div class="pair-row"><span class="pair-label">B:</span><span>It has (<input type="text" class="blank-input" autocomplete="off" spellcheck="false">) raining for two hours.</span></div>
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item" data-ans="Learning" data-hint="It is 〜 to learn ... を「〜すること」を表す動名詞を主語にして書き換えます（文頭なので大文字！）。" data-exp="形式主語の It is important for us to learn ... を、動名詞を主語にして Learning foreign languages is important for us. に書き換えます。文頭なので最初の文字を大文字の L にするのがポイントです。">
+      <div class="q-header">
+        <div><span class="q-num">3</span><span class="q-theme">［It is 〜 to … ⇔ 動名詞主語］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="pair-box">
+        <div class="pair-row"><span class="pair-label">A:</span><span>It is important for us to learn foreign languages.</span></div>
+        <div class="pair-row"><span class="pair-label">B:</span><span>(<input type="text" class="blank-input" autocomplete="off" spellcheck="false">) foreign languages is important for us.</span></div>
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item" data-q="q4" data-ans="address" data-hint="「彼女がどこに住んでいるか（where she lives）」を名詞1語で表すと「住所」になります。" data-exp="Do you know where she lives?（彼女がどこに住んでいるか知っていますか）は、where she lives を「住所」を表す名詞1語 address に言い換えることができます。">
+      <div class="q-header">
+        <div><span class="q-num">4</span><span class="q-theme">［間接疑問文 ⇔ 名詞1語］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="pair-box">
+        <div class="pair-row"><span class="pair-label">A:</span><span>Do you know where she lives?</span></div>
+        <div class="pair-row"><span class="pair-label">B:</span><span>Do you know her (<input type="text" class="blank-input" autocomplete="off" spellcheck="false">)?</span></div>
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item" data-ans="takes" data-hint="「（時間）がかかる」を表す It takes 人 時間 to 〜 の構文です（三単現の s に注意！）。" data-exp="「私は駅まで歩くのに15分必要とする（need 15 minutes）」＝「私が駅まで歩くのに15分かかる（It takes me 15 minutes to walk...）」と書き換えます。主語が It なので takes と s をつけます。">
+      <div class="q-header">
+        <div><span class="q-num">5</span><span class="q-theme">［所要時間の表現］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="pair-box">
+        <div class="pair-row"><span class="pair-label">A:</span><span>I need fifteen minutes to walk to the station.</span></div>
+        <div class="pair-row"><span class="pair-label">B:</span><span>It (<input type="text" class="blank-input" autocomplete="off" spellcheck="false">) me fifteen minutes to walk to the station.</span></div>
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item" data-ans="to" data-hint="show 人 もの ＝ show もの ＋ 前置詞 ＋ 人（show や give, teach と一緒に使う前置詞は？）" data-exp="「人に〜を見せる」は show 人 もの ＝ show もの to 人 で表します（buy や make のときは for になりますが、show / give / teach / send は to を使います）。">
+      <div class="q-header">
+        <div><span class="q-num">6</span><span class="q-theme">［第4文型 ⇔ 第3文型］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="pair-box">
+        <div class="pair-row"><span class="pair-label">A:</span><span>Please show me your new pictures.</span></div>
+        <div class="pair-row"><span class="pair-label">B:</span><span>Please show your new pictures (<input type="text" class="blank-input" autocomplete="off" spellcheck="false">) me.</span></div>
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+  </div>
+
+  <!-- パート2：差がつく頻出文法（6問） -->
+  <div class="section">
+    <div class="section-title">【実戦演習 2】次の7〜12のA, B二つの文がほぼ同じ意味を表すように、（　）に適当な1語を英語で書きなさい。</div>
+
+    <div class="q-item" data-ans="than" data-hint="「他のどの都市よりも大きい」＝「一番大きい（the largest）」を比較級を使って書き換えます。" data-exp="最上級「東京は日本で一番大きい都市だ」を、比較級＋than any other＋単数名詞（他のどの〜よりも…）を使って Tokyo is larger than any other city in Japan. に書き換えます。">
+      <div class="q-header">
+        <div><span class="q-num">7</span><span class="q-theme">［最上級 ⇔ 比較級］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="pair-box">
+        <div class="pair-row"><span class="pair-label">A:</span><span>Tokyo is the largest city in Japan.</span></div>
+        <div class="pair-row"><span class="pair-label">B:</span><span>Tokyo is larger (<input type="text" class="blank-input" autocomplete="off" spellcheck="false">) any other city in Japan.</span></div>
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item" data-ans="spoken" data-hint="「英語は話されている」という受動態（be動詞 ＋ 過去分詞）にします。speak の過去分詞は？" data-exp="能動態「多くの国々の人々が英語を話す」を、English を主語にした受動態 English is spoken by people in many countries. に書き換えます。">
+      <div class="q-header">
+        <div><span class="q-num">8</span><span class="q-theme">［能動態 ⇔ 受動態］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="pair-box">
+        <div class="pair-row"><span class="pair-label">A:</span><span>People in many countries speak English.</span></div>
+        <div class="pair-row"><span class="pair-label">B:</span><span>English is (<input type="text" class="blank-input" autocomplete="off" spellcheck="false">) by people in many countries.</span></div>
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item" data-ans="so" data-hint="「とても疲れていたので〜できなかった」を表す so ＋ 形容詞 ＋ that ... の構文です。" data-exp="too 〜 to ...（とても〜なので…できない）を、so 〜 that S couldn't ...（とても〜だったのでSは…できなかった）で書き換えます。">
+      <div class="q-header">
+        <div><span class="q-num">9</span><span class="q-theme">［too 〜 to … ⇔ so 〜 that …］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="pair-box">
+        <div class="pair-row"><span class="pair-label">A:</span><span>She was too tired to finish her homework.</span></div>
+        <div class="pair-row"><span class="pair-label">B:</span><span>She was (<input type="text" class="blank-input" autocomplete="off" spellcheck="false">) tired that she couldn't finish her homework.</span></div>
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item" data-ans="how" data-hint="「どのように泳ぐべきか（how she should swim）」を「疑問詞 ＋ to 動詞の原形」にします。" data-exp="疑問詞＋主語＋should＋動詞の原形は、「疑問詞＋to＋動詞の原形」に言い換えられます。ここでは「泳ぎ方」なので how to swim となります。">
+      <div class="q-header">
+        <div><span class="q-num">10</span><span class="q-theme">［疑問詞 ＋ to 不定詞］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="pair-box">
+        <div class="pair-row"><span class="pair-label">A:</span><span>Yumi didn't know how she should swim well.</span></div>
+        <div class="pair-row"><span class="pair-label">B:</span><span>Yumi didn't know (<input type="text" class="blank-input" autocomplete="off" spellcheck="false">) to swim well.</span></div>
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item" data-ans="Don't" data-hint="「〜してはいけない（You must not ...）」を「〜するな」という否定の命令文で表します（文頭なので大文字！）。" data-exp="禁止を表す You must not run in the hallway. は、否定の命令文 Don't run in the hallway. と同じ意味になります。文頭なので最初の D を大文字にします。">
+      <div class="q-header">
+        <div><span class="q-num">11</span><span class="q-theme">［助動詞 must not ⇔ 命令文］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="pair-box">
+        <div class="pair-row"><span class="pair-label">A:</span><span>You must not run in the hallway.</span></div>
+        <div class="pair-row"><span class="pair-label">B:</span><span>(<input type="text" class="blank-input" autocomplete="off" spellcheck="false">) run in the hallway.</span></div>
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item" data-ans="as" data-hint="「〜と同じくらい背が高い」を表す原級比較 as ＋ 形容詞の原級 ＋ as の表現です。" data-exp="「健太と彼の兄は同じ身長だ（have the same height）」＝「健太は彼の兄と同じくらい背が高い（is as tall as his brother）」と書き換えます。">
+      <div class="q-header">
+        <div><span class="q-num">12</span><span class="q-theme">［原級比較 as 〜 as］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="pair-box">
+        <div class="pair-row"><span class="pair-label">A:</span><span>Kenta and his brother have the same height.</span></div>
+        <div class="pair-row"><span class="pair-label">B:</span><span>Kenta is (<input type="text" class="blank-input" autocomplete="off" spellcheck="false">) tall as his brother.</span></div>
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button type="button" class="btn-reset" onclick="resetQuiz()">解答をすべてリセットする</button>
+  </div>
+</div>
+
+<script>
+function checkOne(btn) {
+  const item = btn.closest('.q-item');
+  const input = item.querySelector('.blank-input');
+  const ans = item.dataset.ans;
+  const exp = item.dataset.exp;
+  const fb = item.querySelector('.feedback');
+  const badge = item.querySelector('.q-badge');
+
+  const userVal = input.value.trim();
+  if (!userVal) {
+    input.focus();
+    return;
+  }
+
+  input.classList.remove('is-correct', 'is-wrong');
+
+  if (userVal === ans) {
+    input.classList.add('is-correct');
+    badge.className = 'q-badge ok';
+    badge.textContent = '〇 正解';
+    fb.className = 'feedback correct';
+    fb.innerHTML = `<strong>〇 正解！</strong>（正解：<code>${ans}</code>）<br>${exp}`;
+  } else if (userVal.toLowerCase() === ans.toLowerCase()) {
+    input.classList.add('is-wrong');
+    badge.className = 'q-badge ng';
+    badge.textContent = '惜しい！（大文字・小文字）';
+    fb.className = 'feedback wrong';
+    fb.innerHTML = `<strong>✕ 大文字・小文字に注意！</strong>（あなたの解答：<code>${userVal}</code> ／ 正解：<strong><code>${ans}</code></strong>）<br>文頭か文中かを確認しましょう！<br>${exp}`;
+  } else {
+    input.classList.add('is-wrong');
+    badge.className = 'q-badge ng';
+    badge.textContent = '✕ 不正解';
+    fb.className = 'feedback wrong';
+    fb.innerHTML = `<strong>✕ 不正解</strong>（あなたの解答：<code>${userVal}</code> ／ 正解：<strong><code>${ans}</code></strong>）<br>${exp}`;
+  }
+
+  item.dataset.solved = (userVal === ans) ? 'correct' : 'wrong';
+  updateScoreBar();
+}
+
+function toggleHint(btn) {
+  const item = btn.closest('.q-item');
+  const hintBox = item.querySelector('.hint-text');
+  if (hintBox.style.display === 'block') {
+    hintBox.style.display = 'none';
+    btn.textContent = 'ヒントを見る';
+  } else {
+    hintBox.textContent = '💡 ヒント：' + item.dataset.hint;
+    hintBox.style.display = 'block';
+    btn.textContent = 'ヒントを隠す';
+  }
+}
+
+function updateScoreBar() {
+  const items = document.querySelectorAll('.q-item');
+  let answered = 0;
+  let correct = 0;
+
+  items.forEach(item => {
+    if (item.dataset.solved) {
+      answered++;
+      if (item.dataset.solved === 'correct') {
+        correct++;
+      }
+    }
+  });
+
+  document.getElementById('answered-count').textContent = answered;
+  document.getElementById('correct-count').textContent = correct;
+}
+
+document.querySelectorAll('.blank-input').forEach(inp => {
+  inp.addEventListener('keydown', function(e) {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      const btn = this.closest('.q-item').querySelector('.btn-check');
+      checkOne(btn);
+    }
+  });
+});
+
+function resetQuiz() {
+  document.querySelectorAll('.q-item').forEach(item => {
+    delete item.dataset.solved;
+    const inp = item.querySelector('.blank-input');
+    inp.value = '';
+    inp.classList.remove('is-correct', 'is-wrong');
+    const fb = item.querySelector('.feedback');
+    fb.className = 'feedback';
+    fb.innerHTML = '';
+    const badge = item.querySelector('.q-badge');
+    badge.className = 'q-badge';
+    badge.textContent = '未解答';
+    const hintBox = item.querySelector('.hint-text');
+    hintBox.style.display = 'none';
+    const hintBtn = item.querySelector('.btn-hint');
+    hintBtn.textContent = 'ヒントを見る';
+  });
+  updateScoreBar();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+</script>
+</body>
+</html>
