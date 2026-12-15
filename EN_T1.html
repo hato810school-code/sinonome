@@ -197,14 +197,13 @@
   .choice-label {
     display: inline-flex;
     align-items: center;
-    gap: 6px;
     background: #fff;
     border: 1.5px solid var(--border);
     border-radius: 8px;
     padding: 8px 15px;
     cursor: pointer;
     transition: all 0.15s;
-    font-size: 0.98rem;
+    font-size: 1.02rem;
     user-select: none;
   }
   .choice-label:hover {
@@ -213,6 +212,16 @@
   }
   .choice-label input {
     accent-color: var(--primary);
+    margin-right: 6px;
+  }
+  .choice-kigou {
+    margin-right: 6px;
+    font-weight: bold;
+  }
+  .word-text {
+    font-family: "Georgia", "Times New Roman", serif;
+    letter-spacing: 0;
+    word-spacing: 0;
   }
   .choice-label.selected-correct {
     border-color: var(--correct);
@@ -230,9 +239,9 @@
     border-color: var(--correct);
     background: #f0fdf4;
   }
-  u {
-    text-decoration-thickness: 2px;
-    text-underline-offset: 3px;
+  .ul-part {
+    border-bottom: 2px solid #0f172a;
+    padding-bottom: 1px;
     font-weight: bold;
     color: #0f172a;
   }
@@ -323,10 +332,10 @@
         B: <span class="stress-label">[ア]</span><span class="stress-word">I'm</span> going to <span class="stress-label">[イ]</span><span class="stress-word">see</span> a movie with my friend on <span class="stress-label">[ウ]</span><span class="stress-word">Saturday</span> <span class="stress-label">[エ]</span><span class="stress-word">morning</span>.
       </div>
       <div class="choices">
-        <label class="choice-label"><input type="radio" name="q1_1" value="ア"> ア (I'm)</label>
-        <label class="choice-label"><input type="radio" name="q1_1" value="イ"> イ (see)</label>
-        <label class="choice-label"><input type="radio" name="q1_1" value="ウ"> ウ (Saturday)</label>
-        <label class="choice-label"><input type="radio" name="q1_1" value="エ"> エ (morning)</label>
+        <label class="choice-label"><input type="radio" name="q1_1" value="ア"><span class="choice-kigou">ア</span><span class="word-text">(I'm)</span></label>
+        <label class="choice-label"><input type="radio" name="q1_1" value="イ"><span class="choice-kigou">イ</span><span class="word-text">(see)</span></label>
+        <label class="choice-label"><input type="radio" name="q1_1" value="ウ"><span class="choice-kigou">ウ</span><span class="word-text">(Saturday)</span></label>
+        <label class="choice-label"><input type="radio" name="q1_1" value="エ"><span class="choice-kigou">エ</span><span class="word-text">(morning)</span></label>
       </div>
       <div class="feedback"></div>
     </div>
@@ -341,10 +350,10 @@
         B: <span class="stress-label">[ア]</span><span class="stress-word">It</span> was very <span class="stress-label">[イ]</span><span class="stress-word">sunny</span> <span class="stress-label">[ウ]</span><span class="stress-word">in</span> <span class="stress-label">[エ]</span><span class="stress-word">Matsuyama</span>.
       </div>
       <div class="choices">
-        <label class="choice-label"><input type="radio" name="q1_2" value="ア"> ア (It)</label>
-        <label class="choice-label"><input type="radio" name="q1_2" value="イ"> イ (sunny)</label>
-        <label class="choice-label"><input type="radio" name="q1_2" value="ウ"> ウ (in)</label>
-        <label class="choice-label"><input type="radio" name="q1_2" value="エ"> エ (Matsuyama)</label>
+        <label class="choice-label"><input type="radio" name="q1_2" value="ア"><span class="choice-kigou">ア</span><span class="word-text">(It)</span></label>
+        <label class="choice-label"><input type="radio" name="q1_2" value="イ"><span class="choice-kigou">イ</span><span class="word-text">(sunny)</span></label>
+        <label class="choice-label"><input type="radio" name="q1_2" value="ウ"><span class="choice-kigou">ウ</span><span class="word-text">(in)</span></label>
+        <label class="choice-label"><input type="radio" name="q1_2" value="エ"><span class="choice-kigou">エ</span><span class="word-text">(Matsuyama)</span></label>
       </div>
       <div class="feedback"></div>
     </div>
@@ -359,10 +368,10 @@
         B: No. My <span class="stress-label">[ア]</span><span class="stress-word">sister</span> <span class="stress-label">[イ]</span><span class="stress-word">is</span> <span class="stress-label">[ウ]</span><span class="stress-word">on</span> the <span class="stress-label">[エ]</span><span class="stress-word">team</span>.
       </div>
       <div class="choices">
-        <label class="choice-label"><input type="radio" name="q1_3" value="ア"> ア (sister)</label>
-        <label class="choice-label"><input type="radio" name="q1_3" value="イ"> イ (is)</label>
-        <label class="choice-label"><input type="radio" name="q1_3" value="ウ"> ウ (on)</label>
-        <label class="choice-label"><input type="radio" name="q1_3" value="エ"> エ (team)</label>
+        <label class="choice-label"><input type="radio" name="q1_3" value="ア"><span class="choice-kigou">ア</span><span class="word-text">(sister)</span></label>
+        <label class="choice-label"><input type="radio" name="q1_3" value="イ"><span class="choice-kigou">イ</span><span class="word-text">(is)</span></label>
+        <label class="choice-label"><input type="radio" name="q1_3" value="ウ"><span class="choice-kigou">ウ</span><span class="word-text">(on)</span></label>
+        <label class="choice-label"><input type="radio" name="q1_3" value="エ"><span class="choice-kigou">エ</span><span class="word-text">(team)</span></label>
       </div>
       <div class="feedback"></div>
     </div>
@@ -377,10 +386,10 @@
         B: <span class="stress-label">[ア]</span><span class="stress-word">I</span> <span class="stress-label">[イ]</span><span class="stress-word">borrowed</span> <span class="stress-label">[ウ]</span><span class="stress-word">only</span> <span class="stress-label">[エ]</span><span class="stress-word">three</span> books.
       </div>
       <div class="choices">
-        <label class="choice-label"><input type="radio" name="q1_4" value="ア"> ア (I)</label>
-        <label class="choice-label"><input type="radio" name="q1_4" value="イ"> イ (borrowed)</label>
-        <label class="choice-label"><input type="radio" name="q1_4" value="ウ"> ウ (only)</label>
-        <label class="choice-label"><input type="radio" name="q1_4" value="エ"> エ (three)</label>
+        <label class="choice-label"><input type="radio" name="q1_4" value="ア"><span class="choice-kigou">ア</span><span class="word-text">(I)</span></label>
+        <label class="choice-label"><input type="radio" name="q1_4" value="イ"><span class="choice-kigou">イ</span><span class="word-text">(borrowed)</span></label>
+        <label class="choice-label"><input type="radio" name="q1_4" value="ウ"><span class="choice-kigou">ウ</span><span class="word-text">(only)</span></label>
+        <label class="choice-label"><input type="radio" name="q1_4" value="エ"><span class="choice-kigou">エ</span><span class="word-text">(three)</span></label>
       </div>
       <div class="feedback"></div>
     </div>
@@ -396,10 +405,10 @@
         <span class="q-badge">未解答</span>
       </div>
       <div class="choices">
-        <label class="choice-label"><input type="radio" name="q2_1" value="ア"> ア abr<u>oa</u>d</label>
-        <label class="choice-label"><input type="radio" name="q2_1" value="イ"> イ r<u>oa</u>d</label>
-        <label class="choice-label"><input type="radio" name="q2_1" value="ウ"> ウ b<u>a</u>ll</label>
-        <label class="choice-label"><input type="radio" name="q2_1" value="エ"> エ c<u>o</u>st</label>
+        <label class="choice-label"><input type="radio" name="q2_1" value="ア"><span class="choice-kigou">ア</span><span class="word-text">abr<span class="ul-part">oa</span>d</span></label>
+        <label class="choice-label"><input type="radio" name="q2_1" value="イ"><span class="choice-kigou">イ</span><span class="word-text">r<span class="ul-part">oa</span>d</span></label>
+        <label class="choice-label"><input type="radio" name="q2_1" value="ウ"><span class="choice-kigou">ウ</span><span class="word-text">b<span class="ul-part">a</span>ll</span></label>
+        <label class="choice-label"><input type="radio" name="q2_1" value="エ"><span class="choice-kigou">エ</span><span class="word-text">c<span class="ul-part">o</span>st</span></label>
       </div>
       <div class="feedback"></div>
     </div>
@@ -410,10 +419,10 @@
         <span class="q-badge">未解答</span>
       </div>
       <div class="choices">
-        <label class="choice-label"><input type="radio" name="q2_2" value="ア"> ア f<u>ir</u>st</label>
-        <label class="choice-label"><input type="radio" name="q2_2" value="イ"> イ <u>ear</u>th</label>
-        <label class="choice-label"><input type="radio" name="q2_2" value="ウ"> ウ h<u>ear</u>t</label>
-        <label class="choice-label"><input type="radio" name="q2_2" value="エ"> エ w<u>or</u>d</label>
+        <label class="choice-label"><input type="radio" name="q2_2" value="ア"><span class="choice-kigou">ア</span><span class="word-text">f<span class="ul-part">ir</span>st</span></label>
+        <label class="choice-label"><input type="radio" name="q2_2" value="イ"><span class="choice-kigou">イ</span><span class="word-text"><span class="ul-part">ear</span>th</span></label>
+        <label class="choice-label"><input type="radio" name="q2_2" value="ウ"><span class="choice-kigou">ウ</span><span class="word-text">h<span class="ul-part">ear</span>t</span></label>
+        <label class="choice-label"><input type="radio" name="q2_2" value="エ"><span class="choice-kigou">エ</span><span class="word-text">w<span class="ul-part">or</span>d</span></label>
       </div>
       <div class="feedback"></div>
     </div>
@@ -424,10 +433,10 @@
         <span class="q-badge">未解答</span>
       </div>
       <div class="choices">
-        <label class="choice-label"><input type="radio" name="q2_3" value="ア"> ア ma<u>ch</u>ine</label>
-        <label class="choice-label"><input type="radio" name="q2_3" value="イ"> イ kit<u>ch</u>en</label>
-        <label class="choice-label"><input type="radio" name="q2_3" value="ウ"> ウ <u>ch</u>eese</label>
-        <label class="choice-label"><input type="radio" name="q2_3" value="エ"> エ <u>ch</u>erry</label>
+        <label class="choice-label"><input type="radio" name="q2_3" value="ア"><span class="choice-kigou">ア</span><span class="word-text">ma<span class="ul-part">ch</span>ine</span></label>
+        <label class="choice-label"><input type="radio" name="q2_3" value="イ"><span class="choice-kigou">イ</span><span class="word-text">kit<span class="ul-part">ch</span>en</span></label>
+        <label class="choice-label"><input type="radio" name="q2_3" value="ウ"><span class="choice-kigou">ウ</span><span class="word-text"><span class="ul-part">ch</span>eese</span></label>
+        <label class="choice-label"><input type="radio" name="q2_3" value="エ"><span class="choice-kigou">エ</span><span class="word-text"><span class="ul-part">ch</span>erry</span></label>
       </div>
       <div class="feedback"></div>
     </div>
@@ -438,10 +447,10 @@
         <span class="q-badge">未解答</span>
       </div>
       <div class="choices">
-        <label class="choice-label"><input type="radio" name="q2_4" value="ア"> ア <u>th</u>ought</label>
-        <label class="choice-label"><input type="radio" name="q2_4" value="イ"> イ <u>th</u>ing</label>
-        <label class="choice-label"><input type="radio" name="q2_4" value="ウ"> ウ fif<u>th</u></label>
-        <label class="choice-label"><input type="radio" name="q2_4" value="エ"> エ <u>th</u>at</label>
+        <label class="choice-label"><input type="radio" name="q2_4" value="ア"><span class="choice-kigou">ア</span><span class="word-text"><span class="ul-part">th</span>ought</span></label>
+        <label class="choice-label"><input type="radio" name="q2_4" value="イ"><span class="choice-kigou">イ</span><span class="word-text"><span class="ul-part">th</span>ing</span></label>
+        <label class="choice-label"><input type="radio" name="q2_4" value="ウ"><span class="choice-kigou">ウ</span><span class="word-text">fif<span class="ul-part">th</span></span></label>
+        <label class="choice-label"><input type="radio" name="q2_4" value="エ"><span class="choice-kigou">エ</span><span class="word-text"><span class="ul-part">th</span>at</span></label>
       </div>
       <div class="feedback"></div>
     </div>
@@ -460,10 +469,10 @@
         The girl <span class="slash-mark">/ ア</span> reading a book <span class="slash-mark">/ イ</span> in the library yesterday <span class="slash-mark">/ ウ</span> is <span class="slash-mark">/ エ</span> my classmate.
       </div>
       <div class="choices">
-        <label class="choice-label"><input type="radio" name="q3_1" value="ア"> ア</label>
-        <label class="choice-label"><input type="radio" name="q3_1" value="イ"> イ</label>
-        <label class="choice-label"><input type="radio" name="q3_1" value="ウ"> ウ</label>
-        <label class="choice-label"><input type="radio" name="q3_1" value="エ"> エ</label>
+        <label class="choice-label"><input type="radio" name="q3_1" value="ア"><span class="choice-kigou">ア</span></label>
+        <label class="choice-label"><input type="radio" name="q3_1" value="イ"><span class="choice-kigou">イ</span></label>
+        <label class="choice-label"><input type="radio" name="q3_1" value="ウ"><span class="choice-kigou">ウ</span></label>
+        <label class="choice-label"><input type="radio" name="q3_1" value="エ"><span class="choice-kigou">エ</span></label>
       </div>
       <div class="feedback"></div>
     </div>
@@ -477,10 +486,10 @@
         Could you <span class="slash-mark">/ ア</span> tell me <span class="slash-mark">/ イ</span> the way to the station, <span class="slash-mark">/ ウ</span> please? <span class="slash-mark">/ エ</span>
       </div>
       <div class="choices">
-        <label class="choice-label"><input type="radio" name="q3_2" value="ア"> ア</label>
-        <label class="choice-label"><input type="radio" name="q3_2" value="イ"> イ</label>
-        <label class="choice-label"><input type="radio" name="q3_2" value="ウ"> ウ</label>
-        <label class="choice-label"><input type="radio" name="q3_2" value="エ"> エ</label>
+        <label class="choice-label"><input type="radio" name="q3_2" value="ア"><span class="choice-kigou">ア</span></label>
+        <label class="choice-label"><input type="radio" name="q3_2" value="イ"><span class="choice-kigou">イ</span></label>
+        <label class="choice-label"><input type="radio" name="q3_2" value="ウ"><span class="choice-kigou">ウ</span></label>
+        <label class="choice-label"><input type="radio" name="q3_2" value="エ"><span class="choice-kigou">エ</span></label>
       </div>
       <div class="feedback"></div>
     </div>
@@ -494,10 +503,10 @@
         We arrived <span class="slash-mark">/ ア</span> at Matsuyama Station early <span class="slash-mark">/ イ</span> to catch <span class="slash-mark">/ ウ</span> the first <span class="slash-mark">/ エ</span> train.
       </div>
       <div class="choices">
-        <label class="choice-label"><input type="radio" name="q3_3" value="ア"> ア</label>
-        <label class="choice-label"><input type="radio" name="q3_3" value="イ"> イ</label>
-        <label class="choice-label"><input type="radio" name="q3_3" value="ウ"> ウ</label>
-        <label class="choice-label"><input type="radio" name="q3_3" value="エ"> エ</label>
+        <label class="choice-label"><input type="radio" name="q3_3" value="ア"><span class="choice-kigou">ア</span></label>
+        <label class="choice-label"><input type="radio" name="q3_3" value="イ"><span class="choice-kigou">イ</span></label>
+        <label class="choice-label"><input type="radio" name="q3_3" value="ウ"><span class="choice-kigou">ウ</span></label>
+        <label class="choice-label"><input type="radio" name="q3_3" value="エ"><span class="choice-kigou">エ</span></label>
       </div>
       <div class="feedback"></div>
     </div>
@@ -511,10 +520,10 @@
         When <span class="slash-mark">/ ア</span> he entered <span class="slash-mark">/ イ</span> the room, <span class="slash-mark">/ ウ</span> everyone <span class="slash-mark">/ エ</span> looked at him.
       </div>
       <div class="choices">
-        <label class="choice-label"><input type="radio" name="q3_4" value="ア"> ア</label>
-        <label class="choice-label"><input type="radio" name="q3_4" value="イ"> イ</label>
-        <label class="choice-label"><input type="radio" name="q3_4" value="ウ"> ウ</label>
-        <label class="choice-label"><input type="radio" name="q3_4" value="エ"> エ</label>
+        <label class="choice-label"><input type="radio" name="q3_4" value="ア"><span class="choice-kigou">ア</span></label>
+        <label class="choice-label"><input type="radio" name="q3_4" value="イ"><span class="choice-kigou">イ</span></label>
+        <label class="choice-label"><input type="radio" name="q3_4" value="ウ"><span class="choice-kigou">ウ</span></label>
+        <label class="choice-label"><input type="radio" name="q3_4" value="エ"><span class="choice-kigou">エ</span></label>
       </div>
       <div class="feedback"></div>
     </div>
