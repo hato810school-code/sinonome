@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>松山東雲高等学校 推薦入試【英語】大問(三) 対策ドリル（丁寧解説版）</title>
+<style>
+  :root {
+    --primary: #1e40af;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --accent-light: #f0fdfa;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #cbd5e1;
+    --correct: #15803d;
+    --correct-bg: #dcfce7;
+    --wrong: #b91c1c;
+    --wrong-bg: #fee2e2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    margin: 0;
+    padding: 20px;
+  }
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  header {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: #fff;
+    padding: 24px 28px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.15);
+  }
+  header h1 {
+    margin: 0 0 8px 0;
+    font-size: 1.45rem;
+  }
+  header p {
+    margin: 0;
+    font-size: 0.95rem;
+    opacity: 0.92;
+  }
+  .status-bar {
+    position: sticky;
+    top: 10px;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(6px);
+    border: 1.5px solid var(--primary);
+    border-radius: 10px;
+    padding: 12px 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  }
+  .score-summary {
+    font-weight: bold;
+    font-size: 1.05rem;
+    color: var(--primary);
+  }
+  .score-summary span {
+    display: inline-block;
+    margin-right: 14px;
+  }
+  .btn-reset-top {
+    background: #e2e8f0;
+    color: #334155;
+    border: none;
+    border-radius: 6px;
+    padding: 7px 14px;
+    font-size: 0.88rem;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  .btn-reset-top:hover {
+    background: #cbd5e1;
+  }
+  .point-box {
+    background: var(--accent-light);
+    border-left: 5px solid var(--accent);
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+  }
+  .point-box h2 {
+    margin: 0 0 8px 0;
+    font-size: 1.05rem;
+    color: var(--accent);
+  }
+  .point-box ul {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 0.94rem;
+  }
+  .word-bank {
+    background: #eff6ff;
+    border: 1.5px solid #93c5fd;
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-bottom: 18px;
+  }
+  .word-bank-title {
+    font-weight: bold;
+    color: var(--primary);
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+  }
+  .word-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .word-chip {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 1.02rem;
+    font-weight: bold;
+    background: #fff;
+    border: 1px solid #60a5fa;
+    color: #0f172a;
+    padding: 4px 12px;
+    border-radius: 6px;
+  }
+  .section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+  }
+  .section-title {
+    font-size: 1.12rem;
+    font-weight: bold;
+    color: var(--primary);
+    border-bottom: 2px solid var(--primary-light);
+    padding-bottom: 8px;
+    margin: 0 0 16px 0;
+  }
+  .q-item {
+    padding: 20px 0;
+    border-bottom: 1px dashed #e2e8f0;
+  }
+  .q-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+  .q-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+  }
+  .q-num {
+    font-weight: bold;
+    color: var(--primary);
+    font-size: 1.08rem;
+  }
+  .q-theme {
+    font-size: 0.84rem;
+    color: var(--muted);
+    margin-left: 8px;
+  }
+  .q-badge {
+    font-size: 0.82rem;
+    font-weight: bold;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: #f1f5f9;
+    color: var(--muted);
+  }
+  .q-badge.ok {
+    background: var(--correct-bg);
+    color: var(--correct);
+  }
+  .q-badge.ng {
+    background: var(--wrong-bg);
+    color: var(--wrong);
+  }
+  .sentence-box {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 1.08rem;
+    background: #f1f5f9;
+    padding: 14px 18px;
+    border-radius: 8px;
+    margin: 6px 0 12px 0;
+    line-height: 1.9;
+  }
+  .blank-input {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 1.05rem;
+    font-weight: bold;
+    width: 120px;
+    padding: 3px 8px;
+    margin: 0 4px;
+    border: none;
+    border-bottom: 2px solid var(--primary);
+    background: #fff;
+    border-radius: 4px 4px 0 0;
+    text-align: center;
+    color: #0f172a;
+    outline: none;
+    transition: all 0.15s;
+  }
+  .blank-input:focus {
+    background: var(--primary-light);
+    border-bottom-color: #1d4ed8;
+  }
+  .blank-input.is-correct {
+    border-bottom-color: var(--correct);
+    background: var(--correct-bg);
+    color: var(--correct);
+  }
+  .blank-input.is-wrong {
+    border-bottom-color: var(--wrong);
+    background: var(--wrong-bg);
+    color: var(--wrong);
+  }
+  .input-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+  }
+  .btn-check {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 16px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  .btn-check:hover {
+    background: #1d4ed8;
+  }
+  .btn-hint {
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-size: 0.85rem;
+    cursor: pointer;
+  }
+  .btn-hint:hover {
+    background: #e2e8f0;
+  }
+  .hint-text {
+    display: none;
+    font-size: 0.9rem;
+    color: var(--accent);
+    background: var(--accent-light);
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin-top: 8px;
+    border-left: 3px solid var(--accent);
+  }
+  .feedback {
+    display: none;
+    margin-top: 12px;
+    padding: 15px 18px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    animation: fadeIn 0.2s ease-out;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .feedback.correct {
+    display: block;
+    background: var(--correct-bg);
+    color: #14532d;
+    border: 1px solid #86efac;
+  }
+  .feedback.wrong {
+    display: block;
+    background: var(--wrong-bg);
+    color: #7f1d1d;
+    border: 1px solid #fca5a5;
+  }
+  .exp-box {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px dashed rgba(0,0,0,0.15);
+    color: #1e293b;
+    font-size: 0.93rem;
+  }
+  .exp-step {
+    margin-bottom: 6px;
+  }
+  .exp-step:last-child {
+    margin-bottom: 0;
+  }
+  .exp-tag {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: bold;
+    padding: 1px 7px;
+    border-radius: 4px;
+    margin-right: 6px;
+    background: rgba(30, 64, 175, 0.1);
+    color: var(--primary);
+  }
+  .exp-point {
+    background: rgba(255, 255, 255, 0.75);
+    padding: 7px 11px;
+    border-radius: 6px;
+    margin-top: 8px;
+    border-left: 3px solid var(--primary);
+  }
+  .controls {
+    display: flex;
+    justify-content: center;
+    margin: 28px 0;
+  }
+  .btn-reset {
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #e2e8f0;
+    color: #334155;
+  }
+  .btn-reset:hover {
+    background: #cbd5e1;
+  }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .status-bar, .controls, .input-actions, .hint-text { display: none !important; }
+    .section { box-shadow: none; border: 1px solid #999; page-break-inside: avoid; }
+    .blank-input { border: none; border-bottom: 1.5px solid #000; background: transparent; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>松山東雲高等学校 推薦入試【英語】大問(三) 対策演習（丁寧解説版）</h1>
+    <p>語群から適語を選んで英文を完成させる問題（1語記述）｜「文の意味 → 考え方の手順 → 重要ルール」でわかりやすく解説！</p>
+  </header>
+
+  <div class="status-bar">
+    <div class="score-summary">
+      <span>解答済み：<strong id="answered-count">0</strong> / 10問</span>
+      <span>正解数：<strong id="correct-count">0</strong>問</span>
+    </div>
+    <button type="button" class="btn-reset-top" onclick="resetQuiz()">すべてリセット</button>
+  </div>
+
+  <div class="point-box">
+    <h2>大問(三) 攻略の3大ポイント</h2>
+    <ul>
+      <li><strong>出題形式：</strong>文の（　）に入る最も適当な語を【語群】から1語選び、英語で書く問題です（【語群】の語は一度しか使えません）。</li>
+      <li><strong>よく狙われるポイント：</strong>前置詞（<code>by</code>・<code>for</code>・<code>from</code>・<code>in</code>・<code>with</code> などの使い分け）や熟語・文脈に合った単語の選択が中心になります。</li>
+      <li><strong>解くときのコツ：</strong>空欄の<strong>前後にある単語（動詞・形容詞・名詞・時間表現）</strong>に注目すると、セットで使う語や前置詞がすぐ見つかります。</li>
+    </ul>
+  </div>
+
+  <!-- パート1：前置詞の使い分け（5問） -->
+  <div class="section">
+    <div class="section-title">【実戦演習 1】次の1〜5の文の（　）に入る最も適当な語を、下の【語群】から1語ずつ選び、英語で書きなさい。ただし、【語群】の語は一度しか使えない。</div>
+
+    <div class="word-bank">
+      <div class="word-bank-title">【語群】（1〜5で使用）</div>
+      <div class="word-chips">
+        <span class="word-chip">by</span>
+        <span class="word-chip">for</span>
+        <span class="word-chip">from</span>
+        <span class="word-chip">in</span>
+        <span class="word-chip">with</span>
+      </div>
+    </div>
+
+    <div class="q-item"
+      data-ans="by"
+      data-hint="「金曜日までにこのレポートを佐藤さんに送ってください」という文です。「（期限）までに」を表す前置詞はどれでしょう？"
+      data-trans="金曜日までに、このレポートを佐藤さんに送ってください。"
+      data-how="「金曜日<strong>までに</strong>」と期限を表すときは <strong>by</strong> を使います。<code>for Friday</code> だと「金曜日のために（金曜日ずっと）」という意味になってしまうので注意しましょう。"
+      data-rule="【期限の「までに」の区別】<br>・<strong>by ＋ 時刻・曜日・日</strong>：「（期限）までに（それ以前のどこかで）」<br>・<strong>until ＋ 時刻・曜日・日</strong>：「（その時まで）ずっと」">
+      <div class="q-header">
+        <div><span class="q-num">1</span><span class="q-theme">［期限を表す前置詞］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="sentence-box">
+        Please send this report to Mr. Sato (<input type="text" class="blank-input" autocomplete="off" spellcheck="false">) Friday.
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item"
+      data-ans="for"
+      data-hint="「私のおじは先週、東京を発って大阪へ向かいました」という文です。「（行き先）へ向かって出発する」を表す熟語 look for ではなく、leave A 〇〇 B の形を思い出そう！"
+      data-trans="私のおじは先週、東京から大阪へ向けて出発しました。"
+      data-how="<code>leave A for B</code>（Aを出発してBへ向かう）という熟語の形を使います。<code>leave A from B</code> だと「Bから出発してAを去る」と逆の意味になるので気をつけましょう。"
+      data-rule="【覚える熟語】<br>・<code>leave A for B</code>（Aを発ってBへ向かう）<br>・<code>leave for B</code>（Bへ向けて出発する）">
+      <div class="q-header">
+        <div><span class="q-num">2</span><span class="q-theme">［leave A for B の熟語］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="sentence-box">
+        My uncle left Tokyo (<input type="text" class="blank-input" autocomplete="off" spellcheck="false">) Osaka last week.
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item"
+      data-ans="with"
+      data-hint="「私は長い茶色の髪をした女の子を知っています」という文です。「（特徴・持ち物）を持った・〜している」を表す前置詞はどれでしょう？"
+      data-trans="私は長い茶色の髪をした女の子を知っています。"
+      data-how="「〜を持った、〜している（特徴や持ち物を伴う）」を表すときは <strong>with</strong> を使います。<code>a girl with long brown hair</code> で「長い茶色の髪をした女の子」という意味になります。"
+      data-rule="【with のよく出る意味】<br>・〜と一緒に（<code>play with Ken</code>）<br>・〜を使って（<code>write with a pen</code>）<br>・<strong>〜を持った／〜している</strong>（<code>a boy with glasses</code>：メガネをかけた男の子）">
+      <div class="q-header">
+        <div><span class="q-num">3</span><span class="q-theme">［特徴を表す with］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="sentence-box">
+        I know a girl (<input type="text" class="blank-input" autocomplete="off" spellcheck="false">) long brown hair.
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item"
+      data-ans="from"
+      data-hint="「ここの冬の天気は、沖縄のそれとはとても違います」という文です。「〜と異なる」を表す形容詞 different とセットで使う前置詞は？"
+      data-trans="ここの冬の天気は、沖縄の冬の天気とはとても違います。"
+      data-how="「〜と異なる」は <code>be different from 〜</code> で表します。<code>different</code> の後ろには <strong>from</strong> を入れるのが決まりです（後半の <code>that</code> は前の <code>The weather in winter</code> を指しています）。"
+      data-rule="【覚える熟語】<br>・<code>be different from 〜</code>（〜と異なる・違う）<br>※ <code>different</code> を見たら <strong>from</strong> を思い浮かべましょう！">
+      <div class="q-header">
+        <div><span class="q-num">4</span><span class="q-theme">［be different from 〜］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="sentence-box">
+        The weather in winter here is very different (<input type="text" class="blank-input" autocomplete="off" spellcheck="false">) that in Okinawa.
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item"
+      data-ans="in"
+      data-hint="残った語は「in」です。「彼らは日本語でその歌を歌いました」という文です。「（言語）で」を表す前置詞はどれでしょう？"
+      data-trans="彼らは日本語でその歌を歌いました。"
+      data-how="「英語で」「日本語で」のように<strong>言語を表すときは in</strong> を使います。<code>in Japanese</code>（日本語で）、<code>in English</code>（英語で）のようにセットで覚えましょう。"
+      data-rule="【覚える形】<br>・<code>in Japanese</code>（日本語で）<br>・<code>in English</code>（英語で）<br>※ 「ペンで書く」のときは <code>with a pen</code>、「日本語で話す」のときは <code>in Japanese</code> と使い分けます。">
+      <div class="q-header">
+        <div><span class="q-num">5</span><span class="q-theme">［言語を表す in］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="sentence-box">
+        They sang the song (<input type="text" class="blank-input" autocomplete="off" spellcheck="false">) Japanese.
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+  </div>
+
+  <!-- パート2：熟語・文脈に合った語句選択（5問） -->
+  <div class="section">
+    <div class="section-title">【実戦演習 2】次の6〜10の文の（　）に入る最も適当な語を、下の【語群】から1語ずつ選び、英語で書きなさい。ただし、【語群】の語は一度しか使えない。</div>
+
+    <div class="word-bank">
+      <div class="word-bank-title">【語群】（6〜10で使用）</div>
+      <div class="word-chips">
+        <span class="word-chip">care</span>
+        <span class="word-chip">good</span>
+        <span class="word-chip">interested</span>
+        <span class="word-chip">proud</span>
+        <span class="word-chip">tired</span>
+      </div>
+    </div>
+
+    <div class="q-item"
+      data-ans="interested"
+      data-hint="「私は日本の歴史に興味があります」という文です。後ろに「in」が続いていることに注目しましょう！"
+      data-trans="私は日本の歴史に興味があります。"
+      data-how="「〜に興味がある」は <code>be interested in 〜</code> という熟語で表します。後ろに <code>in</code> があるので、<strong>interested</strong> を選びます。"
+      data-rule="【be動詞 ＋ 形容詞 ＋ 前置詞 のセット】<br>・<code>be interested in 〜</code>（〜に興味がある）<br>・<code>be good at 〜</code>（〜が得意だ・上手だ）<br>・<code>be proud of 〜</code>（〜を誇りに思う）">
+      <div class="q-header">
+        <div><span class="q-num">6</span><span class="q-theme">［be interested in 〜］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="sentence-box">
+        I am (<input type="text" class="blank-input" autocomplete="off" spellcheck="false">) in Japanese history.
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item"
+      data-ans="good"
+      data-hint="「ミキは料理を作るのがとても上手です」という文です。後ろに「at」が続いています！"
+      data-trans="ミキは料理を作るのがとても上手です。"
+      data-how="「〜するのが得意だ・上手だ」は <code>be good at 〜</code> で表します。後ろに <code>at cooking</code> とあるので、<strong>good</strong> を入れます。"
+      data-rule="【覚える熟語】<br>・<code>be good at 〜</code>（〜が得意だ・上手だ）<br>・<code>be good for 〜</code>（〜によい・健康によい）">
+      <div class="q-header">
+        <div><span class="q-num">7</span><span class="q-theme">［be good at 〜］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="sentence-box">
+        Miki is very (<input type="text" class="blank-input" autocomplete="off" spellcheck="false">) at cooking.
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item"
+      data-ans="care"
+      data-hint="「私たちは地球の環境を大切にしなければなりません」という文です。「take 〇〇 of 〜」で「〜の世話をする・大切にする」という意味になります。"
+      data-trans="私たちは地球の環境を大切にしなければなりません。"
+      data-how="「〜の世話をする・大切にする」は <code>take care of 〜</code> という重要熟語です。<code>take</code> と <code>of</code> の間には <strong>care</strong> を入れます。"
+      data-rule="【超頻出の熟語】<br>・<code>take care of 〜</code>（〜の世話をする・大切にする）<br>※ 長文読解や英作文でもよく使う表現なので、丸ごと覚えておきましょう！">
+      <div class="q-header">
+        <div><span class="q-num">8</span><span class="q-theme">［take care of 〜］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="sentence-box">
+        We must take (<input type="text" class="blank-input" autocomplete="off" spellcheck="false">) of the earth's environment.
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item"
+      data-ans="proud"
+      data-hint="「両親は彼の成功をとても誇りに思っています」という文です。後ろに「of」が続いています！"
+      data-trans="彼の両親は、彼の成功をとても誇りに思っています。"
+      data-how="「〜を誇りに思う」は <code>be proud of 〜</code> で表します。後ろに <code>of his success</code> とあるので、<strong>proud</strong> を入れます。"
+      data-rule="【覚える熟語】<br>・<code>be proud of 〜</code>（〜を誇りに思う）<br>※ <code>proud</code> のスペル（<code>p-r-o-u-d</code>）も正確に書けるようにしておきましょう。">
+      <div class="q-header">
+        <div><span class="q-num">9</span><span class="q-theme">［be proud of 〜］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="sentence-box">
+        His parents are very (<input type="text" class="blank-input" autocomplete="off" spellcheck="false">) of his success.
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item"
+      data-ans="tired"
+      data-hint="残った語は「tired」です。「私は昨日、たくさん歩いたのでとても疲れました」という文の意味に合う単語を選びましょう。"
+      data-trans="私は昨日、たくさん歩いたのでとても疲れました。"
+      data-how="「たくさん歩いた（walked a lot）」あとの状態なので、「疲れた（<strong>tired</strong>）」を入れると意味が自然につながります。"
+      data-rule="【気持ち・状態を表す形容詞】<br>・<code>tired</code>（疲れた）<br>・<code>excited</code>（わくわくした・興奮した）<br>・<code>surprised</code>（驚いた）">
+      <div class="q-header">
+        <div><span class="q-num">10</span><span class="q-theme">［文脈に合う形容詞］</span></div>
+        <span class="q-badge">未解答</span>
+      </div>
+      <div class="sentence-box">
+        I was very (<input type="text" class="blank-input" autocomplete="off" spellcheck="false">) because I walked a lot yesterday.
+      </div>
+      <div class="input-actions">
+        <button type="button" class="btn-check" onclick="checkOne(this)">判定する</button>
+        <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+      </div>
+      <div class="hint-text"></div>
+      <div class="feedback"></div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button type="button" class="btn-reset" onclick="resetQuiz()">解答をすべてリセットする</button>
+  </div>
+</div>
+
+<script>
+function buildExplanationHTML(item) {
+  const trans = item.dataset.trans;
+  const how = item.dataset.how;
+  const rule = item.dataset.rule;
+  return `
+    <div class="exp-box">
+      <div class="exp-step"><span class="exp-tag">文の意味</span><br>${trans}</div>
+      <div class="exp-step"><span class="exp-tag">考え方の手順</span><br>${how}</div>
+      <div class="exp-point">${rule}</div>
+    </div>
+  `;
+}
+
+function checkOne(btn) {
+  const item = btn.closest('.q-item');
+  const input = item.querySelector('.blank-input');
+  const ans = item.dataset.ans;
+  const fb = item.querySelector('.feedback');
+  const badge = item.querySelector('.q-badge');
+
+  const userVal = input.value.trim();
+  if (!userVal) {
+    input.focus();
+    return;
+  }
+
+  input.classList.remove('is-correct', 'is-wrong');
+  const expHTML = buildExplanationHTML(item);
+
+  if (userVal === ans) {
+    input.classList.add('is-correct');
+    badge.className = 'q-badge ok';
+    badge.textContent = '〇 正解';
+    fb.className = 'feedback correct';
+    fb.innerHTML = `<strong>〇 正解！</strong>（正解：<code>${ans}</code>）${expHTML}`;
+  } else if (userVal.toLowerCase() === ans.toLowerCase()) {
+    input.classList.add('is-wrong');
+    badge.className = 'q-badge ng';
+    badge.textContent = '惜しい！（大文字・小文字）';
+    fb.className = 'feedback wrong';
+    fb.innerHTML = `<strong>✕ 大文字・小文字に注意！</strong>（あなたの解答：<code>${userVal}</code> ／ 正解：<strong><code>${ans}</code></strong>）<br>スペルは合っています！大文字・小文字を確認しましょう。${expHTML}`;
+  } else {
+    input.classList.add('is-wrong');
+    badge.className = 'q-badge ng';
+    badge.textContent = '✕ 不正解';
+    fb.className = 'feedback wrong';
+    fb.innerHTML = `<strong>✕ 不正解</strong>（あなたの解答：<code>${userVal}</code> ／ 正解：<strong><code>${ans}</code></strong>）${expHTML}`;
+  }
+
+  item.dataset.solved = (userVal === ans) ? 'correct' : 'wrong';
+  updateScoreBar();
+}
+
+function toggleHint(btn) {
+  const item = btn.closest('.q-item');
+  const hintBox = item.querySelector('.hint-text');
+  if (hintBox.style.display === 'block') {
+    hintBox.style.display = 'none';
+    btn.textContent = 'ヒントを見る';
+  } else {
+    hintBox.innerHTML = '💡 <strong>ヒント：</strong>' + item.dataset.hint;
+    hintBox.style.display = 'block';
+    btn.textContent = 'ヒントを隠す';
+  }
+}
+
+function updateScoreBar() {
+  const items = document.querySelectorAll('.q-item');
+  let answered = 0;
+  let correct = 0;
+
+  items.forEach(item => {
+    if (item.dataset.solved) {
+      answered++;
+      if (item.dataset.solved === 'correct') {
+        correct++;
+      }
+    }
+  });
+
+  document.getElementById('answered-count').textContent = answered;
+  document.getElementById('correct-count').textContent = correct;
+}
+
+document.querySelectorAll('.blank-input').forEach(inp => {
+  inp.addEventListener('keydown', function(e) {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      const btn = this.closest('.q-item').querySelector('.btn-check');
+      checkOne(btn);
+    }
+  });
+});
+
+function resetQuiz() {
+  document.querySelectorAll('.q-item').forEach(item => {
+    delete item.dataset.solved;
+    const inp = item.querySelector('.blank-input');
+    inp.value = '';
+    inp.classList.remove('is-correct', 'is-wrong');
+    const fb = item.querySelector('.feedback');
+    fb.className = 'feedback';
+    fb.innerHTML = '';
+    const badge = item.querySelector('.q-badge');
+    badge.className = 'q-badge';
+    badge.textContent = '未解答';
+    const hintBox = item.querySelector('.hint-text');
+    hintBox.style.display = 'none';
+    const hintBtn = item.querySelector('.btn-hint');
+    hintBtn.textContent = 'ヒントを見る';
+  });
+  updateScoreBar();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+</script>
+</body>
+</html>
