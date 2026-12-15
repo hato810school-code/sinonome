@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>松山東雲高等学校 推薦入試【英語】大問(一) 対策ドリル</title>
+<style>
+  :root {
+    --primary: #1e40af;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --accent-light: #f0fdfa;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #cbd5e1;
+    --correct: #15803d;
+    --correct-bg: #dcfce7;
+    --wrong: #b91c1c;
+    --wrong-bg: #fee2e2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    margin: 0;
+    padding: 20px;
+  }
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  header {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: #fff;
+    padding: 24px 28px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.15);
+  }
+  header h1 {
+    margin: 0 0 8px 0;
+    font-size: 1.45rem;
+  }
+  header p {
+    margin: 0;
+    font-size: 0.95rem;
+    opacity: 0.92;
+  }
+  .point-box {
+    background: var(--accent-light);
+    border-left: 5px solid var(--accent);
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+  }
+  .point-box h2 {
+    margin: 0 0 8px 0;
+    font-size: 1.05rem;
+    color: var(--accent);
+  }
+  .point-box ul {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 0.93rem;
+  }
+  .section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+  }
+  .section-title {
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: var(--primary);
+    border-bottom: 2px solid var(--primary-light);
+    padding-bottom: 8px;
+    margin: 0 0 16px 0;
+  }
+  .q-item {
+    padding: 16px 0;
+    border-bottom: 1px dashed #e2e8f0;
+  }
+  .q-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+  .q-num {
+    font-weight: bold;
+    color: var(--primary);
+    margin-right: 6px;
+  }
+  .dialogue, .sentence {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 1.08rem;
+    background: #f1f5f9;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin: 8px 0 12px 0;
+  }
+  .stress-word {
+    display: inline-block;
+    border-bottom: 2px solid #334155;
+    padding: 0 2px;
+    font-weight: bold;
+  }
+  .stress-label {
+    font-family: "Hiragino Kaku Gothic ProN", sans-serif;
+    font-size: 0.78rem;
+    color: var(--primary);
+    font-weight: bold;
+    margin-right: 2px;
+  }
+  .slash-mark {
+    display: inline-block;
+    background: #dbeafe;
+    color: var(--primary);
+    font-family: "Hiragino Kaku Gothic ProN", sans-serif;
+    font-size: 0.82rem;
+    font-weight: bold;
+    padding: 1px 7px;
+    border-radius: 4px;
+    margin: 0 4px;
+  }
+  .choices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 8px;
+  }
+  .choice-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #fff;
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    padding: 7px 14px;
+    cursor: pointer;
+    transition: all 0.15s;
+    font-size: 0.98rem;
+  }
+  .choice-label:hover {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+  .choice-label input {
+    accent-color: var(--primary);
+  }
+  u {
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+    font-weight: bold;
+    color: #0f172a;
+  }
+  .feedback {
+    display: none;
+    margin-top: 12px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 0.93rem;
+  }
+  .feedback.correct {
+    display: block;
+    background: var(--correct-bg);
+    color: var(--correct);
+    border: 1px solid #86efac;
+  }
+  .feedback.wrong {
+    display: block;
+    background: var(--wrong-bg);
+    color: var(--wrong);
+    border: 1px solid #fca5a5;
+  }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin: 28px 0;
+  }
+  button {
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 12px 26px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.1s, opacity 0.15s;
+  }
+  button:active { transform: scale(0.98); }
+  .btn-grade {
+    background: var(--primary);
+    color: #fff;
+    box-shadow: 0 3px 10px rgba(37, 99, 235, 0.25);
+  }
+  .btn-reset {
+    background: #e2e8f0;
+    color: #334155;
+  }
+  #score-board {
+    display: none;
+    text-align: center;
+    background: #fff;
+    border: 2px solid var(--primary);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 24px;
+  }
+  #score-board h3 {
+    margin: 0 0 6px 0;
+    font-size: 1.3rem;
+    color: var(--primary);
+  }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .controls, #score-board { display: none !important; }
+    .section { box-shadow: none; border: 1px solid #999; page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>松山東雲高等学校 推薦入試【英語】大問(一) 対策演習</h1>
+    <p>出題傾向：1. 文強勢（プロミネンス） ／ 2. 発音（母音・子音） ／ 3. 文の区切り（ポーズ）</p>
+  </header>
+
+  <div class="point-box">
+    <h2>出題傾向と攻略の3大ポイント</h2>
+    <ul>
+      <li><strong>1. 文強勢：</strong>対話文の中で「相手が新しく尋ねた情報・対比している語・訂正する語」を最も強く読みます（すでに会話に出た単語や代名詞・冠詞は弱く読みます）。</li>
+      <li><strong>2. 発音：</strong>入試対策講座でも強調された <code>[oʊ]（オウ）</code> と <code>[ɔː]（オー）</code> の違い、<code>[ɑːr]（あかるいアー：heartなど）</code> と <code>[ɜːr]（くらいアー：earth, first, wordなど）</code>、さらに <code>ch</code>（3種類）と <code>th</code>（無声音・有声音）が頻出です。</li>
+      <li><strong>3. 文の区切り：</strong>長い主語のかたまり（後置修飾など）の直後や、意味のまとまり（句・節）の切れ目で1か所区切ります。</li>
+    </ul>
+  </div>
+
+  <div id="score-board">
+    <h3 id="score-text"></h3>
+    <p id="score-msg"></p>
+  </div>
+
+  <!-- 大問1-1 文強勢 -->
+  <div class="section">
+    <div class="section-title">1 次の(1)〜(4)の対話文を読むとき、最も強く読むものをア〜エの中からそれぞれ一つずつ選びなさい。</div>
+
+    <div class="q-item" data-q="q1_1" data-ans="ウ" data-exp="Aが「今週末（this weekend）何をする予定？」と尋ね、Bが「土曜日に（on Saturday）映画を観に行く」と具体的な曜日・予定を答えているため、新情報である Saturday（ウ）を最も強く読みます。">
+      <div><span class="q-num">(1)</span></div>
+      <div class="dialogue">
+        A: What are you going to do this weekend?<br>
+        B: <span class="stress-label">[ア]</span><span class="stress-word">I'm</span> going to <span class="stress-label">[イ]</span><span class="stress-word">see</span> a movie with my friend on <span class="stress-label">[ウ]</span><span class="stress-word">Saturday</span> <span class="stress-label">[エ]</span><span class="stress-word">morning</span>.
+      </div>
+      <div class="choices">
+        <label class="choice-label"><input type="radio" name="q1_1" value="ア"> ア (I'm)</label>
+        <label class="choice-label"><input type="radio" name="q1_1" value="イ"> イ (see)</label>
+        <label class="choice-label"><input type="radio" name="q1_1" value="ウ"> ウ (Saturday)</label>
+        <label class="choice-label"><input type="radio" name="q1_1" value="エ"> エ (morning)</label>
+      </div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item" data-q="q1_2" data-ans="イ" data-exp="Aが「昨日、松山の天気はどうでしたか？（How was the weather...）」と尋ねているので、答えの核心である sunny（晴れ：イ）を最も強く読みます。">
+      <div><span class="q-num">(2)</span></div>
+      <div class="dialogue">
+        A: How was the weather in Matsuyama yesterday?<br>
+        B: <span class="stress-label">[ア]</span><span class="stress-word">It</span> was very <span class="stress-label">[イ]</span><span class="stress-word">sunny</span> <span class="stress-label">[ウ]</span><span class="stress-word">in</span> <span class="stress-label">[エ]</span><span class="stress-word">Matsuyama</span>.
+      </div>
+      <div class="choices">
+        <label class="choice-label"><input type="radio" name="q1_2" value="ア"> ア (It)</label>
+        <label class="choice-label"><input type="radio" name="q1_2" value="イ"> イ (sunny)</label>
+        <label class="choice-label"><input type="radio" name="q1_2" value="ウ"> ウ (in)</label>
+        <label class="choice-label"><input type="radio" name="q1_2" value="エ"> エ (Matsuyama)</label>
+      </div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item" data-q="q1_3" data-ans="ア" data-exp="Aの「君の兄（brother）がテニス部？」という勘違いに対して、Bが「いいえ、私の妹（sister）です」と訂正しているため、対比される sister（ア）を最も強く読みます。">
+      <div><span class="q-num">(3)</span></div>
+      <div class="dialogue">
+        A: Is your brother on the tennis team?<br>
+        B: No. My <span class="stress-label">[ア]</span><span class="stress-word">sister</span> <span class="stress-label">[イ]</span><span class="stress-word">is</span> <span class="stress-label">[ウ]</span><span class="stress-word">on</span> the <span class="stress-label">[エ]</span><span class="stress-word">team</span>.
+      </div>
+      <div class="choices">
+        <label class="choice-label"><input type="radio" name="q1_3" value="ア"> ア (sister)</label>
+        <label class="choice-label"><input type="radio" name="q1_3" value="イ"> イ (is)</label>
+        <label class="choice-label"><input type="radio" name="q1_3" value="ウ"> ウ (on)</label>
+        <label class="choice-label"><input type="radio" name="q1_3" value="エ"> エ (team)</label>
+      </div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item" data-q="q1_4" data-ans="エ" data-exp="Aが「何冊の本を（How many books）」と数量を尋ねているので、数字を表す three（エ）を最も強く読みます。books は質問文にすでに出ているため弱く読みます。">
+      <div><span class="q-num">(4)</span></div>
+      <div class="dialogue">
+        A: How many books did you borrow from the library?<br>
+        B: <span class="stress-label">[ア]</span><span class="stress-word">I</span> <span class="stress-label">[イ]</span><span class="stress-word">borrowed</span> <span class="stress-label">[ウ]</span><span class="stress-word">only</span> <span class="stress-label">[エ]</span><span class="stress-word">three</span> books.
+      </div>
+      <div class="choices">
+        <label class="choice-label"><input type="radio" name="q1_4" value="ア"> ア (I)</label>
+        <label class="choice-label"><input type="radio" name="q1_4" value="イ"> イ (borrowed)</label>
+        <label class="choice-label"><input type="radio" name="q1_4" value="ウ"> ウ (only)</label>
+        <label class="choice-label"><input type="radio" name="q1_4" value="エ"> エ (three)</label>
+      </div>
+      <div class="feedback"></div>
+    </div>
+  </div>
+
+  <!-- 大問1-2 発音 -->
+  <div class="section">
+    <div class="section-title">2 次の(1)〜(4)の各組で、下線部の発音が他と異なるものをア〜エの中からそれぞれ一つずつ選びなさい。</div>
+
+    <div class="q-item" data-q="q2_1" data-ans="イ" data-exp="イの road のみ [oʊ]（オウ）と発音します。ア abroad、ウ ball、エ cost はすべて [ɔː]（オー）の発音です。">
+      <div><span class="q-num">(1)</span></div>
+      <div class="choices">
+        <label class="choice-label"><input type="radio" name="q2_1" value="ア"> ア abr<u>oa</u>d</label>
+        <label class="choice-label"><input type="radio" name="q2_1" value="イ"> イ r<u>oa</u>d</label>
+        <label class="choice-label"><input type="radio" name="q2_1" value="ウ"> ウ b<u>a</u>ll</label>
+        <label class="choice-label"><input type="radio" name="q2_1" value="エ"> エ c<u>o</u>st</label>
+      </div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item" data-q="q2_2" data-ans="ウ" data-exp="ウの heart のみ [ɑːr]（あかるいアー）と発音します。ア first、イ earth、エ word はすべて [ɜːr]（くらいアー）の発音です。">
+      <div><span class="q-num">(2)</span></div>
+      <div class="choices">
+        <label class="choice-label"><input type="radio" name="q2_2" value="ア"> ア f<u>ir</u>st</label>
+        <label class="choice-label"><input type="radio" name="q2_2" value="イ"> イ <u>ear</u>th</label>
+        <label class="choice-label"><input type="radio" name="q2_2" value="ウ"> ウ h<u>ear</u>t</label>
+        <label class="choice-label"><input type="radio" name="q2_2" value="エ"> エ w<u>or</u>d</label>
+      </div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item" data-q="q2_3" data-ans="ア" data-exp="アの machine のみ [ʃ]（シュ）と発音します（chef と同じグループ）。イ kitchen、ウ cheese、エ cherry はすべて [tʃ]（チュ）の発音です。">
+      <div><span class="q-num">(3)</span></div>
+      <div class="choices">
+        <label class="choice-label"><input type="radio" name="q2_3" value="ア"> ア ma<u>ch</u>ine</label>
+        <label class="choice-label"><input type="radio" name="q2_3" value="イ"> イ kit<u>ch</u>en</label>
+        <label class="choice-label"><input type="radio" name="q2_3" value="ウ"> ウ <u>ch</u>eese</label>
+        <label class="choice-label"><input type="radio" name="q2_3" value="エ"> エ <u>ch</u>erry</label>
+      </div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item" data-q="q2_4" data-ans="エ" data-exp="エの that のみ有声音 [ð]（ザ行に近い音）で発音します。ア thought、イ thing、ウ fifth はすべて無声音 [θ]（スに近い音）です。">
+      <div><span class="q-num">(4)</span></div>
+      <div class="choices">
+        <label class="choice-label"><input type="radio" name="q2_4" value="ア"> ア <u>th</u>ought</label>
+        <label class="choice-label"><input type="radio" name="q2_4" value="イ"> イ <u>th</u>ing</label>
+        <label class="choice-label"><input type="radio" name="q2_4" value="ウ"> ウ fif<u>th</u></label>
+        <label class="choice-label"><input type="radio" name="q2_4" value="エ"> エ <u>th</u>at</label>
+      </div>
+      <div class="feedback"></div>
+    </div>
+  </div>
+
+  <!-- 大問1-3 文の区切り -->
+  <div class="section">
+    <div class="section-title">3 次の(1)〜(4)の英文を読むとき、1か所区切るとすればどこが最も適当か。ア〜エの中からそれぞれ一つずつ選びなさい。</div>
+
+    <div class="q-item" data-q="q3_1" data-ans="ウ" data-exp="「昨日図書館で本を読んでいた少女（The girl reading a book in the library yesterday）」までが長い主語のかたまりです。動詞 is の直前（ウ）で区切るのが最も自然です。">
+      <div><span class="q-num">(1)</span></div>
+      <div class="sentence">
+        The girl <span class="slash-mark">/ ア</span> reading a book <span class="slash-mark">/ イ</span> in the library yesterday <span class="slash-mark">/ ウ</span> is <span class="slash-mark">/ エ</span> my classmate.
+      </div>
+      <div class="choices">
+        <label class="choice-label"><input type="radio" name="q3_1" value="ア"> ア</label>
+        <label class="choice-label"><input type="radio" name="q3_1" value="イ"> イ</label>
+        <label class="choice-label"><input type="radio" name="q3_1" value="ウ"> ウ</label>
+        <label class="choice-label"><input type="radio" name="q3_1" value="エ"> エ</label>
+      </div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item" data-q="q3_2" data-ans="ウ" data-exp="「駅へ行く道（the way to the station）」までが tell me の目的語のかたまりです。その後の丁寧表現 please の前（ウ）で息継ぎ（区切り）を入れるのが最も自然です。">
+      <div><span class="q-num">(2)</span></div>
+      <div class="sentence">
+        Could you <span class="slash-mark">/ ア</span> tell me <span class="slash-mark">/ イ</span> the way to the station, <span class="slash-mark">/ ウ</span> please? <span class="slash-mark">/ エ</span>
+      </div>
+      <div class="choices">
+        <label class="choice-label"><input type="radio" name="q3_2" value="ア"> ア</label>
+        <label class="choice-label"><input type="radio" name="q3_2" value="イ"> イ</label>
+        <label class="choice-label"><input type="radio" name="q3_2" value="ウ"> ウ</label>
+        <label class="choice-label"><input type="radio" name="q3_2" value="エ"> エ</label>
+      </div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item" data-q="q3_3" data-ans="イ" data-exp="「私たちは松山駅に早く着いた（We arrived at Matsuyama Station early）」という文のまとまりの後、目的を表す不定詞句（to catch the first train：始発列車に乗るために）の直前（イ）で区切ります。">
+      <div><span class="q-num">(3)</span></div>
+      <div class="sentence">
+        We arrived <span class="slash-mark">/ ア</span> at Matsuyama Station early <span class="slash-mark">/ イ</span> to catch <span class="slash-mark">/ ウ</span> the first <span class="slash-mark">/ エ</span> train.
+      </div>
+      <div class="choices">
+        <label class="choice-label"><input type="radio" name="q3_3" value="ア"> ア</label>
+        <label class="choice-label"><input type="radio" name="q3_3" value="イ"> イ</label>
+        <label class="choice-label"><input type="radio" name="q3_3" value="ウ"> ウ</label>
+        <label class="choice-label"><input type="radio" name="q3_3" value="エ"> エ</label>
+      </div>
+      <div class="feedback"></div>
+    </div>
+
+    <div class="q-item" data-q="q3_4" data-ans="ウ" data-exp="従属接続詞 When から始まる「彼が部屋に入ったとき（When he entered the room）」という副詞節の終わり（カンマの位置＝ウ）で区切るのが原則です。">
+      <div><span class="q-num">(4)</span></div>
+      <div class="sentence">
+        When <span class="slash-mark">/ ア</span> he entered <span class="slash-mark">/ イ</span> the room, <span class="slash-mark">/ ウ</span> everyone <span class="slash-mark">/ エ</span> looked at him.
+      </div>
+      <div class="choices">
+        <label class="choice-label"><input type="radio" name="q3_4" value="ア"> ア</label>
+        <label class="choice-label"><input type="radio" name="q3_4" value="イ"> イ</label>
+        <label class="choice-label"><input type="radio" name="q3_4" value="ウ"> ウ</label>
+        <label class="choice-label"><input type="radio" name="q3_4" value="エ"> エ</label>
+      </div>
+      <div class="feedback"></div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button type="button" class="btn-grade" onclick="gradeQuiz()">採点して解説を見る</button>
+    <button type="button" class="btn-reset" onclick="resetQuiz()">解答をリセット</button>
+  </div>
+</div>
+
+<script>
+function gradeQuiz() {
+  const items = document.querySelectorAll('.q-item');
+  let score = 0;
+  let total = items.length;
+  let unanswered = 0;
+
+  items.forEach(item => {
+    const qName = item.dataset.q;
+    const ans = item.dataset.ans;
+    const exp = item.dataset.exp;
+    const selected = item.querySelector(`input[name="${qName}"]:checked`);
+    const fb = item.querySelector('.feedback');
+
+    if (!selected) {
+      unanswered++;
+      fb.className = 'feedback wrong';
+      fb.innerHTML = `<strong>未解答です。</strong> 正解：<strong>${ans}</strong><br>${exp}`;
+    } else if (selected.value === ans) {
+      score++;
+      fb.className = 'feedback correct';
+      fb.innerHTML = `<strong>〇 正解！</strong>（正解：${ans}）<br>${exp}`;
+    } else {
+      fb.className = 'feedback wrong';
+      fb.innerHTML = `<strong>✕ 不正解</strong>（あなたの解答：${selected.value} ／ 正解：<strong>${ans}</strong>）<br>${exp}`;
+    }
+  });
+
+  const board = document.getElementById('score-board');
+  const scoreText = document.getElementById('score-text');
+  const scoreMsg = document.getElementById('score-msg');
+  board.style.display = 'block';
+  scoreText.textContent = `得点結果：${total}問中 ${score}問正解！`;
+
+  if (score === total) {
+    scoreMsg.textContent = '完璧です！松山東雲高校・推薦入試の大問(一)はバッチリ得点源にできます！';
+  } else if (score >= 9) {
+    scoreMsg.textContent = '素晴らしい仕上がりです！間違えた問題のポイントだけ確認しておきましょう。';
+  } else {
+    scoreMsg.textContent = '解説のルール（新情報の強勢・発音の分類・意味の切れ目）を確認して、もう一度挑戦してみましょう！';
+  }
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function resetQuiz() {
+  document.querySelectorAll('input[type="radio"]').forEach(el => el.checked = false);
+  document.querySelectorAll('.feedback').forEach(fb => {
+    fb.className = 'feedback';
+    fb.innerHTML = '';
+  });
+  document.getElementById('score-board').style.display = 'none';
+}
+</script>
+</body>
+</html>
