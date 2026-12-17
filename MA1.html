@@ -1,0 +1,2036 @@
+<!doctype html>
+<html lang="ja">
+ <head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self' 'unsafe-inline' blob: https://cdn.tailwindcss.com/3.4.17 https://unpkg.com/lucide@1.43.0/dist/umd/ https://unpkg.com/leaflet@1.9.4/dist/ https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/ https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/ https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/ https://cdn.jsdelivr.net/npm/plotly.js-dist-min@2.32.0/ https://cdn.jsdelivr.net/npm/echarts@6.1.0/dist/ https://cdn.jsdelivr.net/npm/scrollama@3.2.0/build/ https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/ https://cdn.jsdelivr.net/npm/mathjs@12.4.3/lib/browser/ https://cdn.jsdelivr.net/npm/three@0.160.0/build/ https://cdn.jsdelivr.net/npm/tone@14.9.17/build/ https://cdn.jsdelivr.net/npm/matter-js@0.19.0/build/ https://cdn.jsdelivr.net/npm/cannon-es@0.20.0/dist/ https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/ https://cdn.jsdelivr.net/npm/cytoscape@3.34.3/dist/ https://unpkg.com/roughjs@4.6.6/bundled/;style-src 'self' 'unsafe-inline' https://fonts.googleapis.com/css https://fonts.googleapis.com/css2 https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/ https://unpkg.com/leaflet@1.9.4/dist/ https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/ https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.46.0/dist/ https://cdn.jsdelivr.net/npm/iconoir@7.12.1/css/;img-src 'self' blob: data: https://unpkg.com/leaflet@1.9.4/dist/images/ https://cdn.jsdelivr.net/npm/heroicons@2.2.0/ https://lh3.googleusercontent.com https://contribution.usercontent.google.com https://lh3.google.com/rd-notebooklm/ https://lh3-dz.googleusercontent.com/notebooklm-qual/ https://lh3-dz.sandbox.google.com/rd-notebooklm-qual/ https://lh3-dy.googleusercontent.com/notebooklm/ https://lh3-dy.sandbox.google.com/rd-notebooklm/;font-src 'self' data: https://fonts.gstatic.com/s/ https://fonts.gstatic.com/l/ https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/fonts/ https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/ https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.46.0/dist/fonts/ https://www.gstatic.com/external_hosted/katex/dist/fonts/;connect-src 'self' https://cdn.jsdelivr.net/npm/us-atlas@3.0.1/ https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/ https://cdn.jsdelivr.net/npm/plotly.js@2.32.0/dist/topojson/;frame-src 'none';media-src 'self' blob: data:;object-src 'none';base-uri 'none';form-action 'none';worker-src 'self' blob:">
+  <script>document.addEventListener('securitypolicyviolation',function(e){try{var u=e.blockedURI||'',s=e.sourceFile||'';if(!/^https?:/i.test(u)||/^(chrome|moz|safari|safari-web)-extension(:|$)/i.test(s)){return;}window.parent.postMessage({version:'1.0',action:'ResourceBlocked',payload:{uri:u,directive:e.effectiveDirective||''}},'*');}catch(_){}});</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="haven">
+  <title>松山東雲高等学校 推薦入試 数学 インタラクティブ対策問題集</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&amp;family=Outfit:wght@300;400;500;600&amp;family=Hanken+Grotesk:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/katex.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/katex.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/contrib/auto-render.min.js"></script>
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Haven style tokens */
+      --background: #f5f6f5;
+      --surface-container-low: #ffffff;
+      --surface-container: #e3ebe2;
+      --surface-container-high: #dbe2dd;
+
+      --on-surface: #23272a;
+      --on-surface-variant: #5c6468;
+
+      --outline: #c9d0cc;
+      --outline-variant: #dde2df;
+
+      --primary: #3c5a6e;
+      --on-primary: #ffffff;
+      --primary-container: #e2e9ee;
+      --on-primary-container: #2a4152;
+      --secondary: #4f6b53;
+      --tertiary: #5f7c63;
+      --error: #a63d32;
+      --on-error: #ffffff;
+
+      --data-1: #3c5a6e;
+      --data-2: #5f7c63;
+      --data-3: #a8694a;
+      --data-4: #8a7a68;
+      --data-context: #c3cac6;
+
+      --font-headline: 'Noto Sans JP', 'Outfit', sans-serif;
+      --font-body: 'Noto Sans JP', 'Hanken Grotesk', sans-serif;
+      --font-label: 'Noto Sans JP', 'Outfit', sans-serif;
+
+      --rounded: 0.375rem;
+      --rounded-lg: 0.5rem;
+      --rounded-full: 9999px;
+
+      --hairline: 1px solid var(--outline-variant);
+      --hairline-control: 1px solid var(--outline);
+      --elevation: none;
+
+      /* Semantic & shared tokens */
+      --positive: #2d6a4f;
+      --positive-container: #e6f2ec;
+      --on-positive-container: #1b4332;
+      --warning: #8c5a12;
+      --warning-container: #fdf4e3;
+      --on-warning-container: #5c3a08;
+      --error-container: #fae8e6;
+      --on-error-container: #742219;
+      --focus: #3c5a6e;
+
+      /* Focused Tool type scale */
+      --display-size: clamp(1.5rem, 1.25rem + 1.1vw, 2.125rem);
+      --headline-size: clamp(1.2rem, 1.05rem + 0.5vw, 1.45rem);
+      --subhead-size: clamp(1.025rem, 0.96rem + 0.25vw, 1.15rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.78rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { overflow-x: clip; margin: 0; padding: 0; }
+    header { position: static !important; }
+
+    body {
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+    }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-lg);
+      padding: var(--space-lg);
+      max-width: 1080px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Typography */
+    .headline-main {
+      font-family: var(--font-headline);
+      font-size: var(--display-size);
+      font-weight: 400;
+      letter-spacing: -0.015em;
+      line-height: 1.2;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .headline-main strong { font-weight: 700; }
+
+    .headline-sec {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 500;
+      line-height: 1.3;
+      color: var(--on-surface);
+      margin: 0;
+    }
+
+    .label-quiet {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      text-transform: none;
+      color: var(--on-surface-variant);
+    }
+
+    .caption-sage {
+      font-family: var(--font-body);
+      font-weight: 500;
+      color: var(--secondary);
+      margin: var(--space-xs) 0 0 0;
+      font-size: 0.9375rem;
+    }
+
+    /* Hairline Panel */
+    .panel {
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--elevation);
+      padding: var(--space-lg);
+    }
+
+    .panel-header {
+      padding-bottom: var(--space-md);
+      border-bottom: var(--hairline);
+    }
+
+    .scope-note {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-xs);
+      margin-top: var(--space-sm);
+      padding: var(--space-xs) var(--space-sm);
+      background: var(--surface-container);
+      color: var(--secondary);
+      border-radius: var(--rounded);
+      font-size: 0.8125rem;
+      font-weight: 500;
+    }
+
+    /* Progress & Summary Strip */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(175px, 100%), 1fr));
+      gap: var(--space-md);
+      margin-bottom: var(--space-md);
+    }
+
+    .stat-tile {
+      padding: var(--space-sm) var(--space-md);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      background: var(--background);
+    }
+
+    .stat-value {
+      font-family: var(--font-label);
+      font-size: 1.5rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface);
+      line-height: 1.2;
+      margin-top: var(--space-xs);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: var(--outline-variant);
+      border-radius: var(--rounded-full);
+      overflow: hidden;
+      margin-bottom: var(--space-md);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--primary);
+      border-radius: var(--rounded-full);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+
+    /* Filter & Action Bar */
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    /* Buttons (44px+ touch targets) */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: 0.5rem 1rem;
+      border-radius: var(--rounded);
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      border: var(--hairline-control);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+      text-decoration: none;
+    }
+
+    .btn:hover:not(:disabled) {
+      background: var(--surface-container-high);
+    }
+
+    .btn:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: var(--on-primary-container);
+      border-color: var(--on-primary-container);
+    }
+
+    .btn-active-filter {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: var(--primary);
+      font-weight: 600;
+    }
+
+    .btn-review {
+      background: var(--warning-container);
+      color: var(--on-warning-container);
+      border-color: var(--warning);
+    }
+    .btn-review:hover:not(:disabled) {
+      background: var(--surface-container-high);
+    }
+    .btn-review.btn-active-filter {
+      background: var(--warning);
+      color: var(--on-primary);
+    }
+
+    .btn-danger-outline {
+      color: var(--error);
+      border-color: var(--outline);
+    }
+    .btn-danger-outline[data-armed="true"] {
+      background: var(--error);
+      color: var(--on-error);
+      border-color: var(--error);
+    }
+
+    /* Question Map Grid (1-12) */
+    .q-map-section {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+
+    .q-map-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .q-nav-btn {
+      min-width: 44px;
+      min-height: 44px;
+      padding: 0 0.65rem;
+      border-radius: var(--rounded);
+      border: var(--hairline-control);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: 0.875rem;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      transition: background-color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+
+    .q-nav-btn:hover {
+      background: var(--surface-container-high);
+    }
+
+    .q-nav-btn:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .q-nav-btn.is-current {
+      box-shadow: 0 0 0 2px var(--primary);
+      border-color: var(--primary);
+      font-weight: 700;
+    }
+
+    .q-nav-btn.is-correct {
+      background: var(--positive-container);
+      color: var(--on-positive-container);
+      border-color: var(--positive);
+    }
+
+    .q-nav-btn.is-wrong {
+      background: var(--error-container);
+      color: var(--on-error-container);
+      border-color: var(--error);
+    }
+
+    /* Workspace Layout */
+    .workspace-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-lg);
+    }
+
+    /* Active Question Card */
+    .q-meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      padding-bottom: var(--space-md);
+      border-bottom: var(--hairline);
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.25rem 0.7rem;
+      border-radius: var(--rounded-full);
+      font-size: 0.8125rem;
+      font-weight: 500;
+    }
+
+    .tag-section {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+
+    .tag-topic {
+      background: var(--surface-container);
+      color: var(--secondary);
+    }
+
+    .tag-diff {
+      background: var(--background);
+      border: var(--hairline);
+      color: var(--on-surface-variant);
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 0.25rem 0.75rem;
+      border-radius: var(--rounded-full);
+      font-size: 0.8125rem;
+      font-weight: 600;
+    }
+    .status-unanswered {
+      background: var(--background);
+      color: var(--on-surface-variant);
+    }
+    .status-correct {
+      background: var(--positive-container);
+      color: var(--on-positive-container);
+    }
+    .status-wrong {
+      background: var(--error-container);
+      color: var(--on-error-container);
+    }
+
+    .q-prompt-area {
+      padding: var(--space-lg) 0 var(--space-md) 0;
+    }
+
+    .q-number-title {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 600;
+      color: var(--primary);
+      margin: 0 0 var(--space-sm) 0;
+    }
+
+    .q-prompt-text {
+      font-size: 1.05rem;
+      line-height: 1.75;
+      color: var(--on-surface);
+      max-width: 68ch;
+      margin: 0;
+    }
+
+    .q-note {
+      margin-top: var(--space-sm);
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+    }
+
+    /* Diagram Container */
+    .diagram-box {
+      margin-top: var(--space-md);
+      padding: var(--space-md);
+      background: var(--background);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      overflow-x: auto;
+    }
+
+    .diagram-box svg {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .diagram-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    /* Hint Drawer */
+    .hint-area {
+      margin: var(--space-sm) 0 var(--space-md) 0;
+    }
+
+    .hint-box {
+      margin-top: var(--space-sm);
+      padding: var(--space-md);
+      background: var(--warning-container);
+      border-left: 3px solid var(--warning);
+      border-radius: var(--rounded);
+      color: var(--on-warning-container);
+      font-size: 0.9375rem;
+    }
+
+    /* Options Grid */
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-sm);
+      margin-top: var(--space-md);
+    }
+
+    .option-btn {
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+      width: 100%;
+      min-height: 54px;
+      padding: 0.75rem 1rem;
+      text-align: left;
+      background: var(--surface-container-low);
+      border: var(--hairline-control);
+      border-radius: var(--rounded);
+      color: var(--on-surface);
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+
+    .option-btn:hover {
+      background: var(--surface-container-high);
+      border-color: var(--primary);
+    }
+
+    .option-btn:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .option-symbol {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 30px;
+      height: 30px;
+      border-radius: var(--rounded-full);
+      background: var(--background);
+      border: var(--hairline);
+      font-weight: 600;
+      font-size: 0.875rem;
+      color: var(--primary);
+    }
+
+    .option-btn.opt-selected-correct {
+      background: var(--positive-container);
+      border-color: var(--positive);
+      color: var(--on-positive-container);
+      font-weight: 600;
+    }
+    .option-btn.opt-selected-correct .option-symbol {
+      background: var(--positive);
+      color: var(--on-primary);
+      border-color: var(--positive);
+    }
+
+    .option-btn.opt-selected-wrong {
+      background: var(--error-container);
+      border-color: var(--error);
+      color: var(--on-error-container);
+    }
+    .option-btn.opt-selected-wrong .option-symbol {
+      background: var(--error);
+      color: var(--on-error);
+      border-color: var(--error);
+    }
+
+    .option-btn.opt-reveal-correct {
+      background: var(--positive-container);
+      border-color: var(--positive);
+    }
+    .option-btn.opt-reveal-correct .option-symbol {
+      background: var(--positive);
+      color: var(--on-primary);
+      border-color: var(--positive);
+    }
+
+    /* Feedback Banner */
+    .feedback-banner {
+      margin-top: var(--space-md);
+      padding: var(--space-md);
+      border-radius: var(--rounded);
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      font-weight: 600;
+    }
+    .feedback-correct {
+      background: var(--positive-container);
+      color: var(--on-positive-container);
+    }
+    .feedback-wrong {
+      background: var(--error-container);
+      color: var(--on-error-container);
+    }
+
+    /* 3-Step Gentle Explanation */
+    .explanation-section {
+      margin-top: var(--space-lg);
+      padding-top: var(--space-lg);
+      border-top: var(--hairline);
+      animation: fadeSlideIn var(--dur-short) var(--ease-out);
+    }
+
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .exp-header-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+
+    .step-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .step-item {
+      padding-left: var(--space-md);
+      border-left: 3px solid var(--primary);
+    }
+
+    .step-item.step-check {
+      border-left-color: var(--secondary);
+    }
+
+    .step-title {
+      font-family: var(--font-label);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin: 0 0 var(--space-xs) 0;
+    }
+
+    .step-item.step-check .step-title {
+      color: var(--secondary);
+    }
+
+    .step-body {
+      font-size: 0.96rem;
+      line-height: 1.75;
+      color: var(--on-surface);
+      max-width: 68ch;
+      margin: 0;
+    }
+
+    .step-body p {
+      margin: 0 0 var(--space-xs) 0;
+    }
+    .step-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Descriptive Answer Checklist (Q7 & Q12) */
+    .descriptive-block {
+      margin-top: var(--space-lg);
+      padding-top: var(--space-lg);
+      border-top: var(--hairline);
+    }
+
+    .checklist-items {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      margin: var(--space-md) 0;
+    }
+
+    .check-label {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--background);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .check-label:hover {
+      background: var(--surface-container-high);
+    }
+    .check-label input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      margin-top: 2px;
+      accent-color: var(--primary);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .model-answer-box {
+      padding: var(--space-md);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-radius: var(--rounded);
+      font-size: 0.9375rem;
+      line-height: 1.75;
+    }
+
+    /* Card Bottom Navigation */
+    .card-footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      margin-top: var(--space-lg);
+      padding-top: var(--space-md);
+      border-top: var(--hairline);
+    }
+
+    /* Empty Review State */
+    .empty-state {
+      padding: var(--space-xl) var(--space-md);
+      text-align: left;
+    }
+
+    /* Section Breakdown Table */
+    .breakdown-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: var(--space-md);
+    }
+    .breakdown-table th,
+    .breakdown-table td {
+      padding: var(--space-sm) var(--space-md);
+      border-bottom: var(--hairline);
+      text-align: left;
+      font-size: 0.925rem;
+    }
+    .breakdown-table th {
+      font-family: var(--font-label);
+      font-weight: 500;
+      color: var(--on-surface-variant);
+      font-size: var(--label-size);
+    }
+    .breakdown-table td.num {
+      font-variant-numeric: tabular-nums;
+      font-weight: 500;
+    }
+
+    /* KaTeX tweak */
+    .katex { font-size: 1.05em; }
+    .katex-display { margin: 0.6em 0; overflow-x: auto; overflow-y: hidden; }
+
+    /* SVG Styling using CSS variables */
+    .svg-axis { stroke: var(--on-surface-variant); stroke-width: 1.2; }
+    .svg-grid { stroke: var(--outline-variant); stroke-width: 1; }
+    .svg-grid-major { stroke: var(--outline); stroke-width: 1.2; }
+    .svg-line-main { stroke: var(--data-1); stroke-width: 2.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .svg-line-sec { stroke: var(--data-2); stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .svg-line-accent { stroke: var(--data-3); stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .svg-shape-base { stroke: var(--on-surface); stroke-width: 2; fill: none; stroke-linejoin: round; }
+    .svg-shape-dashed { stroke: var(--on-surface-variant); stroke-width: 1.6; stroke-dasharray: 5 4; fill: none; }
+    .svg-box-fill { fill: var(--primary-container); stroke: var(--primary); stroke-width: 2; }
+    .svg-area-1 { fill: var(--primary-container); opacity: 0.7; stroke: var(--primary); stroke-width: 1.5; }
+    .svg-area-2 { fill: var(--surface-container); opacity: 0.85; stroke: var(--secondary); stroke-width: 1.5; }
+    .svg-dot { fill: var(--primary); }
+    .svg-dot-accent { fill: var(--data-3); }
+    .svg-text { fill: var(--on-surface); font-family: var(--font-body); font-size: 12px; font-weight: 500; }
+    .svg-text-muted { fill: var(--on-surface-variant); font-family: var(--font-label); font-size: 11px; }
+    .svg-text-accent { fill: var(--data-3); font-family: var(--font-label); font-size: 12px; font-weight: 600; }
+    .svg-arc { stroke: var(--data-3); stroke-width: 1.5; stroke-dasharray: 4 3; fill: none; }
+    .svg-arc-2 { stroke: var(--data-2); stroke-width: 1.5; stroke-dasharray: 4 3; fill: none; }
+
+    .footer-source {
+      padding-top: var(--space-md);
+      border-top: var(--hairline);
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+    }
+
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-sm);
+        gap: var(--space-md);
+      }
+      .panel {
+        padding: var(--space-md);
+      }
+      .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+ </head>
+ <body>
+  <div class="page-grid">
+   <!-- Header Panel -->
+   <header class="panel">
+    <p class="label-quiet" style="margin: 0 0 var(--space-xs) 0;">推薦入試 50分・大問(一)〜(五) 準拠ドリル</p>
+    <h1 class="headline-main">松山東雲高等学校 推薦入試 数学 <strong>インタラクティブ対策問題集</strong></h1>
+    <p class="caption-sage">問題は入試本番の想定レベル、解説は「第1ステップ → 途中計算 → 注意点」でやさしく丁寧に整理しています。</p>
+    <div class="scope-note">
+     <i data-lucide="shield-check" style="width:16px;height:16px;" aria-hidden="true"></i> <span>推薦入試の出題範囲を厳守：「円の性質」「三平方の定理」「標本調査」は出題していません</span>
+    </div>
+   </header>
+   <!-- Progress & Controls Panel -->
+   <section class="panel" aria-label="学習の進捗と絞り込み">
+    <div class="stats-grid">
+     <div class="stat-tile">
+      <div class="label-quiet">進捗</div>
+      <div class="stat-value" id="stat-progress">0 / 12 問</div>
+     </div>
+     <div class="stat-tile">
+      <div class="label-quiet">正答数</div>
+      <div class="stat-value" id="stat-correct">0 問</div>
+     </div>
+     <div class="stat-tile">
+      <div class="label-quiet">正答率</div>
+      <div class="stat-value" id="stat-rate">—</div>
+     </div>
+     <div class="stat-tile">
+      <div class="label-quiet">要復習（誤答）</div>
+      <div class="stat-value" id="stat-wrong">0 問</div>
+     </div>
+    </div>
+    <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" id="progress-bar-wrap">
+     <div class="progress-fill" id="progress-fill"></div>
+    </div>
+    <div class="controls-row">
+     <div class="filter-group" role="group" aria-label="出題フィルター">
+      <button type="button" class="btn btn-active-filter" id="filter-all" onclick="setFilterMode('all')">すべて（12問）</button> <button type="button" class="btn" id="filter-unanswered" onclick="setFilterMode('unanswered')">未解答のみ</button> <button type="button" class="btn btn-review" id="filter-wrong" onclick="setFilterMode('wrong')"> <i data-lucide="rotate-ccw" style="width:16px;height:16px;" aria-hidden="true"></i> <span id="wrong-btn-label">間違えた問題だけ復習（0）</span> </button>
+     </div>
+     <div>
+      <button type="button" class="btn btn-danger-outline" id="reset-btn" data-armed="false" onclick="handleResetClick(this)">解答をリセット</button>
+     </div>
+    </div>
+    <div class="q-map-section" style="margin-top: var(--space-md); padding-top: var(--space-md); border-top: var(--hairline);">
+     <div class="label-quiet">問題番号マップ（タップで直接移動）</div>
+     <div class="q-map-grid" id="q-map-grid"></div>
+    </div>
+   </section>
+   <!-- Active Question Workspace -->
+   <main class="panel" id="question-workspace" aria-live="polite">
+    <div id="question-container"></div>
+   </main>
+   <!-- Section Breakdown & Exam Strategy Summary -->
+   <section class="panel" aria-label="大問別の出題傾向と得点状況">
+    <div class="panel-header">
+     <h2 class="headline-sec">大問(一)〜(五)の習得状況と攻略ガイド</h2>
+     <p class="label-quiet" style="margin: var(--space-xs) 0 0 0;">推薦入試（50分）は大問(一)・(二)の確実な得点と、後半の記述・図形での部分点確保がカギになります。</p>
+    </div>
+    <div style="overflow-x: auto;">
+     <table class="breakdown-table">
+      <thead>
+       <tr>
+        <th>大問区分</th>
+        <th>主なテーマ</th>
+        <th>想定難度</th>
+        <th>この問題集での進捗</th>
+       </tr>
+      </thead>
+      <tbody id="breakdown-tbody"></tbody>
+     </table>
+    </div>
+   </section>
+   <footer class="footer-source">構成根拠：令和8年度 松山東雲高等学校 推薦入学試験（数学）・令和9年度入試対策講座資料（除外単元・小問構成）にもとづくオリジナル類題セット</footer>
+  </div>
+  <script data-api-capabilities="CgoBGQQICg4CAwYH">(function(){'use strict';/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+var aa=this||self;function ba(a,b){a:{var c=["CLOSURE_FLAGS"];for(var d=aa,e=0;e<c.length;e++)if(d=d[c[e]],d==null){c=null;break a}c=d}a=c&&c[a];return a!=null?a:b}function ca(a){var b=typeof a;return b!="object"?b:a?Array.isArray(a)?"array":b:"null"}function da(a){return a};function ea(a){aa.setTimeout(()=>{throw a;},0)};var fa=ba(748402147,!0),ha=ba(1904398745,!1);var ia=/[-_.]/g,ja={"-":"+",_:"/",".":"="};function ka(a){return ja[a]||""}function la(a){a=ia.test(a)?a.replace(ia,ka):a;a=atob(a);var b=new Uint8Array(a.length);for(let c=0;c<a.length;c++)b[c]=a.charCodeAt(c);return b}var ma={};var oa=class{constructor(a,b){na(b);this.h=a;if(a!=null&&a.length===0)throw Error("ByteString should be constructed with non-empty values");}},pa;function na(a){if(a!==ma)throw Error("illegal external caller");};function qa(a,b){a.__closure__error__context__984382||(a.__closure__error__context__984382={});a.__closure__error__context__984382.severity=b};var ra=void 0;function sa(a){a=Error(a);qa(a,"warning");return a}function ta(a,b){if(a!=null){var c=ra??={};var d=c[a]||0;d>=b||(c[a]=d+1,a=Error(),qa(a,"incident"),ea(a))}};function ua(a,b=!1){return b&&Symbol.for&&a?Symbol.for(a):a!=null?Symbol(a):Symbol()}var va=ua(),wa=ua(),xa=ua(),ya=ua(),za=ua(),Aa=ua("m_m",!0);var u=ua("jas",!0),Ba,Ca=[];Ca[u]=7;Ba=Object.freeze(Ca);function Da(a){a[u]|=34;return a}function Ea(a){a[u]|=8192;return a}function Fa(a){a[u]|=32;return a}function Ga(a,b){2&b&&(a|=2);return a|1};var Ha={};function Ia(a){return a!=null&&a[Aa]===Ha}function B(a,b){return b===void 0?a.h!==Ja&&!!(2&(a.j[u]|0)):!!(2&b)&&a.h!==Ja}var Ja={};class Ka{constructor(a,b,c){this.h=a;this.i=b;this.l=c}next(){var a=this.h.next();a.done||(a.value=this.i.call(this.l,a.value));return a}[Symbol.iterator](){return this}}Object.freeze({});
+function La(a,b,c){var d=b&128?0:-1,e=a.length,f;if(f=!!e)f=a[e-1],f=f!=null&&typeof f==="object"&&f.constructor===Object;var g=e+(f?-1:0);for(b=b&128?1:0;b<g;b++)c(b-d,a[b]);if(f){a=a[e-1];for(let h in a)!isNaN(h)&&c(+h,a[h])}}var Ma={};function Na(a){a.oa=!0;return a};var Oa=Na(a=>typeof a==="number"),Pa=Na(a=>typeof a==="string");function Qa(a){if(Pa(a)){if(!/^\s*(?:-?[1-9]\d*|0)?\s*$/.test(a))throw Error(String(a));}else if(Oa(a)&&!Number.isSafeInteger(a))throw Error(String(a));return BigInt(a)}var Ta=Na(a=>a>=Ra&&a<=Sa),Ra=BigInt(Number.MIN_SAFE_INTEGER),Sa=BigInt(Number.MAX_SAFE_INTEGER);function Ua(a,b){var c=a<0;c&&(a=0-a);var d=a>>>0;a=(a-d)/4294967296>>>0;c?(c=d,d=~a,c?c=~c+1:d+=1,b=b.call(void 0,c>>>0,d>>>0)):b=b.call(void 0,d,a);return b}function Va(a,b){var c=b&2147483648;c&&(a=~a+1>>>0,b=~b>>>0,a==0&&(b=b+1>>>0));var d=b*4294967296+(a>>>0);a=Number.isSafeInteger(d)?d:Wa(a,b);return typeof a==="number"?c?-a:a:c?"-"+a:a}function Wa(a,b){b>>>=0;a>>>=0;var c;b<=2097151?c=""+(4294967296*b+a):c=""+(BigInt(b)<<BigInt(32)|BigInt(a));return c}
+function Xa(a,b){return b&2147483648?""+(BigInt(b|0)<<BigInt(32)|BigInt(a>>>0)):Wa(a,b)};function Ya(a,b=`unexpected value ${a}!`){throw Error(b);};var Za=typeof BigInt==="function"?BigInt.asIntN:void 0,$a=Number.isSafeInteger,ab=Number.isFinite,bb=Math.trunc;function cb(a){if(a==null||typeof a==="number")return a;if(a==="NaN"||a==="Infinity"||a==="-Infinity")return Number(a)}var db=/^-?([1-9][0-9]*|0)(\.[0-9]+)?$/;function eb(a){switch(typeof a){case "bigint":return!0;case "number":return ab(a);case "string":return db.test(a);default:return!1}}function fb(a){if(a!=null){if(!ab(a))throw sa("enum");a|=0}return a}
+function gb(a){return a==null?a:ab(a)?a|0:void 0}function hb(a){if(a!=null){if(typeof a!=="number")throw sa("int32");if(!ab(a))throw sa("int32");a|=0}return a}function ib(a){if(a==null)return a;if(typeof a==="string"&&a)a=+a;else if(typeof a!=="number")return;return ab(a)?a|0:void 0}
+function jb(a){var b;b??=1024;if(!eb(a))throw sa("int64");var c=typeof a;switch(b){case 512:switch(c){case "string":return kb(a);case "bigint":return String(Za(64,a));default:return lb(a)}case 1024:switch(c){case "string":return mb(a);case "bigint":return Qa(Za(64,a));default:return Qa($a(a)?a:lb(a))}case 0:switch(c){case "string":return kb(a);case "bigint":return Qa(Za(64,a));default:return nb(a)}default:return Ya(b,"Unknown format requested type for int64")}}
+function nb(a){a=bb(a);return $a(a)?a:Ua(a,Va)}function lb(a){a=bb(a);return $a(a)?String(a):Ua(a,Xa)}function kb(a){var b=bb(Number(a));if($a(b))return String(b);b=a.indexOf(".");b!==-1&&(a=a.substring(0,b));b=a.length;(a[0]==="-"?b<20||b===20&&a<="-9223372036854775808":b<19||b===19&&a<="9223372036854775807")||(a.length<16?a=Ua(Number(a),Xa):(a=BigInt(a),a=Xa.call(void 0,Number(a&BigInt(4294967295))>>>0,Number(a>>BigInt(32)&BigInt(4294967295)))));return a}
+function mb(a){var b=bb(Number(a));if($a(b))return Qa(b);b=a.indexOf(".");b!==-1&&(a=a.substring(0,b));return Qa(Za(64,BigInt(a)))}function ob(a){var b=typeof a;if(a==null)return a;if(b==="bigint")return Qa(Za(64,a));if(eb(a))return b==="string"?mb(a):Qa($a(a)?a:lb(a))}function pb(a){return a==null||typeof a==="string"?a:void 0}function qb(a,b,c,d){if(Ia(a))return a;if(!Array.isArray(a))return c?d&2?b[va]||(b[va]=rb(b)):new b:void 0;c=a[u]|0;d=c|d&32|d&2;d!==c&&(a[u]=d);return new b(a)}
+function rb(a){a=new a;Da(a.j);return a}function sb(a,b,c){if(b){if(typeof a!=="string")throw Error();}else a=pb(a)??(c?"":void 0);return a};function tb(a){return a};var ub={},vb=(()=>class extends Map{constructor(){super()}})();function wb(a){return a}function xb(a){if(a.D&2)throw Error("Cannot mutate an immutable Map");}
+var Ab=class extends vb{constructor(a,b,c=wb,d=wb){super();this.D=a[u]|0;this.C=b;this.L=c;this.ca=this.C?yb:d;for(let e=0;e<a.length;e++){let f=a[e],g=c(f[0],!1,!0),h=f[1];b?h===void 0&&(h=null):h=d(f[1],!1,!0,void 0,void 0,this.D);super.set(g,h)}}X(a){return Ea(Array.from(super.entries(),a))}clear(){xb(this);super.clear()}delete(a){xb(this);return super.delete(this.L(a,!0,!1))}entries(){if(this.C){var a=super.keys();a=new Ka(a,zb,this)}else a=super.entries();return a}values(){if(this.C){var a=super.keys();
+a=new Ka(a,Ab.prototype.get,this)}else a=super.values();return a}forEach(a,b){this.C?super.forEach((c,d,e)=>{a.call(b,e.get(d),d,e)}):super.forEach(a,b)}set(a,b){xb(this);a=this.L(a,!0,!1);return a==null?this:b==null?(super.delete(a),this):super.set(a,this.ca(b,!0,!0,this.C,!1,this.D))}has(a){return super.has(this.L(a,!1,!1))}get(a){a=this.L(a,!1,!1);var b=super.get(a);if(b!==void 0){var c=this.C;return c?(c=this.ca(b,!1,!0,c,this.fa,this.D),c!==b&&super.set(a,c),c):b}}[Symbol.iterator](){return this.entries()}};
+Ab.prototype.toJSON=void 0;function yb(a,b,c,d,e,f){a=qb(a,d,c,f);e&&(a=Bb(a));return a}function zb(a){return[a,this.get(a)]}var Cb;function Db(){return Cb||=new Ab(Da([]),void 0,void 0,void 0,ub)};function Eb(a){var b=da(xa);return b?a[b]:void 0}function Fb(a,b){for(let c in a)!isNaN(c)&&b(a,+c,a[c])}function Gb(a){var b=new Hb;Fb(a,(c,d,e)=>{b[d]=[...e]});b.h=a.h;return b}var Hb=class{};function Ib(a,b){b<100||ta(ya,1)};function Jb(a,b,c,d){var e=d!==void 0;d=!!d;var f=da(xa),g;!e&&f&&(g=a[f])&&Fb(g,Ib);f=[];var h=a.length;g=4294967295;var l=!1,k=!!(b&64),m=k?b&128?0:-1:void 0;if(!(b&1)){var r=h&&a[h-1];r!=null&&typeof r==="object"&&r.constructor===Object?(h--,g=h):r=void 0;!k||b&128||e||(l=!0,g=(Kb??tb)(g-m,m,a,r,void 0)+m)}b=void 0;for(var p=0;p<h;p++){let n=a[p];if(n!=null&&(n=c(n,d))!=null)if(k&&p>=g){let t=p-m;(b??={})[t]=n}else f[p]=n}if(r)for(let n in r){h=r[n];if(h==null||(h=c(h,d))==null)continue;p=+n;let t;
+k&&!Number.isNaN(p)&&(t=p+m)<g?f[t]=h:(b??={})[n]=h}b&&(l?f.push(b):f[g]=b);e&&(c=da(xa))&&(a=Eb(a))&&a instanceof Hb&&(f[c]=Gb(a));return f}function Lb(a){a[0]=Mb(a[0]);a[1]=Mb(a[1]);return a}
+function Mb(a){switch(typeof a){case "number":return Number.isFinite(a)?a:""+a;case "bigint":return Ta(a)?Number(a):""+a;case "boolean":return a?1:0;case "object":if(Array.isArray(a)){var b=a[u]|0;return a.length===0&&b&1?void 0:Jb(a,b,Mb)}if(Ia(a))return Nb(a);if(a instanceof oa){b=a.h;if(b==null)a="";else if(typeof b==="string")a=b;else{let c="",d=0,e=b.length-10240;for(;d<e;)c+=String.fromCharCode.apply(null,b.subarray(d,d+=10240));c+=String.fromCharCode.apply(null,d?b.subarray(d):b);b=btoa(c);
+a=a.h=b}return a}if(a instanceof Ab)return a=a.size!==0?a.X(Lb):void 0,a;return}return a}var Kb;function Nb(a){a=a.j;return Jb(a,a[u]|0,Mb)};var Ob,Pb;function Qb(a){switch(typeof a){case "boolean":return Ob||=[0,void 0,!0];case "number":return a>0?void 0:a===0?Pb||=[0,void 0]:[-a,void 0];case "string":return[0,a];case "object":return a}}function Rb(a,b){return Sb(a,b[0],b[1])}
+function Sb(a,b,c,d=0){if(a==null){var e=32;c?(a=[c],e|=128):a=[];b&&(e=e&-16760833|(b&1023)<<14)}else{if(!Array.isArray(a))throw Error("narr");e=a[u]|0;if(fa&&1&e)throw Error("rfarr");2048&e&&!(2&e)&&Tb();if(e&256)throw Error("farr");if(e&64)return(e|d)!==e&&(a[u]=e|d),a;if(c&&(e|=128,c!==a[0]))throw Error("mid");a:{c=a;e|=64;var f=c.length;if(f){var g=f-1;let l=c[g];if(l!=null&&typeof l==="object"&&l.constructor===Object){b=e&128?0:-1;g-=b;if(g>=1024)throw Error("pvtlmt");for(var h in l)if(f=+h,
+f<g)c[f+b]=l[h],delete l[h];else break;e=e&-16760833|(g&1023)<<14;break a}}if(b){h=Math.max(b,f-(e&128?0:-1));if(h>1024)throw Error("spvt");e=e&-16760833|(h&1023)<<14}}}a[u]=e|64|d;return a}function Tb(){if(fa)throw Error("carr");ta(za,5)};function Ub(a,b){if(typeof a!=="object")return a;if(Array.isArray(a)){var c=a[u]|0;return a.length===0&&c&1?void 0:Vb(a,c,b)}if(Ia(a))return Wb(a);if(a instanceof Ab){b=a.D;if(b&2)return a;if(!a.size)return;c=Da(a.X());if(a.C)for(a=0;a<c.length;a++){let d=c[a],e=d[1];e==null||typeof e!=="object"?e=void 0:Ia(e)?e=Wb(e):Array.isArray(e)?e=Vb(e,e[u]|0,!!(b&32)):e=void 0;d[1]=e}return c}if(a instanceof oa)return a}
+function Vb(a,b,c){if(b&2)return a;!c||4096&b||16&b?a=Xb(a,b,!1,c&&!(b&16)):(a[u]|=34,b&4&&Object.freeze(a));return a}function Yb(a,b,c){a=new a.constructor(b);c&&(a.h=Ja);a.l=Ja;return a}function Wb(a){var b=a.j,c=b[u]|0;return B(a,c)?a:Zb(a,b,c)?Yb(a,b):Xb(b,c)}function Xb(a,b,c,d){d??=!!(34&b);a=Jb(a,b,Ub,d);d=32;c&&(d|=2);b=b&16769217|d;a[u]=b;return a}function Bb(a){var b=a.j,c=b[u]|0;if(B(a,c)){var d;Zb(a,b,c)?d=Yb(a,b,!0):d=new a.constructor(Xb(b,c,!1));a=d}return a}
+function $b(a){if(a.h!==Ja)return!1;var b=a.j;b=Xb(b,b[u]|0);b[u]|=2048;a.j=b;a.h=void 0;a.l=void 0;return!0}function ac(a){if(!$b(a)&&B(a,a.j[u]|0))throw Error();}function bc(a,b){b===void 0&&(b=a[u]|0);b&32&&!(b&4096)&&(a[u]=b|4096)}function Zb(a,b,c){return c&2?!0:c&32&&!(c&4096)?(b[u]=c|2,a.h=Ja,!0):!1};function I(a,b,c,d){a=J(a.j,b,c,d);if(a!==null)return a}function cc(a,b,c){return J(a,b,void 0,c)}function J(a,b,c,d){if(b===-1)return null;var e=b+(c?0:-1),f=a.length-1;if(!(f<1+(c?0:-1))){if(e>=f){var g=a[f];if(g!=null&&typeof g==="object"&&g.constructor===Object){c=g[b];var h=!0}else if(e===f)c=g;else return}else c=a[e];if(d&&c!=null){d=d(c);if(d==null)return d;if(!Object.is(d,c))return h?g[b]=d:a[e]=d,d}return c}}function dc(a,b,c){ac(a);a=a.j;L(a,a[u]|0,b,c)}
+function L(a,b,c,d,e){var f=c+(e?0:-1),g=a.length-1;if(g>=1+(e?0:-1)&&f>=g){let h=a[g];if(h!=null&&typeof h==="object"&&h.constructor===Object)return h[c]=d,b}if(f<=g)return a[f]=d,b;d!==void 0&&(g=(b??=a[u]|0)>>14&1023||536870912,c>=g?d!=null&&(a[g+(e?0:-1)]={[c]:d}):a[f]=d);return b}function ec(a){a=J(a.j,2);return Ia(a)||Array.isArray(a)}
+function fc(a,b,c,d,e,f,g,h){var l=b,k=hc(b);k&&f===2&&(a=[...a],l=0,b=ic(b,d),d=L(c,d,e,a),k=!1);k||(f===1||(f!==4?0:2&b||!(16&b)&&32&d)?(b|=!a.length||g&&!(4096&b)||32&d&&!(4096&b||16&b)?2:256,b!==l&&(a[u]=b),Object.freeze(a)):(h||(b|=16),b!==l&&(a[u]=b)));2&b||!(4096&b||16&b)||bc(c,d);return a}function jc(a,b,c){a=J(a,b,c);return Array.isArray(a)?a:Ba}function hc(a){return!!(2&a)&&!!(4&a)||!!(256&a)}
+function kc(a){var b=lc;var c=a.j;var d=c[u]|0;var e=B(a,d);a:{!e&&$b(a)&&(c=a.j,d=c[u]|0);var f=J(c,1);a=!1;if(f==null){if(e){c=Db();break a}f=[]}else if(f.constructor===Ab)if(f.D&2&&!e)f=f.X();else{c=f;break a}else Array.isArray(f)?a=!!((f[u]|0)&2):f=[];if(e){if(!f.length){c=Db();break a}a||(a=!0,Da(f))}else if(a){a=!1;Ea(f);f=[...f];for(let g=0;g<f.length;g++){let h=f[g]=[...f[g]];Array.isArray(h[1])&&(h[1]=Da(h[1]))}f=Ea(f)}!a&&d&32&&Fa(f);f=new Ab(f,b,sb,void 0);d=L(c,d,1,f);a||bc(c,d);c=f}!e&&
+b&&(c.fa=!0);return c}function mc(a,b,c,d){ac(a);var e=a.j;L(e,e[u]|0,b,(d==="0"?Number(c)===0:c===d)?void 0:c);return a}function nc(a,b,c,d){ac(a);var e=a.j,f=e[u]|0;if(d==null){var g=oc(e);if(pc(g,e,f,c)===b)g.set(c,0);else return a}else{g=oc(e);let h=pc(g,e,f,c);h!==b&&(h&&(f=L(e,f,h)),g.set(c,b))}L(e,f,b,d);return a}function qc(a,b,c){return rc(a.j,b)===c?c:-1}function rc(a,b){return pc(oc(a),a,void 0,b)}function oc(a){return a[wa]??(a[wa]=new Map)}
+function pc(a,b,c,d){var e=a.get(d);if(e!=null)return e;e=0;for(let f=0;f<d.length;f++){let g=d[f];J(b,g)!=null&&(e!==0&&(c=L(b,c,e)),e=g)}a.set(d,e);return e}function sc(a,b,c){var d=a[u]|0,e=d&128?Ma:void 0,f=J(a,c,e);if(Ia(f)){if(!B(f))return $b(f),f.j;var g=f.j}else Array.isArray(f)&&(g=f,d&2&&Da(g));if(g){let h=g[u]|0;h&2&&(g=Xb(g,h))}g=Rb(g,b);g!==f&&L(a,d,c,g,e);return g}
+function tc(a,b,c,d){var e=!1;d=cc(a,d,f=>{var g=qb(f,c,!1,b);e=g!==f&&g!=null;return g});if(d!=null)return e&&!B(d)&&bc(a,b),d}function uc(a){var b=vc;a=a.j;return tc(a,a[u]|0,b,2)||b[va]||(b[va]=rb(b))}function wc(a,b,c){var d=a.j,e=d[u]|0;b=tc(d,e,b,c);if(b==null)return b;e=d[u]|0;if(!B(a,e)){let f=Bb(b);f!==b&&($b(a)&&(d=a.j,e=d[u]|0),b=f,e=L(d,e,c,b),bc(d,e))}return b}
+function xc(a,b,c,d,e,f,g,h){f=f&&f!==4?f!==1&&(a?B(a,c):2&c)?1:f:4;g=!!g||f===3;var l=!!h&&!(a?B(a,c):2&c);(f===2||l)&&a&&$b(a)&&(b=a.j,c=b[u]|0);a=jc(b,e);var k=a===Ba?7:a[u]|0,m=Ga(k,c);if(h=!(4&m)){var r=a,p=c;let n=!!(2&m);n&&(p|=2);let t=!n,v=!0,x=0,y=0;for(;x<r.length;x++){let w=qb(r[x],d,!1,p);if(w instanceof d){if(!n){let z=B(w);t&&=!z;v&&=z}r[y++]=w}}y<x&&(r.length=y);m|=4;m=v?m&-4097:m|4096;m=t?m|8:m&-9}m!==k&&(a[u]=m,2&m&&Object.freeze(a));if(l&&!(8&m||!a.length&&(f===1||(f!==4?0:2&m||
+!(16&m)&&32&c)))){hc(m)&&(a=[...a],m=ic(m,c),c=L(b,c,e,a));d=a;l=m;for(k=0;k<d.length;k++)r=d[k],m=Bb(r),r!==m&&(d[k]=m);l|=8;m=l=d.length?l|4096:l&-4097;a[u]=m}return a=fc(a,m,b,c,e,f,h,g)}function yc(a,b,c){var d=a.j;return xc(a,d,d[u]|0,b,c,void 0,!1,!0)}function zc(a){a==null&&(a=void 0);return a}function Ac(a,b,c){c=zc(c);dc(a,b,c);c&&!B(c)&&bc(a.j);return a}function Bc(a,b,c){var d=M;c=zc(c);nc(a,b,d,c);c&&!B(c)&&bc(a.j);return a}function ic(a,b){return a=(2&b?a|2:a&-3)&-273}
+function Cc(a,b,c,d,e,f){ac(a);var g=a.j;a=xc(a,g,g[u]|0,c,b,2,!0);if(f){if(typeof e!=="number"||e<0||e>a.length)throw Error();}else d=d!=null?d:new c;e!=void 0?a.splice(e,f,d):a.push(d);e=c=a===Ba?7:a[u]|0;(d=B(d))?(c&=-9,a.length===1&&(c&=-4097)):c|=4096;c!==e&&(a[u]=c);d||bc(g)};var Dc=class{constructor(a,b,c){this.buffer=a;if(c&&!b)throw Error();this.h=b}};
+function Ec(a,b){if(typeof a==="string")return new Dc(la(a),b);if(Array.isArray(a))return new Dc(new Uint8Array(a),b);if(a.constructor===Uint8Array)return new Dc(a,!1);if(a.constructor===ArrayBuffer)return a=new Uint8Array(a),new Dc(a,!1);if(a.constructor===oa)return na(ma),b=a.h,b=b==null||b!=null&&b instanceof Uint8Array?b:typeof b==="string"?la(b):null,b=(b==null?b:a.h=b)||new Uint8Array(0),new Dc(b,!0,a);if(a instanceof Uint8Array)return a=a.constructor===Uint8Array?a:new Uint8Array(a.buffer,
+a.byteOffset,a.byteLength),new Dc(a,!1);throw Error();};function Fc(a,b){var c=a.l,d=a.h,e=c[d++],f=e&127;if(e&128&&(e=c[d++],f|=(e&127)<<7,e&128&&(e=c[d++],f|=(e&127)<<14,e&128&&(e=c[d++],f|=(e&127)<<21,e&128))))if(e=c[d++],f|=e<<28,b){if(e&240)throw Error();}else if(e&128&&c[d++]&128&&c[d++]&128&&c[d++]&128&&c[d++]&128&&c[d++]&128)throw Error();Gc(a,d);return f}function Gc(a,b){a.h=b;if(b>a.i)throw Error();}
+var Hc=class{constructor(a,b,c,d){this.l=null;this.v=!1;this.h=this.i=this.m=0;this.init(a,b,c,d)}init(a,b,c,{O:d=!1,Y:e=!1}={}){this.O=d;this.Y=e;a&&(a=Ec(a,this.Y),this.l=a.buffer,this.v=a.h,this.m=b||0,this.i=c!==void 0?this.m+c:this.l.length,this.h=this.m)}clear(){this.l=null;this.v=!1;this.h=this.i=this.m=0;this.O=!1}},Ic=[];var Jc=0;function Kc(a,b,c,d){if(Lc.length){let e=Lc.pop();Mc(e,d);e.h.init(a,b,c,d);return e}return new Nc(a,b,c,d)}function Mc(a,{Z:b=!1}={}){a.Z=b}function Oc(a){a.h.clear();a.l=-1;a.i=-1;Lc.length<100&&Lc.push(a)}function Pc(a){var b=a.h;if(b.h==b.i)return!1;a.m=a.h.h;var c=ha?Fc(a.h,!0)>>>0:Fc(a.h,!1)>>>0;b=c>>>3;c&=7;if(!(c>=0&&c<=5))throw Error();if(b<1)throw Error();a.l=b;a.i=c;return!0}
+function Qc(a){try{switch(a.i){case 0:if(a.i!=0)Qc(a);else a:{var b=a.h;let h=b.h;a=h+10;let l=b.l;for(;h<a;)if((l[h++]&128)===0){Gc(b,h);break a}throw Error();}break;case 1:var c=a.h;Gc(c,c.h+8);break;case 2:if(a.i!=2)Qc(a);else{var d=Fc(a.h,!1)>>>0,e=a.h;Gc(e,e.h+d)}break;case 5:var f=a.h;Gc(f,f.h+4);break;case 3:Rc();let g=a.l;try{do{if(!Pc(a))throw Error();if(a.i==4){if(a.l!=g)throw Error();break}Qc(a)}while(1)}catch(h){if(h instanceof RangeError)throw new SyntaxError;throw h;}finally{Jc>0&&Jc--}break;
+default:throw Error();}}catch(g){if(g instanceof RangeError)throw new SyntaxError;throw g;}}function Rc(){if(Jc>=100)throw new SyntaxError;Jc++}function Sc(a,b,c){var d=a.h.i,e=Fc(a.h,!1)>>>0;e=a.h.h+e;var f=e-d;f<=0&&(a.h.i=e,c(b,a,void 0,void 0,void 0),f=e-a.h.h);if(f)throw Error();a.h.h=e;a.h.i=d}var Nc=class{constructor(a,b,c,d){if(Ic.length){let e=Ic.pop();e.init(a,b,c,d);a=e}else a=new Hc(a,b,c,d);this.h=a;this.m=this.h.h;this.i=this.l=-1;Mc(this,d)}},Lc=[];function Tc(){var a=class{constructor(){throw Error();}};Object.setPrototypeOf(a,a.prototype);return a}var Uc=Tc(),Vc=Tc();function Wc(a){return JSON.stringify(Nb(a))}var N=class{constructor(a){this.j=Sb(a,void 0,void 0,2048)}toJSON(){return Nb(this)}};N.prototype[Aa]=Ha;N.prototype.toString=function(){return this.j.toString()};var Xc=class{constructor(a,b){this.h=a;a=da(Uc);this.i=!!a&&b===a||!1}},Yc=new Xc(function(a,b,c,d,e){if(a.i!==2)return!1;Sc(a,sc(b,d,c),e);return!0},Uc),Zc=new Xc(function(a,b,c,d,e){if(a.i!==2)return!1;Sc(a,sc(b,d,c),e);return!0},Uc),$c=Symbol(),ad=Symbol(),bd=Symbol(),cd,dd;
+function ed(a){var b=fd,c=gd,d=a[$c];if(d)return d;d={};d.ea=a;d.S=Qb(a[0]);var e=a[1],f=1;e&&e.constructor===Object&&(d.extensions=e,e=a[++f],typeof e==="function"&&e.length>0&&(d.ka=!0,cd??=e,dd??=a[f+1],e=a[f+=2]));for(var g={};e&&Array.isArray(e)&&e.length&&typeof e[0]==="number"&&e[0]>0;){for(var h=0;h<e.length;h++)g[e[h]]=e;e=a[++f]}for(h=1;e!==void 0;){typeof e==="number"&&(h+=e,e=a[++f]);let m;var l=void 0;e instanceof Xc?m=e:(m=Yc,f--);if(m?.i){e=a[++f];l=a;var k=f;typeof e==="function"&&
+(e=e(),l[k]=e);l=e}e=a[++f];k=h+1;typeof e==="number"&&e<0&&(k-=e,e=a[++f]);for(;h<k;h++){let r=g[h];l?c(d,h,m,l,r):b(d,h,m,r)}}return a[$c]=d};function fd(a,b,c,d){var e=c.h;a[b]=d?(f,g,h)=>e(f,g,h,d):e}function gd(a,b,c,d,e){var f=c.h,g,h;a[b]=(l,k,m)=>f(l,k,m,h||=ed(d).S,g||=hd(d),e)}
+function hd(a){var b=a[ad];if(b!=null)return b;var c=ed(a);b=c.ka?(d,e)=>cd(d,e,c):(d,e)=>{a:{Rc();try{for(;Pc(e)&&e.i!=4;){let v=e.l,x=c[v];if(x==null){let y=c.extensions;if(y){let w=y[v];if(w){let z=id(w);z!=null&&(x=c[v]=z)}}}if(x==null||!x(e,d,v)){var f=e;let y=f.m;Qc(f);if(f.Z)var g=void 0;else{let w=f.h.h-y;f.h.h=y;c:{var h=f.h;f=w;if(f==0){g=pa||=new oa(null,ma);break c}if(f<0)throw Error();let z=h.h;var l=z+f;if(l>h.i)throw Error();h.h=l;if(h.O&&h.v)var k=h.l.subarray(z,z+f);else{var m=h.l;
+l=z;f=z+f;k=l===f?new Uint8Array(0):m.slice(l,f)}f=k;g=f.length==0?pa||=new oa(null,ma):new oa(f,ma)}}f=void 0;l=d;var r=v,p=g;p&&((f=l[xa]??(l[xa]=new Hb))[r]??(f[r]=[])).push(p)}}let t=Eb(d);t&&(t.h=c.ea[bd]);var n=!0;break a}catch(t){if(t instanceof RangeError)throw new SyntaxError;throw t;}finally{Jc>0&&Jc--}n=void 0}return n};a[ad]=b;a[bd]=jd.bind(a);return b}
+function jd(a,b,c,d){var e=this[$c],f=this[ad],g=Rb(void 0,e.S),h=Eb(a);if(h){var l=!1,k=e.extensions;if(k){e=(m,r,p)=>{if(p.length!==0)if(k[r])for(let n of p){m=Kc(n);try{l=!0,f(g,m)}finally{Oc(m)}}else d?.(a,r,p)};if(b==null)Fb(h,e);else if(h!=null){let m=h[b];m&&e(h,b,m)}if(l){let m=a[u]|0;if(m&2&&m&2048&&!c?.qa)throw Error();let r=m&128?Ma:void 0,p=(n,t)=>{if(J(a,n,r)!=null)switch(c?.pa){case 1:return;default:throw Error();}t!=null&&(m=L(a,m,n,t,r));delete h[n]};b==null?La(g,g[u]|0,(n,t)=>{p(n,
+t)}):p(b,J(g,b,r))}}}}function id(a){a=Array.isArray(a)?a[0]instanceof Xc?a:[Zc,a]:[a,void 0];var b=a[0].h;if(a=a[1]){let c=hd(a),d=ed(a).S;return(e,f,g)=>b(e,f,g,d,c)}return b};var kd;kd=new Xc(function(a,b,c){if(a.i!==0&&a.i!==2)return!1;var d=b[u]|0;if(d&2)throw Error();var e=d&128?Ma:void 0,f=jc(b,c,e),g=f===Ba?7:f[u]|0,h=Ga(g,d);if(2&h||hc(h)||16&h)h===g||hc(h)||(f[u]=h),f=[...f],g=0,h=ic(h,d),L(b,d,c,f,e);h&=-1549;h!==g&&(f[u]=h);b=f;if(a.i==2)for(c=Fc(a.h,!1)>>>0,c=a.h.h+c;a.h.h<c;)b.push(Fc(a.h,!1));else b.push(Fc(a.h,!1));return!0},Vc);function ld(a){return b=>{if(b==null||b=="")b=new a;else{b=JSON.parse(b);if(!Array.isArray(b))throw Error("dnarr");b=new a(Fa(b))}return b}};function md(a){var b=new nd,c=kc(b);for(let d in a){let e=a[d];e!==void 0&&c.set(d,od(e))}return b}function pd(a){var b={};kc(a).forEach(function(c,d){b[d]=qd(c)});return b}var nd=class extends N{},rd=ld(nd);
+function od(a){var b=new lc;switch(ca(a)){case "string":if(a!=null&&typeof a!=="string")throw Error();return nc(b,3,M,a);case "number":if(a!=null&&typeof a!=="number")throw Error(`Value of float/double field must be a number, found ${typeof a}: ${a}`);return nc(b,2,M,a);case "boolean":if(a!=null&&typeof a!=="boolean")throw Error(`Expected boolean but got ${ca(a)}: ${a}`);return nc(b,4,M,a);case "null":return nc(b,1,M,fb(0));case "array":let e=new sd;for(let f=0;f<a.length;f++){var c=e,d=od(a[f]);
+Cc(c,1,lc,d)}return Bc(b,6,e);case "object":return a=md(a),Bc(b,5,a);default:throw Error("Unexpected struct type.");}}
+function qd(a){switch(rc(a.j,M)){case 1:return null;case 2:var b=qc(a,M,2);return I(a,b,void 0,cb)??0;case 3:return b=qc(a,M,3),pb(I(a,b))??"";case 4:return b=qc(a,M,4),a=I(a,b),(a==null||typeof a==="boolean"?a:typeof a==="number"?!!a:void 0)??!1;case 5:return pd(wc(a,nd,qc(a,M,5)));case 6:b=wc(a,sd,qc(a,M,6));a=[];b=yc(b,lc,1);for(let c=0;c<b.length;c++)a[c]=qd(b[c]);return a;default:throw Error("Unexpected struct type");}}var lc=class extends N{},sd=class extends N{},M=[1,2,3,4,5,6];var td=class extends N{getAppState(){return wc(this,nd,1)}setAppState(a){return Ac(this,1,a)}};function ud(a){var b=Number;{var c=I(a,1,void 0,ob);let d=typeof c;c=c==null?c:d==="bigint"?String(Za(64,c)):eb(c)?d==="string"?kb(c):nb(c):void 0}b=b(c??"0");a=ib(I(a,2))??0;return new Date(b*1E3+a/1E6)}function vd(a,b){Number.isFinite(b)||(b=0);var c=Math.floor(b/1E3);c=c==null?c:jb(c);a=mc(a,1,c,"0");mc(a,2,hb((b%1E3+1E3)%1E3*1E6),0)}var vc=class extends N{};var wd=class extends N{i(){return gb(I(this,1))??0}};var xd=class extends N{};function yd(a){return yc(a,xd,4)}function zd(a){var b=new Ad;ac(b);var c=b.j,d=c[u]|0;if(a==null)L(c,d,4);else{var e=a===Ba?7:a[u]|0,f=e,g=hc(e),h=g||Object.isFrozen(a),l=!0,k=!0;for(let r=0;r<a.length;r++){var m=a[r];g||(m=B(m),l&&=!m,k&&=m)}g||(e=l?13:5,e=k?e&-4097:e|4096);h&&e===f||(a=[...a],f=0,e=ic(e,d));e!==f&&(a[u]=e);d=L(c,d,4,a);2&e||!(4096&e||16&e)||bc(c,d)}return b}var Ad=class extends N{setScheduledNotificationConfigs(a,b){Cc(this,4,xd,b,a,1);return this}},Bd=ld(Ad),Cd=[1,2,3,6];function Dd(a=window){a=a.__nlmTextSelectionReporter;return typeof a==="function"||a===!0}function Ed(a){return a?P(a,'input, textarea, [contenteditable=""], [contenteditable="true" i], [contenteditable="plaintext-only" i], :read-write')?!0:Fd(a):!1}
+function Gd(a){if(!a||Ed(a))return!0;try{if(Hd.call(a,'input, textarea, [contenteditable=""], [contenteditable="true" i], [contenteditable="plaintext-only" i], :read-write'))return!0}catch{return!0}a=[a];for(var b=0,c=0;a.length>0;){var d=a.pop();for(d=Id(d);d;d=Q(d)){if(++c>2E4)return!0;if(R(d)!==Node.ELEMENT_NODE)continue;let e=d;if(Id(e)){if(++b>1E3||Fd(e))return!0;a.push(e)}}}return!1}
+function Jd(a){var b=a.commonAncestorContainer,c=R(b)===Node.DOCUMENT_FRAGMENT_NODE,d=c?Kd(b):S(b);if(!d||Ed(d))return!0;var e=c?b:d;try{var f=c?Ld?Ld.call(b,'input, textarea, [contenteditable=""], [contenteditable="true" i], [contenteditable="plaintext-only" i], :read-write'):b.querySelectorAll('input, textarea, [contenteditable=""], [contenteditable="true" i], [contenteditable="plaintext-only" i], :read-write'):Md.call(d,'input, textarea, [contenteditable=""], [contenteditable="true" i], [contenteditable="plaintext-only" i], :read-write')}catch{return!0}for(let g of Array.from(f))try{if(a.intersectsNode(g))return!0}catch{return!0}b=
+[e];for(d=c=0;b.length>0;)for(e=b.pop(),e=Id(e);e;e=Q(e)){if(++d>2E4)return!0;if(R(e)!==Node.ELEMENT_NODE)continue;f=e;if(!Id(f))continue;let g;try{g=a.intersectsNode(f)}catch{return!0}if(g){if(++c>1E3||Fd(f))return!0;b.push(f)}}return!1}function Nd(a){return{top:a.top,left:a.left,right:a.right,bottom:a.bottom,width:a.width,height:a.height}}
+function S(a){if(!a)return null;var b=R(a);if(b!==Node.ELEMENT_NODE){if(b===Node.DOCUMENT_NODE)try{var c=Od?Od.call(a):a.documentElement}catch{a=a.documentElement,c=a instanceof Element?a:null}else c=T(a)??Kd(Pd(a));a=c}return a}function Qd(a,b){return a.replace(/\s+/g," ").trim().slice(0,b)}
+var Rd=Element.prototype.getAttribute,Hd=Element.prototype.querySelector,Md=Element.prototype.querySelectorAll,Ld=typeof DocumentFragment!=="undefined"?DocumentFragment.prototype.querySelectorAll:void 0,Sd=Element.prototype.closest,Td=Element.prototype.getBoundingClientRect,Ud=Object.getOwnPropertyDescriptor(Element.prototype,"tagName")?.get,Vd=Object.getOwnPropertyDescriptor(Node.prototype,"firstChild")?.get,Wd=Object.getOwnPropertyDescriptor(Node.prototype,"lastChild")?.get,Xd=Object.getOwnPropertyDescriptor(Node.prototype,
+"nextSibling")?.get,Yd=Object.getOwnPropertyDescriptor(Node.prototype,"previousSibling")?.get,Zd=Object.getOwnPropertyDescriptor(Node.prototype,"parentNode")?.get,$d=Object.getOwnPropertyDescriptor(Node.prototype,"parentElement")?.get,ae=Object.getOwnPropertyDescriptor(Node.prototype,"childNodes")?.get,be=Object.getOwnPropertyDescriptor(Node.prototype,"nodeType")?.get,ce=Object.getOwnPropertyDescriptor(Node.prototype,"nodeValue")?.get,de=Object.getOwnPropertyDescriptor(Node.prototype,"isConnected")?.get,
+ee=Node.prototype.contains,fe=Document.prototype.getSelection,ge=Object.getOwnPropertyDescriptor(Document.prototype,"activeElement")?.get,Od=Object.getOwnPropertyDescriptor(Document.prototype,"documentElement")?.get,he=EventTarget.prototype.addEventListener,ie=Object.getOwnPropertyDescriptor(HTMLElement.prototype,"isContentEditable")?.get,je=Object.getOwnPropertyDescriptor(Node.prototype,"ownerDocument")?.get,ke=Object.getOwnPropertyDescriptor(Document.prototype,"defaultView")?.get,le=Object.getOwnPropertyDescriptor(Document.prototype,
+"designMode")?.get,me=Element.prototype.checkVisibility,ne=typeof me==="function"?me:void 0,oe=Object.getOwnPropertyDescriptor(Element.prototype,"shadowRoot")?.get,pe=Object.getOwnPropertyDescriptor(Text.prototype,"assignedSlot")?.get,qe=Object.getOwnPropertyDescriptor(Element.prototype,"assignedSlot")?.get,re=typeof ShadowRoot!=="undefined"?Object.getOwnPropertyDescriptor(ShadowRoot.prototype,"host")?.get:void 0,se=typeof ShadowRoot!=="undefined"?Object.getOwnPropertyDescriptor(ShadowRoot.prototype,
+"activeElement")?.get:void 0,te=Document.prototype.createRange,ue=Range.prototype.selectNodeContents,ve=Range.prototype.setStart,we=Range.prototype.setEnd,xe=Range.prototype.getClientRects,ye=new Set("script style noscript template defs symbol clippath mask pattern marker desc metadata title canvas iframe object audio video noembed noframes select option optgroup progress meter".split(" "));function ze(a,b){if(!a)return"";try{return(Rd.call(a,b)??"").trim()}catch{return""}}
+function Ae(a){try{let b=je?je.call(a):a.ownerDocument;return b&&R(b)===Node.DOCUMENT_NODE?b:null}catch{return null}}function Fd(a){if(!a)return!1;var b=Ae(a);if(b)try{let c=le?le.call(b):b.designMode;if(typeof c==="string"&&c.toLowerCase()==="on")return!0}catch{}try{if(ie?ie.call(a)===!0:a.isContentEditable===!0)return!0}catch{}try{let c=Be(Ce(a),a)?.getPropertyValue("-webkit-user-modify");return c==="read-write"||c==="read-write-plaintext-only"}catch{return!1}}
+function P(a,b){if(!a)return null;try{return Sd.call(a,b)}catch{return null}}function Id(a){if(!a)return null;try{return Vd?Vd.call(a):a.firstChild}catch{return null}}function Q(a){if(!a)return null;try{return Xd?Xd.call(a):a.nextSibling}catch{return null}}function T(a){if(!a)return null;try{return $d?$d.call(a):a.parentElement}catch{return null}}function De(a){if(!a)return!1;try{return!(de?!de.call(a):!a.isConnected)}catch{return!1}}
+function U(a){if(!a)return"";try{let b=Ud?Ud.call(a):a.tagName;return typeof b==="string"?b.toLowerCase():""}catch{return""}}function R(a){if(!a)return 0;try{return be?be.call(a):a.nodeType}catch{return typeof a.nodeType==="number"?a.nodeType:0}}function Ee(a){if(!a)return null;try{return ce?ce.call(a):a.nodeValue}catch{return typeof a.nodeValue==="string"?a.nodeValue:null}}function Pd(a){if(!a)return null;try{return Zd?Zd.call(a):a.parentNode}catch{return null}}
+function V(a){if(!a)return null;try{return Yd?Yd.call(a):a.previousSibling}catch{return null}}function Fe(a){if(!a)return null;try{return Wd?Wd.call(a):a.lastChild}catch{return null}}function Ge(a,b){if(!a||b<0)return null;try{return(ae?ae.call(a):a.childNodes)?.[b]??null}catch{return null}}function He(a,b){if(!a||!b)return!1;try{return ee.call(a,b)}catch{return typeof a.contains==="function"?!!a.contains(b):!1}}
+function Ie(a){try{return fe.call(a)}catch{return typeof a.getSelection==="function"?a.getSelection():null}}function Je(a){var b=null;try{b=ge?ge.call(a):a.activeElement}catch{b=a.activeElement,b=b instanceof Element?b:null}for(a=0;b&&a++<1E3;){let c=Ke(b);if(!c)break;let d=null;try{d=se?se.call(c):c.activeElement}catch{d=null}if(!d||d===b)break;b=d}return b}function W(a,b,c,d){try{he.call(a,b,c,d)}catch{typeof a.addEventListener==="function"&&a.addEventListener(b,c,d)}}
+function Ce(a){if(a=Ae(a))try{let b=ke?ke.call(a):a.defaultView;if(b&&typeof b.getComputedStyle==="function")return b}catch{}return typeof window?.getComputedStyle==="function"?window:null}function Be(a,b){if(!a||typeof a.getComputedStyle!=="function")return null;try{return a.getComputedStyle(b)}catch{return null}}function Ke(a){if(!a)return null;try{let b=oe?oe.call(a):a.shadowRoot;return b&&R(b)===Node.DOCUMENT_FRAGMENT_NODE?b:null}catch{return null}}
+function Le(a){if(!a)return null;try{let b=R(a);if(b===Node.TEXT_NODE)return pe?pe.call(a):a.assignedSlot;if(b===Node.ELEMENT_NODE)return qe?qe.call(a):a.assignedSlot}catch{}return null}function Me(a,b){return Ke(a)!==null&&!Le(b)}function Kd(a){if(!a||R(a)!==Node.DOCUMENT_FRAGMENT_NODE)return null;try{let b=re?re.call(a):a.host;return b&&R(b)===Node.ELEMENT_NODE?b:null}catch{return null}}function Ne(a){var b=Le(a);return b?b:(b=T(a))?b:Kd(Pd(a))}
+function Oe(a){a=Ae(a);if(!a)return null;try{return te.call(a)}catch{return null}}function Pe(a,b){if(!b)return!0;try{ue.call(b,a);let c=xe.call(b);for(a=0;a<c.length;a++)if(c[a].width>0&&c[a].height>0)return!0;return!1}catch{return!1}}function Qe(a,b,c,d){if(!d)return!0;try{ve.call(d,a,b);we.call(d,a,c);let e=xe.call(d);for(b=0;b<e.length;b++)if(e[b].width>0&&e[b].height>0)return!0;return!1}catch{return Pe(a,d)}}
+function Re(a){a=/^([-+]?(?:\d+\.?\d*|\.\d+))(?:px)?$/i.exec(a.trim());if(!a)return null;a=Number(a[1]);return Number.isFinite(a)?a:null}function Se(a){a=/^([-+]?(?:\d+\.?\d*|\.\d+))%$/.exec(a.trim());if(!a)return null;a=Number(a[1]);return Number.isFinite(a)?a:null}
+function X(a,b){a=a.trim();var c=/^calc\((.+)\)$/i.exec(a);if(c){c=c[1].trim();if(!c||c.includes("(")||c.includes(")"))return null;a=c.match(/[+-]?\s*(?:\d+\.?\d*|\.\d+)(?:%|px)?/gi);if(!a||a.join("").replace(/\s+/g,"")!==c.replace(/\s+/g,""))return null;c=0;for(var d of a){a=X(d.replace(/\s+/g,""),b);if(a===null)return null;c+=a}return c}d=Se(a);return d!==null?d/100*b:Re(a)}
+function Te(a){var b=[],c="",d=0;for(let e=0;e<a.length;e++){let f=a[e];f==="("?(d++,c+=f):f===")"?(d=Math.max(0,d-1),c+=f):d===0&&/\s/.test(f)?c&&(b.push(c),c=""):c+=f}c&&b.push(c);return b}
+function Ue(a,b,c=!0){if(!b||!b.display||b.display==="contents")return!1;var d,e=()=>{if(d!==void 0)return d;try{d=Td.call(a)}catch{d=null}return d},f=b.getPropertyValue("clip");if(f&&f!=="auto"){var g=/^rect\(\s*([^,\s]+)[,\s]+([^,\s]+)[,\s]+([^,\s]+)[,\s]+([^,\s]+)\s*\)$/i.exec(f.trim());if(g){f=Re(g[1]);var h=Re(g[2]),l=Re(g[3]);g=Re(g[4]);if(f!==null&&l!==null&&f>=l||g!==null&&h!==null&&g>=h)return!0}}if((f=b.clipPath)&&f!=="none")if(f=f.replace(/\b(?:margin|border|padding|content|fill|stroke|view)-box\b/gi,
+"").trim(),h=/^inset\((.+)\)$/i.exec(f)){if(f=Te(h[1].split(/\bround\b/i)[0].trim()),f.length>=1&&f.length<=4){l=f[0];h=f[1]??l;var k=f[2]??l;f=f[3]??h;g=Se(l);var m=Se(h);let r=Se(k),p=Se(f);if(g!==null&&g>=100||m!==null&&m>=100||r!==null&&r>=100||p!==null&&p>=100||g!==null&&r!==null&&g+r>=100||p!==null&&m!==null&&p+m>=100)return!0;if(g=e())if(l=X(l,g.height),h=X(h,g.width),k=X(k,g.height),f=X(f,g.width),l!==null&&k!==null&&l+k>=g.height||f!==null&&h!==null&&f+h>=g.width)return!0}}else{if(/^circle\(\s*0(?:\.0+)?(?:px|%|em|rem)?(?:\s|\)|$)/i.test(f))return!0;
+if(h=/^ellipse\(\s*([^\s)]+)\s+([^\s)]+)/i.exec(f)){if(k=/^0(?:\.0+)?(?:px|%|em|rem)?$/i,k.test(h[1])||k.test(h[2]))return!0}else if(h=/^polygon\(([^)]+)\)$/i.exec(f)){g=h[1].trim().replace(/^(?:nonzero|evenodd)\s*,\s*/i,"").split(",").map(r=>r.trim()).filter(Boolean);if(g.length<3)return!0;if(h=e()){f=[];l=!0;for(k of g){m=k.split(/\s+/);if(m.length<2){l=!1;break}g=X(m[0],h.width);m=X(m[1],h.height);if(g===null||m===null){l=!1;break}f.push({x:g,y:m})}if(l&&f.length>=3){k=0;for(h=0;h<f.length;h++)l=
+f[(h+1)%f.length],k+=f[h].x*l.y-l.x*f[h].y;if(Math.abs(k)<=1E-6)return!0}}}else if(k=/^rect\((.+)\)$/i.exec(f)){if(k=Te(k[1].split(/\bround\b/i)[0].trim()),k.length===4&&(l=(f=e())?f.height:0,g=f?f.width:0,m=(r,p,n)=>r.toLowerCase()==="auto"?n:X(r,p),f=m(k[0],l,0),h=m(k[1],g,g),l=m(k[2],l,l),k=m(k[3],g,0),f!==null&&l!==null&&f>=l||k!==null&&h!==null&&k>=h))return!0}else if(k=/^xywh\((.+)\)$/i.exec(f)){if(f=Te(k[1].split(/\bround\b/i)[0].trim()),f.length===4&&(h=e(),k=X(f[2],h?h.width:0),f=X(f[3],
+h?h.height:0),k!==null&&k<=0||f!==null&&f<=0))return!0}else if(k=/^path\(\s*(?:(?:nonzero|evenodd)\s*,\s*)?(['"])(.*)\1\s*\)$/i.exec(f))if(k=k[2].trim(),!k||!/[lhvcsqta]/i.test(k))return!0}return!!(c&&b.display!=="inline"&&(c=U(a),c!=="html"&&c!=="body"&&(c=b.overflowX,k=b.overflowY,b=c==="hidden"||c==="clip"||c==="auto"||c==="scroll",c=k==="hidden"||k==="clip"||k==="auto"||k==="scroll",b||c))&&(e=e(),!e||b&&e.width<=0||c&&e.height<=0))}
+function Ve(a,b,c=!0){if(Ue(a,b,c))return!1;if(b&&b.display!=="contents"&&typeof ne==="function")try{return ne.call(a,{opacityProperty:!0})}catch{return!1}return!0}function We(a){return a?a.visibility==="hidden"||a.visibility==="collapse":!0}function Xe(a){return a&&a.fontSize?Re(a.fontSize)===0:!1}function Ye(a,b){a=Le(a);return a!==null&&!Y(a,b,!0)}function Ze(a,b,c){return a==="br"||c&&a==="text"?!0:b&&b.display&&b.display!=="contents"?!b.display.startsWith("inline"):!1}
+function $e(a,b){return!a||!a.display||a.display==="none"||a.opacity!==""&&Number(a.opacity)===0||a.getPropertyValue("content-visibility")==="hidden"?!0:b&&We(a)}function af(a){if(U(a)!=="summary")return!1;var b=0;for(a=V(a);a;a=V(a))if(++b>1E3||R(a)===Node.ELEMENT_NODE&&U(a)==="summary")return!1;return!0}
+function Y(a,b,c=!0){if(!De(a))return!1;var d=null,e=!1,f="none",g=0;for(let k=a;k&&g++<1E3;k=Ne(k)){var h=U(k);if(ye.has(h)||Rd.call(k,"hidden")!==null||d!==null&&T(d)===k&&h==="details"&&Rd.call(k,"open")===null&&!af(d))return!1;d=Be(b,k);if($e(d,c&&k===a))return!1;h=d?.display==="contents";var l;if(l=!h)a:{if(!d){l=!1;break a}l=d.getPropertyValue("translate");let m=d.getPropertyValue("scale"),r=d.getPropertyValue("rotate"),p=d.getPropertyValue("backdrop-filter"),n=d.getPropertyValue("contain");
+l=!!(d.transform&&d.transform!=="none"||l&&l!=="none"||m&&m!=="none"||r&&r!=="none"||d.perspective&&d.perspective!=="none"||d.filter&&d.filter!=="none"||p&&p!=="none"||n&&/\b(?:paint|layout|strict|content)\b/.test(n)||d.willChange&&/\b(?:transform|perspective|filter|backdrop-filter|contain|translate|scale|rotate)\b/.test(d.willChange))}l=f==="none"?!0:f==="absolute"?!(h||!d||!d.position||d.position==="static")||l:l;if(Ue(k,d,l)||!e&&d&&!h&&(e=!0,!Ve(k,d,l)))return!1;l&&d&&!h&&(f=d.position,f=f===
+"fixed"?"fixed":f==="absolute"?"absolute":"none");d=k}return g<=1E3}function bf(a){for(var b=!1,c=!1,d=[];a;a=T(a))d.push(U(a));for(a=d.length-1;a>=0;a--){let e=d[a];e==="svg"?(b=!0,c=!1):b&&e==="foreignobject"?c=b=!1:b&&e==="text"&&(c=!0)}return{A:b,F:c}}
+function cf(a,b,c,d,e){if(ye.has(b)||Rd.call(a,"hidden")!==null)return null;var f=Be(c,a);if($e(f,!1)||!Ve(a,f)||Le(a)&&!Y(a,c,!1))return null;c=We(f);var g=Xe(f);a=b==="details"&&Rd.call(a,"open")===null;var h=d;b==="svg"?(h=!0,e=!1):d&&b==="foreignobject"?e=h=!1:d&&b==="text"&&(e=!0);return{T:c,W:g,R:a,U:h,V:e,P:Ze(b,f,h)}}
+function df(a){if(!a)return"";var b=Ce(a);if(!Y(a,b,!1))return"";var c=Be(b,a);if(!c)return"";var d=[],e=Oe(a),f=0,g=0,h=0,l=(r,p,n,t,v)=>{if(!(f>=1E3||g>=2E4||h>=4E3)){g++;var x=R(r);if(x===Node.TEXT_NODE)f++,t||v||p&&!n||Ye(r,b)||!(t=Ee(r))||t.trim()&&!Pe(r,e)||(d.push(t),h+=t.length);else if(x===Node.ELEMENT_NODE)if(f++,v=U(r),v==="br")d.length>0&&d.push(" ");else if(t=Id(r)){var y=cf(r,v,b,p,n);if(y){p=y.T;n=y.W;v=y.R;x=y.U;var w=y.V;(y=y.P)&&d.length>0&&d.push(" ");for(var z=!1;t&&f<1E3&&g<2E4&&
+h<4E3;t=Q(t))if(Me(r,t))g++;else{if(v){if(z||R(t)!==Node.ELEMENT_NODE||U(t)!=="summary"){g++;continue}z=!0}l(t,x,w,p,n)}y&&d.length>0&&d.push(" ")}}}},{A:k,F:m}=bf(a);l(a,k,m,We(c),Xe(c));return d.join("")}function ef(a,b){return a&&U(a)==="details"&&Rd.call(a,"open")===null?R(b)!==Node.ELEMENT_NODE||!af(b):!1}
+function ff(a,b,c){var d=Ce(a);if(!Y(a,d,!1))return"";var e=df(a);e=Qd(e,e.length);if(e.length<=1500&&e.includes(c))return e;e=Math.max(0,1500-c.length);if(e===0)return c.slice(0,1500);var f=e*2,g=Oe(a),h=p=>{var n=R(p)===Node.ELEMENT_NODE?p:T(p);if(!n||!Y(n,d))return!1;if(R(p)===Node.TEXT_NODE){if(Me(n,p)||Ye(p,d)||Xe(Be(d,n)))return!1;let x=Ee(p);if(x&&x.trim()&&!Pe(p,g))return!1}var {A:t,F:v}=bf(n);return!t||v},l=(p,n,t,v)=>{var x=(E,G,K,C,H)=>{if(!(v.B>=1E3||v.o>=2E4||v.u>=f)){v.o++;var q=R(E);
+if(q===Node.TEXT_NODE)v.B++,C||H||G&&!K||Ye(E,d)||!(C=Ee(E))||C.trim()&&!Pe(E,g)||(t.push(C),v.u+=C.length);else if(q===Node.ELEMENT_NODE)if(v.B++,H=U(E),H==="br")t.push(" ");else if(C=n?Fe(E):Id(E)){var A=cf(E,H,d,G,K);if(A){G=A.T;K=A.W;H=A.R;q=A.U;var D=A.V;(A=A.P)&&t.push(" ");for(var O=!1;C&&v.B<1E3&&v.o<2E4&&v.u<f;C=n?V(C):Q(C))if(Me(E,C))v.o++;else{if(H)if(n){if(R(C)!==Node.ELEMENT_NODE||!af(C)){v.o++;continue}}else{if(O||R(C)!==Node.ELEMENT_NODE||U(C)!=="summary"){v.o++;continue}O=!0}x(C,q,
+D,G,K)}A&&t.push(" ")}}}},y=T(p),{A:w,F:z}=y?bf(y):{A:!1,F:!1},F=y?Be(d,y):null;y=F?We(F):!1;F=F?Xe(F):!1;x(p,w,z,y,F)},k=(p,n,t)=>{if(!He(a,p))return"";var v=[],x={B:0,o:0,u:0},y=p;if(R(p)===Node.TEXT_NODE)h(p)&&(p=Ee(p)??"",p=t?p.slice(Math.max(0,n-f),n):p.slice(n,n+f))&&(v.push(p),x.u+=p.length);else if(R(p)===Node.ELEMENT_NODE&&Y(p,d,!1))for(n=t?Ge(p,n-1):Ge(p,n);n&&x.B<1E3&&x.o<2E4&&x.u<f;)ef(p,n)||Me(p,n)?x.o++:l(n,t,v,x),n=t?V(n):Q(n);for(;y&&y!==a&&x.B<1E3&&x.o<2E4&&x.u<f;){if(R(y)===Node.ELEMENT_NODE){p=
+y;n=Be(d,p);let {A:w}=bf(p);Ze(U(p),n,w)&&v.push(" ")}if((p=T(y))&&Y(p,d,!1))for(n=t?V(y):Q(y);n&&x.B<1E3&&x.o<2E4&&x.u<f;)ef(p,n)||Me(p,n)?x.o++:l(n,t,v,x),n=t?V(n):Q(n);y=Pd(y)}return t?v.reverse().join(""):v.join("")},m=k(b.startContainer,b.startOffset,!0),r=k(b.endContainer,b.endOffset,!1);b=Math.floor(e/2);k=e-b;m=m.replace(/\s+/g," ").trimStart();r=r.replace(/\s+/g," ").trimEnd();m.length<b?k=e-m.length:r.length<k&&(b=e-r.length);return Qd(`${b===0?"":m.length>b?m.slice(-b):m}${c}${r.slice(0,
+k)}`,1500)}
+function gf(a,b,c){var d=new Set,e=f=>{f&&Y(f,Ce(f))&&(f=ze(f,"data-citation-id"))&&d.size<32&&d.add(f.slice(0,256))};e(P(b,"[data-citation-id]"));e(P(c,"[data-citation-id]"));c=a.commonAncestorContainer;b=[];if(R(c)===Node.DOCUMENT_FRAGMENT_NODE)try{b=Ld?Ld.call(c,"[data-citation-id]"):c.querySelectorAll("[data-citation-id]")}catch{b=[]}else if(c=S(c))if(c)try{b=Md.call(c,"[data-citation-id]")}catch{b=[]}else b=[];for(c=0;c<b.length&&d.size<32;c++){let f=b[c];try{a.intersectsNode(f)&&e(f)}catch{}}return Array.from(d)}
+function hf(a){if(!a||Ed(a)||P(a,'a, button, input, textarea, select, summary, [role="button"], [contenteditable]:not([contenteditable="false" i])'))return null;a=P(a,'img:not([role="presentation"]):not([aria-hidden="true"]), svg[role="img"], [data-media-ref-id]');return Ed(a)||P(a,'a, button, input, textarea, select, summary, [role="button"], [contenteditable]:not([contenteditable="false" i])')?null:a}
+function jf(a){if(a.endOffset!==0)return{range:a,endElement:S(a.endContainer)};for(var b=g=>{var h=R(g);return h===8||h===3&&!(Ee(g)??"").trim()},c=g=>{g=V(g);for(var h=0;g&&h++<1E3;){if(!b(g))return!1;g=V(g)}return!g},d=a.endContainer,e=0,f=Pd(d);f&&e++<1E3&&f!==a.commonAncestorContainer&&c(d)&&!He(f,a.startContainer);)d=f,f=Pd(d);c=a.cloneRange();try{c.setEndBefore(d)}catch{return{range:a,endElement:S(a.startContainer)}}if(c.collapsed)return{range:a,endElement:S(a.startContainer)};d=V(d);!d&&c.endOffset>
+0&&(d=Ge(c.endContainer,c.endOffset-1));for(e=0;d&&b(d)&&e++<1E3;)d=V(d);for(e=0;e++<1E3;){f=Fe(d);if(!f)break;let g=0;for(;f&&b(f)&&g++<1E3;)f=V(f);if(!f)break;d=f}return{range:c,endElement:S(d??a.startContainer)}}
+function kf(a,b){var c=hf(a);if(!c||!Y(c,Ce(c)))return null;a=Td.call(c);if(a.width<24||a.height<24)return null;var d="";for(var e=c;e&&!d;e=P(T(e),"[data-media-ref-id]"))d=ze(e,"data-media-ref-id");d=d||ze(c,"data-image-id")||ze(c,"id");e=U(c)==="img"?ze(c,"src"):"";if(e=e.trim())try{var f=new URL(e);var g=f.protocol!=="https:"&&f.protocol!=="http:"?"":`${f.origin}${f.pathname}`.slice(0,512)}catch{g=""}else g="";g=(d||g).trim().slice(0,512);d=(f=P(c,"figure"))?Hd.call(f,"figcaption"):null;d=Gd(d)?
+"":df(d);d=Qd(ze(c,"alt")||ze(c,"aria-label")||d,2E3);c=f??P(c,"p, li, td, th, blockquote, h1, h2, h3, h4, h5, h6, pre, figcaption, figure, dd, dt, label, button")??c;c=Gd(c)?"":Qd(df(c),1500);return{text:(d||g||Qd(b??"",5E3)||"Selected figure").slice(0,5E3),modality:"IMAGE",surroundingText:c,rect:Nd(a),endRect:Nd(a),...(g?{mediaRefId:g}:{}),...(d?{altOrCaption:d}:{})}}
+function lf(a,b){for(var c=new Map,d=0;a&&a!==b;){if(++d>1E3)return null;let e=Pd(a);if(!e)return null;c.set(e,a);a=e}return a===b?c:null}
+function mf(a,b){if(a.collapsed||b<=0)return"";var c=a.commonAncestorContainer,d=R(c);if(d===Node.TEXT_NODE){var e=T(c);d=e??Kd(Pd(c));if(!d)return"";var f=Ce(d);if(!Y(d,f,!0)||e!==null&&Me(e,c)||Ye(c,f)||Xe(Be(f,d)))return"";let {A:w,F:z}=bf(d);if(w&&!z)return"";var g=Ee(c)??"";e=Math.max(0,Math.min(a.startOffset,g.length));f=Math.max(e,Math.min(a.endOffset,g.length));g=g.slice(e,f);return!g||g.trim()&&(d=Oe(d),!Qe(c,e,f,d))?"":g.slice(0,b)}d=d===Node.DOCUMENT_FRAGMENT_NODE?Kd(c):S(c);if(!d)return"";
+var h=Ce(d);if(!Y(d,h,!1))return"";var l=lf(a.startContainer,c),k=lf(a.endContainer,c);if(!l||!k)return"";var m=[],r=Oe(d),p=0,n=0,t=0,v=(w,z,F,E,G,K,C)=>{if(!(p>=1E3||n>=2E4||t>=b)){n++;var H=R(w);if(H===Node.TEXT_NODE){if(p++,!(K||C||E&&!G||Ye(w,h))&&(z=Ee(w))){var q=w===a.startContainer?Math.max(0,Math.min(a.startOffset,z.length)):0,A=w===a.endContainer?Math.max(q,Math.min(a.endOffset,z.length)):z.length;!(z=z.slice(q,A))||z.trim()&&!Qe(w,q,A,r)||(m.push(z),t+=z.length)}}else{q=z?l.get(w)??null:
+null;A=F?k.get(w)??null:null;var D=w===a.startContainer?Ge(w,a.startOffset):z?q:Id(w);z=w===a.endContainer?Ge(w,a.endOffset):null;F=w===a.endContainer?null:F?A:null;if(H===Node.DOCUMENT_NODE||H===Node.DOCUMENT_FRAGMENT_NODE){if(D&&D!==z)for(w=D;w&&w!==z&&p<1E3&&n<2E4&&t<b&&(v(w,w===q,w===A,E,G,K,C),w!==F);w=Q(w));}else if(H===Node.ELEMENT_NODE)if(p++,K=U(w),K==="br")m.length>0&&m.push(" ");else if(D&&D!==z){var O=cf(w,K,h,E,G);if(O){E=O.T;G=O.W;K=O.R;C=O.U;H=O.V;for((O=O.P)&&m.length>0&&m.push(" ");D&&
+D!==z&&p<1E3&&n<2E4&&t<b&&(Me(w,D)?n++:!K||R(D)===Node.ELEMENT_NODE&&af(D)?v(D,D===q,D===A,C,H,E,G):n++,D!==F);D=Q(D));O&&m.length>0&&m.push(" ")}}}}};e=Be(h,d);if(!e)return"";var {A:x,F:y}=bf(d);v(c,!0,!0,x,y,We(e),Xe(e));return m.join("")}
+function nf(a=document){var b=Ie(a);if(!b||b.rangeCount===0||b.isCollapsed||Ed(Je(a)))return null;var c=null;a=[];var d=0;for(var e=0;e<b.rangeCount;e++){var f=jf(b.getRangeAt(e));e===0&&(c=f);if(Ed(S(f.range.startContainer))||Ed(f.endElement)||Jd(f.range))return null;d<1E4&&(f=mf(f.range,1E4-d))&&(a.push(f),d+=f.length)}a=Qd(a.join(" "),5E3);if(!a)return null;e=b.getRangeAt(0);b=S(e.startContainer);d=c.range;c=c.endElement;f=Array.from(e.getClientRects()).filter(h=>h.width>0&&h.height>0);e=e.getBoundingClientRect();
+if(!f.length&&(e.width===0||e.height===0))return null;f=f.length?f[f.length-1]:e;var g=P(c,"p, li, td, th, blockquote, h1, h2, h3, h4, h5, h6, pre, figcaption, figure, dd, dt, label, button")??c;g=Gd(g)?"":ff(g,d,a);c=gf(d,b,c);return{text:a,surroundingText:g,rect:Nd(e),endRect:Nd(f),...(c.length?{citationIds:c}:{})}}
+function of(a,b=window,c){if(Dd(b))return()=>{};var d=Qd(c?.ha??"",5E3)||"Selected figure",e=b.document,f=new AbortController;c={capture:!0,signal:f.signal};var g={capture:!0,passive:!0,signal:f.signal},h=JSON.stringify({text:""}),l=h,k=0,m=!1,r=0,p=0,n=null,t=null,v=null,x=null,y=(q,A)=>q.startContainer===A.startContainer&&q.startOffset===A.startOffset&&q.endContainer===A.endContainer&&q.endOffset===A.endOffset,w=()=>{r&&(b.clearTimeout(r),r=0)},z=()=>{p&&(b.clearTimeout(p),p=0)},F=q=>{q!==l&&(l=
+q,a(q))},E=()=>{x=v=t=n=null;w();z();k&&(b.cancelAnimationFrame(k),k=0);l=h;a(h)},G=()=>{x=null;var q=nf(e);if(q){n=null;t=q;let A=Ie(e);v=A&&A.rangeCount>0?A.getRangeAt(0).cloneRange():null;F(JSON.stringify(q))}else{if(n){if(He(e,n)&&(q=kf(n,d))){t=q;v=null;F(JSON.stringify(q));return}n=null}v=t=null;F(h)}},K=()=>{if(n)if(He(e,n)&&Y(n,Ce(n))){var q=Td.call(n);t&&q.width>=24&&q.height>=24?(q=Nd(q),t={...t,rect:q,endRect:q},F(JSON.stringify(t))):G()}else t=n=null,F(h);else{q=Ie(e);if(t&&v&&q&&q.rangeCount>
+0&&!q.isCollapsed){var A=q.getRangeAt(0);if(y(A,v)&&(q=Array.from(A.getClientRects()).filter(D=>D.width>0&&D.height>0),A=A.getBoundingClientRect(),q.length>0||A.width>0&&A.height>0)){t={...t,rect:Nd(A),endRect:Nd(q.length>0?q[q.length-1]:A)};F(JSON.stringify(t));return}}G()}},C=()=>{w();r=b.setTimeout(()=>{r=0;G()},200)};W(e,"pointerdown",q=>{if(q.pointerType==="mouse"||q.pointerType==="pen")m=!1},c);W(e,"touchstart",()=>{m=!0;x=null;w();z()},g);W(e,"touchend",C,g);W(e,"touchcancel",C,g);W(e,"selectionchange",
+()=>{m&&C()},c);W(e,"mousedown",()=>{m||E()},c);W(e,"mouseup",()=>{m||(z(),p=b.setTimeout(()=>{p=0;G()},0))},c);W(e,"click",q=>{var A=Ie(e);A&&!A.isCollapsed?n=null:(q=S(q.target),(A=(q=hf(q))?kf(q,d):null)&&q?(n=q,t=A,x=v=null,w(),z(),m=!1,F(JSON.stringify(A))):n&&(m=!1,E()))},c);W(e,"keyup",q=>{if(Ed(Je(e)))(n||l!==h)&&E();else if(q.key==="Escape")q=(q=Ie(e))&&q.rangeCount===1&&!q.isCollapsed?q.getRangeAt(0).cloneRange():null,E(),x=q;else{if((q=Ie(e))&&q.rangeCount===1&&!q.isCollapsed){q=q.getRangeAt(0);
+if(x&&y(q,x))return;x=null;if(v&&y(q,v))return}else if(x=null,n&&(!q||q.rangeCount===0||q.isCollapsed)&&De(n))return;G()}},c);W(e,"scroll",()=>{l===h||k||(k=b.requestAnimationFrame(()=>{k=0;K()}))},g);var H=()=>{f.abort();w();z();k&&(b.cancelAnimationFrame(k),k=0);b.__nlmTextSelectionReporter===H&&delete b.__nlmTextSelectionReporter};return b.__nlmTextSelectionReporter=H};function pf(a){a=a.j;var b=a[u]|0,c=jc(a,1),d=c===Ba?7:c[u]|0,e=Ga(d,b),f=!(4&e);if(f){let g=0,h=0;for(;g<c.length;g++){let l=gb(c[g]);l!=null&&(c[h++]=l)}h<g&&(c.length=h);e=(e|4)&-513;e&=-1025;e&=-4097}e!==d&&(c[u]=e,2&e&&Object.freeze(c));return c=fc(c,e,a,b,1,4,f,!1)}var qf=class extends N{};var rf=function(a,b){return(c,d)=>{a:{let f={Y:!0};d&&Object.assign(f,d);c=Kc(c,void 0,void 0,f);try{let g=new a,h=g.j;hd(b)(h,c);var e=g;break a}catch(g){if(g instanceof RangeError)throw new SyntaxError;throw g;}finally{Oc(c)}e=void 0}return e}}(qf,[0,kd]);/*
+
+
+ Copyright (c) 2015-2018 Google, Inc., Netflix, Inc., Microsoft Corp. and contributors
+ Licensed under the Apache License, Version 2.0 (the "License");
+ you may not use this file except in compliance with the License.
+ You may obtain a copy of the License at
+     http://www.apache.org/licenses/LICENSE-2.0
+ Unless required by applicable law or agreed to in writing, software
+ distributed under the License is distributed on an "AS IS" BASIS,
+ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ See the License for the specific language governing permissions and
+ limitations under the License.
+*/
+var sf=class extends Error{constructor(a){super(a?`${a.length} errors occurred during unsubscription:
+${a.map((b,c)=>`${c+1}) ${b.toString()}`).join("\n  ")}`:"");this.h=a;Object.setPrototypeOf(this,new.target.prototype);this.name="UnsubscriptionError"}};function tf(a,b){a&&(b=a.indexOf(b),0<=b&&a.splice(b,1))};function Z(a){return typeof a==="function"};var uf=class{constructor(a){this.J=a;this.closed=!1;this.l=this.i=null}unsubscribe(){if(!this.closed){this.closed=!0;let c=this.i;if(Array.isArray(c))for(var a of c)a.remove(this);else c?.remove(this);a=this.J;if(Z(a))try{a()}catch(e){var b=e instanceof sf?e.h:[e]}let d=this.l;if(d){this.l=null;for(let e of d)try{Z(e)?e():e.unsubscribe()}catch(f){b=b??[],f instanceof sf?b=[...b,...f.h]:b.push(f)}}if(b)throw new sf(b);}}add(a){if(a&&a!==this)if(this.closed)Z(a)?a():a.unsubscribe();else{if(a instanceof
+uf){if(a.closed||a.M(this))return;a.m(this)}(this.l=this.l??[]).push(a)}}M(a){var b=this.i;return b===a||Array.isArray(b)&&b.includes(a)}m(a){var b=this.i;this.i=Array.isArray(b)?(b.push(a),b):b?[b,a]:a}I(a){var b=this.i;b===a?this.i=null:Array.isArray(b)&&tf(b,a)}remove(a){var b=this.l;b&&tf(b,a);a instanceof uf&&a.I(this)}},vf=uf,wf=new uf;wf.closed=!0;vf.h=wf;function xf(a){return a instanceof uf||a&&"closed"in a&&Z(a.remove)&&Z(a.add)&&Z(a.unsubscribe)};function yf(a){setTimeout(()=>{throw a;})};var Bf=class extends uf{static create(a,b,c){return new zf(a,b,c)}constructor(){super();this.h=!1;this.destination=new Af({next:void 0});xf()&&(void 0).add(this)}next(a){this.h||this.N(a)}error(a){this.h||(this.h=!0,this.H(a))}complete(){this.h||(this.h=!0,this.v())}unsubscribe(){this.closed||(this.h=!0,super.unsubscribe())}N(a){this.destination.next(a)}H(a){try{this.destination.error(a)}finally{this.unsubscribe()}}v(){try{this.destination.complete()}finally{this.unsubscribe()}}};
+class Af{constructor(a){this.h=a}next(a){var b=this.h;if(b.next)try{b.next(a)}catch(c){yf(c)}}error(a){var b=this.h;if(b.error)try{b.error(a)}catch(c){yf(c)}else yf(a)}complete(){var a=this.h;if(a.complete)try{a.complete()}catch(b){yf(b)}}}var zf=class extends Bf{constructor(a,b,c){super();var d;Z(a)||!a?d={next:a??void 0,error:b??void 0,complete:c??void 0}:d=a;this.destination=new Af(d)}};var Cf=typeof Symbol==="function"&&Symbol.observable||"@@observable";var Df=class{constructor(a){a&&(this.i=a)}subscribe(a,b,c){a=a&&a instanceof Bf||a&&Z(a.next)&&Z(a.error)&&Z(a.complete)&&xf(a)?a:new zf(a,b,c);b=this.na;c=this.source;a.add(b?b.call(a,c):c?this.i(a):this.v(a));return a}v(a){try{return this.i(a)}catch(b){a.error(b)}}forEach(a,b){b=b??void 0??Promise;return new b((c,d)=>{var e=this.subscribe(f=>{try{a(f)}catch(g){d(g),e?.unsubscribe()}},d,c)})}i(a){return this.source?.subscribe(a)}[Cf](){return this}};Df.create=a=>new Df(a);var Ef=class extends Error{constructor(){super("object unsubscribed");Object.setPrototypeOf(this,new.target.prototype);this.name="ObjectUnsubscribedError"}};var Ff=class extends Df{constructor(){super();this.m=[];this.H=this.h=this.closed=!1;this.J=null}l(){if(this.closed)throw new Ef;}next(a){this.l();if(!this.h){let b=this.m.slice();for(let c of b)c.next(a)}}error(a){this.l();if(!this.h){this.H=this.h=!0;this.J=a;let b=this.m;for(;b.length;)b.shift().error(a)}}complete(){this.l();if(!this.h){this.h=!0;let a=this.m;for(;a.length;)a.shift().complete()}}unsubscribe(){this.h=this.closed=!0;this.m=null}v(a){this.l();return super.v(a)}i(a){this.l();this.N(a);
+return this.I(a)}I(a){var b=this.h,c=this.m;return this.H||b?uf.h:(c.push(a),new uf(()=>tf(this.m,a)))}N(a){var b=this.J,c=this.h;this.H?a.error(b):c&&a.complete()}};Ff.create=(a,b)=>new Gf(a,b);var Gf=class extends Ff{constructor(a,b){super();this.destination=a;this.source=b}next(a){this.destination?.next?.(a)}error(a){this.destination?.error?.(a)}complete(){this.destination?.complete?.()}i(a){return this.source?.subscribe(a)??uf.h}};function Hf(a){var b=a.M;a=a.buffer;b<Infinity&&b<a.length&&a.splice(0,a.length-b)}var If=class extends Ff{constructor(){super();this.M=1;this.buffer=[];this.M=1}next(a){var b=this.buffer;this.h||b.push(a);Hf(this);super.next(a)}i(a){this.l();Hf(this);var b=this.I(a),c=this.buffer.slice();for(let d=0;d<c.length&&!a.closed;d+=1)a.next(c[d]);this.N(a);return b}};function Jf(a,b,c,d){var e=setTimeout(()=>{d(Error(`callModel timed out after 60000ms for request ID: ${b}`));a.K.delete(b)},6E4);a.K.set(b,{ga:c,ma:e})}
+function Kf(a){window.addEventListener("message",b=>{if(b.source===window.parent){b=b.data;var c=b.action;b=b.payload;if(c==="ThemeChange"&&b&&(b==="light"||b==="dark"))a.ba.next(b);else if(c==="AppDataChange"&&b)a.da?.next(b);else if(c==="RenderingModeChange"&&b&&(b==="embedded"||b==="standalone"))a.aa.next(b);else if(c==="CallModelResponse"&&b){a:{try{let g=JSON.parse(b);if(!g||typeof g!=="object"){var d=null;break a}let h=g.requestId,l=g.text,k=g.isFinal;d=h&&typeof h==="string"&&l&&typeof l===
+"string"&&typeof k==="boolean"?{requestId:h,text:l,isFinal:k}:null;break a}catch(g){d=null;break a}d=void 0}var e=d;if(e){var f=a.K.get(e.requestId);f&&(f.ga(e.text,e.isFinal),e.isFinal&&(clearTimeout(f.ma),a.K.delete(e.requestId)))}else console.error("Failed to parse call model response: ",b)}else if(c==="EnableTextSelection"){d=Lf;a:{if(b)try{if((f=JSON.parse(b))&&typeof f==="object"){let g=f.fallbackFigureLabel;if(typeof g==="string"){e=g;break a}}}catch{}e=void 0}d(a,e)}}})}
+function Mf(a,b,c,d,e,f){return new Promise((g,h)=>{var l=setTimeout(()=>{window.removeEventListener("message",k);h(Error(e))},d),k=m=>{m.source===window.parent&&m.data.action===c&&(clearTimeout(l),window.removeEventListener("message",k),g(m.data.payload||null))};window.addEventListener("message",k);a.sendMessage(b,f)})}
+function Nf(a){var b=Bd(a);a={};var c=wc(b,td,qc(b,Cd,3))?.getAppState();c&&(a.appState=pd(c));(b=yd(b))&&b.length>0&&(a.scheduledNotificationConfigs=b.map(d=>{var e={type:Of(gb(I(d,3))??0)};ib(I(d,1))!=null&&(e.intervalMinutes=ib(I(d,1))??0);ec(d)&&(e.createTime=ud(uc(d)));return e}));return a}
+function Pf(a){return(a=yd(Bd(a)))&&a.length!==0?{scheduledNotificationConfigs:a.map(b=>{var c={type:Of(gb(I(b,3))??0)};ib(I(b,1))!=null&&(c.intervalMinutes=ib(I(b,1))??0);ec(b)&&(c.createTime=ud(uc(b)));c.schedulingStatus=Qf(wc(b,wd,4)?.i());return c})}:{scheduledNotificationConfigs:[]}}function Lf(a,b){Dd(window)||(a.la?.(),a.la=of(c=>{a.sendMessage("TextSelection",c)},window,b?{ha:b}:void 0))}
+class Rf{constructor(){this.G=Sf();this.API_VERSION="1.0";this.ba=new Ff;this.aa=new If;this.K=new Map;this.ja=(b,c,d,e,f)=>{this.notifyAppError(typeof b==="string"?b:f?.message||"Script execution error");return!0};this.ia=b=>{b=b.reason;this.notifyAppError(typeof b==="string"?b:b?.message||"Unhandled promise rejection")};this.clientType="notebooklm-web";Kf(this);var a=pf(this.G);a.includes(10)&&(window.onerror=this.ja,window.addEventListener("unhandledrejection",this.ia));a.includes(6)&&a.includes(2)&&
+(this.openArtifactCustomizationDialogWithInitialPrompt=b=>{b=JSON.stringify(b);this.sendMessage("OpenArtifactCustomizationDialogWithInitialPrompt",b)});a.includes(7)&&(this.updateAppData=async(b,c)=>{try{this.sendMessage("UpdateAppData",JSON.stringify({appData:b,etag:c}))}catch(d){throw Error(`Failed to update app data: ${d}`);}});if(a.includes(8)){let b=new Ff;this.addAppDataListener=c=>{b.subscribe(c)};this.da=b}a.includes(3)&&(this.askQuestion=b=>{this.sendMessage("AskQuestion",b)});a.includes(25)&&
+(this.dispatchStreamzEvent=b=>{this.sendMessage("DispatchStreamzEvent",JSON.stringify(b))});a.includes(9)&&(this.setScheduledNotificationConfigs=async b=>{try{let c=b.map(e=>{var f=new xd;f=mc(f,3,fb(Tf(e.type)),0);e.intervalMinutes!=null&&dc(f,1,hb(e.intervalMinutes));if(e.schedulingStatus!=null){var g=new wd;g=mc(g,1,fb(Uf(e.schedulingStatus)),0);Ac(f,4,g)}e.createTime!=null&&(g=new vc,vd(g,e.createTime.getTime()),Ac(f,2,g));return f}),d=Wc(zd(c));this.sendMessage("SetScheduledNotificationConfigs",
+d)}catch(c){throw c instanceof Error?c:Error(`Error serializing configs: ${c}`);}},this.getArtifactUserState=async()=>{var b=await Mf(this,"GetArtifactUserState","GetArtifactUserStateResponse",5E3,"getArtifactUserState timed out after 5000ms");if(b)try{return Nf(b)}catch(c){throw c instanceof Error?c:Error(String(c));}return null});a.includes(11)&&(this.updateScheduledNotificationConfig=async b=>{try{var c=new xd;var d=mc(c,3,fb(Tf(b.type)),0);b.intervalMinutes!=null&&dc(d,1,hb(b.intervalMinutes));
+if(b.schedulingStatus!=null){var e=new wd;var f=mc(e,1,fb(Uf(b.schedulingStatus)),0);Ac(d,4,f)}if(b.createTime!=null){let h=new vc;vd(h,b.createTime.getTime());Ac(d,2,h)}let g=Wc(d);this.sendMessage("UpdateScheduledNotificationConfig",g)}catch(g){throw g instanceof Error?g:Error(`Error serializing config: ${g}`);}},this.listScheduledNotificationConfigs=async b=>{if(b=await Mf(this,"ListScheduledNotificationConfigs","ListScheduledNotificationConfigsResponse",5E3,"listScheduledNotificationConfigs timed out after 5000ms",
+b))try{return Pf(b).scheduledNotificationConfigs??[]}catch(c){throw c instanceof Error?c:Error(String(c));}return[]});a.includes(12)&&(this.getSessionIntent=()=>Mf(this,"GetSessionIntent","GetSessionIntentResponse",5E3,"getSessionIntent timed out after 5000ms"));a.includes(13)&&(this.checkNotificationPreference=async b=>{if(b==="unspecified")throw Error("Cannot check notification preference for UNKNOWN notification type.");return await Mf(this,"CheckNotificationPreference","CheckNotificationPreferenceResponse",
+15E3,"checkNotificationPreference timed out after 15000ms",b)==="NOTIFICATION_ENABLED"},this.getNotificationPreferenceStatus=async b=>{if(b==="unspecified")throw Error("Cannot get notification preference status for UNKNOWN notification type.");return await Mf(this,"GetNotificationPreferenceStatus","GetNotificationPreferenceStatusResponse",15E3,"getNotificationPreferenceStatus timed out after 15000ms",b)==="NOTIFICATION_ENABLED"});a.includes(14)&&(this.callModel=async(b,c)=>new Promise((d,e)=>{var f=
+crypto?.randomUUID?.()||Math.random().toString(36).substring(2),g=0;Jf(this,f,(h,l)=>{if(c&&h){let k=h.slice(g);g=h.length;k&&c(k)}l&&d(h||"")},e);this.sendMessage("CallModel",JSON.stringify({prompt:b,requestId:f}))}))}sendMessage(a,b){window.parent.postMessage({version:this.API_VERSION,action:a,payload:b??""},"*")}hasCapability(a){return a!==0&&pf(this.G).includes(a)}addThemeChangeListener(a,b){this.ba.subscribe(a);b&&this.sendMessage("GetTheme","")}addRenderingModeChangeListener(a){this.aa.subscribe(a)}notifyAppReady(){pf(this.G).includes(4)&&
+this.sendMessage("AppReady")}notifyAppError(a){pf(this.G).includes(10)&&this.sendMessage("AppError",a)}setAppState(a){try{let b=md(a);if(!b)return Promise.reject(Error("Failed to convert state to Struct"));let c=Wc(b);this.sendMessage("SetAppState",c);return Promise.resolve()}catch(b){return Promise.reject(b instanceof Error?b:Error(`Error serializing app state: ${b}`))}}async getAppState(){var a=await Mf(this,"GetAppState","GetAppStateResponse",5E3,"getAppState timed out after 5000ms");if(a)try{return pd(rd(a))}catch(b){throw b instanceof
+Error?b:Error(String(b));}return null}triggerFileDownload(a){a=JSON.stringify(a);this.sendMessage("TriggerFileDownload",a)}dispatchLogEvent(a){pf(this.G).includes(1)&&this.sendMessage("DispatchLogEvent",a)}}function Tf(a){switch(a){case "study_reminder":return 1;case "fsrs_review_reminder":return 2;default:return 0}}function Of(a){switch(a){case 1:return"study_reminder";case 2:return"fsrs_review_reminder";default:return"unspecified"}}
+function Qf(a){switch(a){case 1:return"pending";case 2:return"scheduled";case 3:return"failed";case 4:return"disabled";default:return"unspecified"}}function Uf(a){switch(a){case "pending":return 1;case "scheduled":return 2;case "failed":return 3;case "disabled":return 4;default:return 0}}
+function Sf(){var a=document.querySelector("script[data-api-capabilities]")?.getAttribute("data-api-capabilities");if(!a)return new qf;try{let b=atob(a),c=new Uint8Array(b.length);for(a=0;a<b.length;a++)c[a]=b.charCodeAt(a);if(c)return rf(c)}catch(b){console.error("Failed to decode client capabilities:",b)}return new qf};window.notebookAppApi=new class extends Rf{};}).call(this);</script>
+  <script>
+    const QUESTIONS = [
+      {
+        id: 1,
+        sectionId: `sec1`,
+        sectionLabel: `大問(一) 計算問題`,
+        topicLabel: `文字式の通分・引き算`,
+        difficulty: `基礎`,
+        prompt: `次の計算をしなさい。<br>$$\\dfrac{3x - y}{4} - \\dfrac{x - 3y}{6}$$`,
+        note: `※分母をそろえて通分し、分子の符号に注意して計算しましょう。`,
+        hint: `4 と 6 の最小公倍数 12 で通分します。後ろの分数の前にある「－」は、分子の (x - 3y) 全体にかかります。`,
+        options: [
+          `\\dfrac{7x - 9y}{12}`,
+          `\\dfrac{7x + 3y}{12}`,
+          `7x + 3y`,
+          `\\dfrac{x + y}{6}`
+        ],
+        correctIndex: 1,
+        diagramType: `none`,
+        steps: {
+          step1: `<p>分数の引き算なので、まず<strong>分母の 4 と 6 の最小公倍数である 12 で通分</strong>します。</p><p>このとき、方程式のように「両辺に 12 を掛けて分母を消す」ことはできないので注意しましょう。</p>`,
+          step2: `<p>それぞれの分母と分子に同じ数を掛けて、1つの分数にまとめます。</p><p>$$\\dfrac{3(3x - y)}{12} - \\dfrac{2(x - 3y)}{12} = \\dfrac{3(3x - y) - 2(x - 3y)}{12}$$</p><p>分子のカッコを分配法則で外します（後ろは $-2$ を掛けるのがポイント）。</p><p>$$= \\dfrac{9x - 3y - 2x + 6y}{12} = \\dfrac{7x + 3y}{12}$$</p>`,
+          step3: `<p><strong>よくあるミス①：</strong> $-2(x - 3y)$ を $-2x - 6y$ としてしまい、答えを $\\dfrac{7x - 9y}{12}$ にしてしまうミスが非常に多いです。「マイナス×マイナス＝プラス」を意識しましょう。</p><p><strong>よくあるミス②：</strong> 方程式と混同して分母の 12 を消してしまう（$7x + 3y$ にする）ミスにも気をつけましょう。</p>`
+        }
+      },
+      {
+        id: 2,
+        sectionId: `sec1`,
+        sectionLabel: `大問(一) 計算問題`,
+        topicLabel: `平方根の展開・有理化`,
+        difficulty: `基礎〜標準`,
+        prompt: `次の計算をしなさい。<br>$$(\\sqrt{5} - 2)^2 + \\dfrac{20}{\\sqrt{5}}$$`,
+        note: `※乗法公式 $(a - b)^2 = a^2 - 2ab + b^2$ と、分母の有理化を組み合わせます。`,
+        hint: `前半は $(a-b)^2$ の公式で展開し、後半は分母と分子に $\\sqrt{5}$ を掛けて有理化してからまとめます。`,
+        options: [
+          `9`,
+          `5`,
+          `9 - 8\\sqrt{5}`,
+          `1 + 4\\sqrt{5}`
+        ],
+        correctIndex: 0,
+        diagramType: `none`,
+        steps: {
+          step1: `<p>前半のカッコの2乗と、後半の分数（分母にルートがある形）を<strong>別々に整理してから足し算</strong>します。</p>`,
+          step2: `<p>① 前半を乗法公式 $(a - b)^2 = a^2 - 2ab + b^2$ で展開します。</p><p>$$(\\sqrt{5} - 2)^2 = (\\sqrt{5})^2 - 2 \\times \\sqrt{5} \\times 2 + 2^2 = 5 - 4\\sqrt{5} + 4 = 9 - 4\\sqrt{5}$$</p><p>② 後半の分母を有理化します（分母・分子に $\\sqrt{5}$ を掛けます）。</p><p>$$\\dfrac{20}{\\sqrt{5}} = \\dfrac{20\\sqrt{5}}{\\sqrt{5} \\times \\sqrt{5}} = \\dfrac{20\\sqrt{5}}{5} = 4\\sqrt{5}$$</p><p>③ ①と②を足します。</p><p>$$(9 - 4\\sqrt{5}) + 4\\sqrt{5} = 9$$</p>`,
+          step3: `<p><strong>よくあるミス：</strong> $(\\sqrt{5} - 2)^2$ を $5 - 4 = 1$ や $5 - 4\\sqrt{5}$ のように、真ん中の項や最後の $+4$ を抜かして展開してしまうミスです。入試の平方根では $\\sqrt{5}$ の項がきれいに消える問題が多いので、消えなかったときは途中計算を見直すサインになります。</p>`
+        }
+      },
+      {
+        id: 3,
+        sectionId: `sec1`,
+        sectionLabel: `大問(一) 計算問題`,
+        topicLabel: `多項式の展開と引き算`,
+        difficulty: `基礎`,
+        prompt: `次の計算をしなさい。<br>$$(x + 3)(x - 5) - (x + 2)(x - 6)$$`,
+        note: `※後ろの展開結果全体にマイナスがかかるため、必ずカッコをつけてから外しましょう。`,
+        hint: `$(x+2)(x-6)$ を展開したあと、いきなり暗算で引かずに一度 $-(x^2 - 4x - 12)$ とカッコに入れて書くと符号ミスを防げます。`,
+        options: [
+          `-6x - 27`,
+          `2x - 3`,
+          `2x - 27`,
+          `-6x - 3`
+        ],
+        correctIndex: 1,
+        diagramType: `none`,
+        steps: {
+          step1: `<p>公式 $(x + a)(x + b) = x^2 + (a + b)x + ab$ を使って、前後のカッコをそれぞれ展開します。</p><p>このとき、<strong>後ろの式は必ずカッコ $(\\quad)$ をつけたまま展開</strong>するのが鉄則です。</p>`,
+          step2: `<p>① 前半：$(x + 3)(x - 5) = x^2 - 2x - 15$</p><p>② 後半：$(x + 2)(x - 6) = x^2 - 4x - 12$</p><p>③ 引き算のカッコを外して同類項をまとめます。</p><p>$$(x^2 - 2x - 15) - (x^2 - 4x - 12)$$</p><p>$$= x^2 - 2x - 15 - x^2 + 4x + 12 = 2x - 3$$</p>`,
+          step3: `<p><strong>入試チェックポイント：</strong> 大問(一)の5番では $x^2$ が相殺されて消えるパターンが定番です。後ろのカッコ内のすべての項（$+4x$ と $+12$）の符号が反転しているか、指差しで確認しましょう。</p>`
+        }
+      },
+      {
+        id: 4,
+        sectionId: `sec2`,
+        sectionLabel: `大問(二) 小問集合`,
+        topicLabel: `2次関数 $y=ax^2$ の変域`,
+        difficulty: `標準`,
+        prompt: `関数 $y = -\\dfrac{1}{2}x^2$ について、$x$ の変域が $-4 \\le x \\le 2$ のときの $y$ の変域を求めなさい。`,
+        note: `※グラフの形（上に開くか下に開くか）と、$x$ の変域に $0$ が含まれるかを確認します。`,
+        hint: `$x$ の変域 $-4 \\le x \\le 2$ の中に $x = 0$ が入っています！放物線の頂点 $(0, 0)$ を通ることに注意しましょう。`,
+        options: [
+          `-8 \\le y \\le -2`,
+          `-8 \\le y \\le 0`,
+          `-2 \\le y \\le 0`,
+          `0 \\le y \\le 8`
+        ],
+        correctIndex: 1,
+        diagramType: `q4_explain_only`,
+        steps: {
+          step1: `<p>2次関数 $y = ax^2$ の変域では、<strong>① $a$ の符号でグラフの向きを決める</strong>ことと、<strong>② $x$ の変域に $0$ が含まれているかを見る</strong>ことの2つが最重要です。</p><p>今回は $a = -\\dfrac{1}{2} < 0$ なので<strong>上に凸（山型）</strong>、そして $-4 \\le x \\le 2$ は $0$ をまたいでいます。</p>`,
+          step2: `<p>① $x = -4$ のとき：$y = -\\dfrac{1}{2} \\times (-4)^2 = -\\dfrac{16}{2} = -8$</p><p>② $x = 2$ のとき：$y = -\\dfrac{1}{2} \\times 2^2 = -\\dfrac{4}{2} = -2$</p><p>③ $x = 0$ のとき：$y = 0$（山の頂点なので、ここが<strong>最大値</strong>！）</p><p>よって、最小値は $-8$、最大値は $0$ となるので、答えは $-8 \\le y \\le 0$ です。</p>`,
+          step3: `<p><strong>よくあるミス：</strong> 両端の $x = -4$ と $x = 2$ だけを代入して $-8 \\le y \\le -2$ としてしまう引っ掛けに注意！変域に $0$ が入るときは、最小値か最大値のどちらかが必ず $0$ になります。</p>`
+        }
+      },
+      {
+        id: 5,
+        sectionId: `sec2`,
+        sectionLabel: `大問(二) 小問集合`,
+        topicLabel: `確率（カード）`,
+        difficulty: `標準`,
+        prompt: `$1, 2, 3, 4, 5$ の数字が1つずつ書かれた5枚のカードが袋に入っています。この袋から同時に2枚のカードを取り出すとき、取り出した2枚のカードに書かれた数の和が<strong>偶数</strong>になる確率を求めなさい。`,
+        note: `※「同時に2枚取り出す」ので、同じ数字のペアや順番違い（例：(1,2)と(2,1)）は重複して数えません。`,
+        hint: `2つの数の和が偶数になるのは、「奇数＋奇数」または「偶数＋偶数」のときです。全10通りを樹形図や表で書き出してみましょう。`,
+        options: [
+          `\\dfrac{1}{5}`,
+          `\\dfrac{3}{10}`,
+          `\\dfrac{2}{5}`,
+          `\\dfrac{3}{5}`
+        ],
+        correctIndex: 2,
+        diagramType: `none`,
+        steps: {
+          step1: `<p>確率は「（条件に合う場合の数）÷（すべての場合の数）」です。まずは5枚から同時に2枚選ぶ<strong>すべての組み合わせ</strong>を漏れなく書き出します。</p>`,
+          step2: `<p>① すべての組み合わせ（小さい数を左にして書き出します）：</p><p>(1,2), (1,3), (1,4), (1,5), (2,3), (2,4), (2,5), (3,4), (3,5), (4,5) の <strong>10通り</strong>。</p><p>② 和が偶数になる組み合わせ（「奇数＋奇数」か「偶数＋偶数」）：</p><p>・奇数同士：(1,3), (1,5), (3,5) の3通り</p><p>・偶数同士：(2,4) の1通り</p><p>合計 $3 + 1 = 4$ 通り。</p><p>③ 確率 $= \\dfrac{4}{10} = \\dfrac{2}{5}$</p>`,
+          step3: `<p><strong>入試チェックポイント：</strong> 「1枚ずつ2回引く（元に戻す）」なら $5 \\times 5 = 25$ 通り、「元に戻さず順番に並べる」なら $5 \\times 4 = 20$ 通りですが、今回は<strong>「同時に2枚」</strong>なので組み合わせの 10通り になります。問題文の表現を必ず確認しましょう。</p>`
+        }
+      },
+      {
+        id: 6,
+        sectionId: `sec2`,
+        sectionLabel: `大問(二) 小問集合`,
+        topicLabel: `平面図形の作図`,
+        difficulty: `標準`,
+        prompt: `下の図のように2本の半直線 $\\text{OA}, \\text{OB}$ と、$\\text{OA}$ 上に点 $\\text{P}$ がある。半直線 $\\text{OA}, \\text{OB}$ のどちらからも等しい距離にあり、かつ2点 $\\text{O}, \\text{P}$ からも等しい距離にある点 $\\text{Q}$ を作図によって求めたい。引くべき<strong>2つの作図線</strong>の組み合わせとして正しいものを選びなさい。`,
+        note: `※図の下のボタンから、実際のコンパスの作図手順を順番に確認できます。`,
+        hint: `「2つの辺（半直線）から等しい距離」と「2つの点から等しい距離」で使う基本作図はそれぞれ何だったか思い出しましょう。`,
+        options: [
+          `\\angle \\text{AOB} \\text{ の二等分線 と 線分 } \\text{OP} \\text{ の垂直二等分線}`,
+          `\\text{点 } \\text{P} \\text{ を通る } \\text{OA} \\text{ の垂線 と } \\angle \\text{AOB} \\text{ の二等分線}`,
+          `\\text{線分 } \\text{OP} \\text{ の垂直二等分線 と 点 } \\text{O} \\text{ を通る } \\text{OB} \\text{ の垂線}`,
+          `\\angle \\text{OAB} \\text{ の二等分線 と 点 } \\text{P} \\text{ を通る } \\text{OB} \\text{ の垂線}`
+        ],
+        correctIndex: 0,
+        diagramType: `q6_construction`,
+        steps: {
+          step1: `<p>作図の問題は、文章の条件を<strong>「基本作図（垂直二等分線・角の二等分線・垂線）」に翻訳する</strong>ことから始めます。</p><p>今回は条件が2つあります：①「2辺 OA, OB から等距離」②「2点 O, P から等距離」。</p>`,
+          step2: `<p>① <strong>2つの辺（半直線 OA, OB）から等距離</strong>にある点の集まり → <strong>$\\angle\\text{AOB}$ の二等分線</strong></p><p>② <strong>2つの点（O, P）から等距離</strong>にある点の集まり → <strong>線分 OP の垂直二等分線</strong></p><p>この2本の直線の交点が、2つの条件を同時に満たす点 Q になります。</p>`,
+          step3: `<p><strong>入試での記述ルール：</strong> 作図問題では<strong>「作図に用いた線（コンパスの弧）は消さずに残しておくこと」</strong>が必ず指定されます。コンパスで交点を作ったあと、直線定規でしっかり貫通させて交点に記号「Q」を書き忘れないようにしましょう。</p>`
+        }
+      },
+      {
+        id: 7,
+        sectionId: `sec2`,
+        sectionLabel: `大問(二) 小問集合（記述）`,
+        topicLabel: `連立方程式の利用`,
+        difficulty: `標準`,
+        prompt: `あるパン屋で、1個 $150$ 円のメロンパンと1本 $110$ 円の牛乳を合わせて $18$ 個買ったところ、代金の合計は $2420$ 円だった。メロンパンと牛乳をそれぞれ何個買ったか求めなさい。`,
+        note: `※本番では途中過程の完全記述が求められます。答えを選んだあと、下の「記述答案の必須4要素チェック」も確認しましょう。`,
+        hint: `メロンパンを $x$ 個、牛乳を $y$ 本とおいて、「個数の合計＝18」と「代金の合計＝2420」の2本の式を立てます。`,
+        options: [
+          `\\text{メロンパン } 10\\text{ 個、牛乳 } 8\\text{ 本}`,
+          `\\text{メロンパン } 11\\text{ 個、牛乳 } 7\\text{ 本}`,
+          `\\text{メロンパン } 12\\text{ 個、牛乳 } 6\\text{ 本}`,
+          `\\text{メロンパン } 7\\text{ 個、牛乳 } 11\\text{ 本}`
+        ],
+        correctIndex: 1,
+        diagramType: `none`,
+        descriptiveChecklist: {
+          title: `連立方程式の文章題：記述答案で書くべき4要素`,
+          items: [
+            `① 文字の定義：「メロンパンを x 個、牛乳を y 本買ったとする」と最初に書く`,
+            `② 連立方程式の立式：個数の式と代金の式の2本を並べて番号（①、②）をつける`,
+            `③ 計算過程：②÷10 で簡単にしてから加減法で解く流れを省略せず書く`,
+            `④ 解の吟味と答え：「これらは問題に適している。」を書き、単位つきで答える`
+          ],
+          modelAnswer: `<p><strong>（解答例）</strong><br>メロンパンを $x$ 個、牛乳を $y$ 本買ったとする。</p><p>$$\\begin{cases} x + y = 18 \\quad \\cdots \\text{①} \\\\ 150x + 110y = 2420 \\quad \\cdots \\text{②} \\end{cases}$$</p><p>②の両辺を $10$ で割ると、$15x + 11y = 242 \\quad \\cdots \\text{②}'$<br>① $\\times 11$ より、$11x + 11y = 198 \\quad \\cdots \\text{①}'$<br>②$' -$ ①$'$ より、$4x = 44$、よって $x = 11$<br>$x = 11$ を①に代入して、$11 + y = 18$、よって $y = 7$<br>これらは問題に適している。</p><p><strong>答：メロンパン $11$ 個、牛乳 $7$ 本</strong></p>`
+        },
+        steps: {
+          step1: `<p>問題文の2つの数量関係（<strong>個数の合計</strong>と<strong>代金の合計</strong>）を見つけ、求める2つの個数をそれぞれ $x, y$ とおきます。</p>`,
+          step2: `<p>メロンパンを $x$ 個、牛乳を $y$ 本とすると、</p><p>$$x + y = 18 \\quad \\cdots \\text{①}$$ $$150x + 110y = 2420 \\quad \\cdots \\text{②}$$</p><p>②はすべて $10$ で割り切れるので、先に $15x + 11y = 242$ にしてから、①を $11$ 倍して $y$ を消去すると計算が楽になります。</p><p>$4x = 44 \\implies x = 11$、よって $y = 18 - 11 = 7$。</p>`,
+          step3: `<p><strong>記述での減点ポイント：</strong> 答えが合っていても、「何を $x, y$ としたか」の宣言や、最後の「これらは問題に適している」の一文が抜けていると減点対象になります。下のチェックリストで4要素を必ず確認しましょう。</p>`
+        }
+      },
+      {
+        id: 8,
+        sectionId: `sec3`,
+        sectionLabel: `大問(三) データの活用`,
+        topicLabel: `箱ひげ図の読み取り`,
+        difficulty: `標準`,
+        prompt: `下の図は、1組（$40$ 人）、2組（$39$ 人）、3組（$38$ 人）がそれぞれ解いた $30$ 点満点の小テストの結果を表した箱ひげ図である。この箱ひげ図から読み取れることとして<strong>確実に正しいもの</strong>を1つ選びなさい。`,
+        note: `※各組の人数（40人・39人・38人）と、四分位数の意味（下から何番目のデータか）を丁寧に確認しましょう。`,
+        hint: `38人のデータを小さい順に並べたとき、下位半分（19人）の中央値である第1四分位数は「下から10番目」の人の点数です。`,
+        options: [
+          `\\text{データの範囲が最も大きいのは 1組 である。}`,
+          `\\text{四分位範囲が最も大きい組の中央値は } 17 \\text{ 点である。}`,
+          `\\text{3組には } 14 \\text{ 点以下の生徒が } 10 \\text{ 人以上いる。}`,
+          `\\text{2組には } 24 \\text{ 点以上の生徒が } 11 \\text{ 人以上いる。}`
+        ],
+        correctIndex: 2,
+        diagramType: `q8_boxplot`,
+        steps: {
+          step1: `<p>箱ひげ図の5つの数値（最小値・第1四分位数 $Q_1$・中央値 $Q_2$・第3四分位数 $Q_3$・最大値）と、各組の人数から<strong>「四分位数が何番目のデータにあたるか」</strong>を確認します。</p>`,
+          step2: `<p>・<strong>ア（誤）</strong>：データの範囲は「最大値 − 最小値（ひげの左端〜右端）」。1組は $28 - 6 = 22$、2組は $29 - 4 = 25$、3組は $27 - 8 = 19$ なので、最大は <strong>2組</strong> です。</p><p>・<strong>イ（誤）</strong>：四分位範囲は「箱の長さ（$Q_3 - Q_1$）」。1組は $23-12=11$、2組は $24-10=14$、3組は $22-14=8$ なので最大は2組。2組の中央値は $16$ 点です。</p><p>・<strong>ウ（正）</strong>：3組は $38$ 人。小さい順に並べると前半19人・後半19人に分かれ、第1四分位数 $Q_1$ は前半19人の中央値、つまり<strong>下から10番目</strong>の値（$14$ 点）です。よって1〜10番目の<strong>少なくとも10人</strong>は必ず $14$ 点以下になります。</p><p>・<strong>エ（誤・断定できない）</strong>：2組は $39$ 人。中央値は20番目で、後半19人（21〜39番目）の中央値 $Q_3$ は <strong>30番目</strong>（$24$ 点）です。よって30〜39番目の<strong>10人以上</strong>は確実ですが、29番目が24点か23点かは図からわからず「11人以上」とは言えません。</p>`,
+          step3: `<p><strong>入試チェックポイント：</strong> 箱ひげ図の正誤判定では「図から確実に言える境界人数」と「図からはわからない人数」の区別が最頻出です。人数が偶数（40人・38人）か奇数（39人）かで、中央値が何番目になるかを毎回指で数えて確認しましょう。</p>`
+        }
+      },
+      {
+        id: 9,
+        sectionId: `sec3`,
+        sectionLabel: `大問(三) 思考力・規則性`,
+        topicLabel: `図形の規則性と文字式`,
+        difficulty: `標準`,
+        prompt: `同じ長さのマッチ棒を並べて、下の図のように正方形を横につなげていく。<br>正方形を $n$ 個つくるときに必要なマッチ棒の本数を $n$ を用いた式で表し、また、マッチ棒が $76$ 本あるときに正方形は最大で何個つくれるか求めなさい。`,
+        note: `※1個目（4本）、2個目（7本）、3個目（10本）と、いくつずつ増えているかに注目しましょう。`,
+        hint: `左端の縦1本を最初に置いておき、あとは「コの字（3本）」を正方形の個数 $n$ 回だけ足していくイメージで式を作ります。`,
+        options: [
+          `3n + 1 \\text{ 本、} 25 \\text{ 個}`,
+          `4n - 1 \\text{ 本、} 19 \\text{ 個}`,
+          `3n + 1 \\text{ 本、} 26 \\text{ 個}`,
+          `4n \\text{ 本、} 19 \\text{ 個}`
+        ],
+        correctIndex: 0,
+        diagramType: `q9_matchsticks`,
+        steps: {
+          step1: `<p>規則性の問題では、いきなり式を暗記しようとせず、<strong>最初の3つ（$n = 1, 2, 3$）を数えて増え方の規則をつかむ</strong>のが第1ステップです。</p>`,
+          step2: `<p>① 本数の変化を調べます：$n=1$ で $4$ 本、$n=2$ で $7$ 本、$n=3$ で $10$ 本。</p><p>正方形が1個増えるごとに <strong>$3$ 本ずつ増えている</strong>ことがわかります。</p><p>② 「左端の縦 $1$ 本 ＋ 右へ伸ばす $3$ 本 $\\times n$ 回」と考えると、$n$ 個のときの式は <strong>$3n + 1$ 本</strong>（検算：$n=1 \\implies 3(1)+1=4$、$n=2 \\implies 7$ で一致！）。</p><p>③ $76$ 本で作れる個数は、方程式 $3n + 1 = 76$ を解きます。</p><p>$$3n = 75 \\implies n = 25 \\text{（個）}$$</p>`,
+          step3: `<p><strong>よくあるミス：</strong> 式を作ったあと、必ず $n=1, 2, 3$ を代入して実際の本数と一致するか検算しましょう。たとえば $4n-1$ だと $n=2$ で $7$ になりますが $n=1$ で $3$ になり誤りにすぐ気づけます。</p>`
+        }
+      },
+      {
+        id: 10,
+        sectionId: `sec4`,
+        sectionLabel: `大問(四) 関数（放物線と直線）`,
+        topicLabel: `直線の式と面積の最大値`,
+        difficulty: `標準〜やや難`,
+        prompt: `下の図のように、放物線① $y = \\dfrac{1}{2}x^2$（ただし $x$ の変域は $-4 \\le x \\le 4$）と直線②が2点 $\\text{A}, \\text{B}$ で交わっている。点 $\\text{A}$ の $x$ 座標は $4$、点 $\\text{B}$ の $x$ 座標は $-2$ である。<br>放物線①上に点 $\\text{P}$ をとるとき、$\\triangle\\text{ABP}$ の面積が最大になるときの点 $\\text{P}$ の座標と、そのときの面積を求めなさい。`,
+        note: `※底辺 AB が固定されているとき、直線 AB から「いちばん離れた放物線上の点 P」はどこになるか考えます。`,
+        hint: `$-2 \\le x \\le 4$ の内側だけでなく、変域の左端 $x = -4$ の点 $(-4, 8)$ が直線 AB からどれだけ離れているかも比べてみましょう！`,
+        options: [
+          `\\text{P}(0, 0)\\text{、面積 } 12`,
+          `\\text{P}(-4, 8)\\text{、面積 } 24`,
+          `\\text{P}\\left(1, \\dfrac{1}{2}\\right)\\text{、面積 } \\dfrac{27}{2}`,
+          `\\text{P}(-4, 8)\\text{、面積 } 48`
+        ],
+        correctIndex: 1,
+        diagramType: `q10_function`,
+        steps: {
+          step1: `<p>まず点 $\\text{A}, \\text{B}$ の座標と直線②の式を確定させ、その後「放物線の変域 $-4 \\le x \\le 4$ のうち、<strong>どこが直線 AB から最も遠いか</strong>」を縦方向の長さ（$y$ 座標の差）で比べます。</p>`,
+          step2: `<p>① 座標と直線の式：点 $\\text{A}$ は $x=4 \\implies y=8$ より $(4, 8)$、点 $\\text{B}$ は $x=-2 \\implies y=2$ より $(-2, 2)$。</p><p>直線②の傾きは $\\dfrac{8 - 2}{4 - (-2)} = 1$。$y = x + b$ に $(4, 8)$ を代入して $b = 4$、よって直線②は <strong>$y = x + 4$</strong>。</p><p>② 点 $\\text{P}$ の位置を比較します：</p><p>・区間 $-2 \\le x \\le 4$（ABの下側）：たとえば原点 $(0,0)$ では直線②の $y=4$ との差が $4$、$x=1$ のとき $(1, 0.5)$ と直線 $(1, 5)$ の差が $4.5$ です。</p><p>・変域の左端 $x = -4$（ABの上側）：放物線上の点 $(-4, 8)$ と、同じ $x=-4$ にある直線②上の点 $(-4, 0)$ の縦の差は $8 - 0 = 8$ となり、圧倒的に大きくなります！</p><p>③ よって <strong>$\\text{P}(-4, 8)$</strong> のとき最大。しかも $\\text{P}(-4, 8)$ と $\\text{A}(4, 8)$ は $y$ 座標が同じ $8$ なので、水平な線分 PA を底辺と見ると長さ $4 - (-4) = 8$、高さは $8 - 2 = 6$！</p><p>$$\\triangle\\text{ABP} = \\dfrac{1}{2} \\times 8 \\times 6 = 24$$</p>`,
+          step3: `<p><strong>よくあるミス：</strong> 「何となく原点 $(0, 0)$ や $\\text{A}, \\text{B}$ の間が一番大きそう」と思い込み、変域の端である $x = -4$ を見落とすパターンが非常に多いです。推薦入試の実問でも<strong>変域の端点が最大になる問題</strong>が出題されています。</p>`
+        }
+      },
+      {
+        id: 11,
+        sectionId: `sec4`,
+        sectionLabel: `大問(四) 関数（等積変形）`,
+        topicLabel: `面積が等しくなる点 Q`,
+        difficulty: `やや難`,
+        prompt: `問題10と同じ放物線① $y = \\dfrac{1}{2}x^2$ と直線② $y = x + 4$（交点 $\\text{A}(4, 8), \\text{B}(-2, 2)$）について、点 $\\text{P}$ を $(-4, 8)$ とする。<br>直線②上に点 $\\text{Q}$ をとるとき、$\\triangle\\text{ABP}$ の面積と $\\triangle\\text{BPQ}$ の面積が等しくなるような点 $\\text{Q}$ の座標を<strong>すべて</strong>求めなさい。`,
+        note: `※「点 A と異なる点」という指定がないため、A 自身も含めて該当する点をすべて見つけます。`,
+        hint: `$\\triangle\\text{ABP}$ と $\\triangle\\text{BPQ}$ は頂点 P が共通です。直線②の上にある底辺 AB と BQ の長さが等しくなれば面積も等しくなります！`,
+        options: [
+          `(-8, -4) \\text{ のみ}`,
+          `(4, 8) \\text{ と } (-8, -4)`,
+          `(2, 6) \\text{ と } (-6, -2)`,
+          `(4, 8) \\text{ と } (-6, -2)`
+        ],
+        correctIndex: 1,
+        diagramType: `q11_function_area`,
+        steps: {
+          step1: `<p>$\\triangle\\text{ABP}$ と $\\triangle\\text{BPQ}$ の両方に共通している辺や頂点を探します。</p><p>点 $\\text{A}, \\text{B}, \\text{Q}$ はすべて<strong>直線②の上</strong>にあり、もう1つの頂点 <strong>P は共通</strong>なので、2つの三角形は「高さが同じ」です。</p>`,
+          step2: `<p>高さが同じなので、面積が等しくなる条件は<strong>「底辺の長さ $\\text{AB} = \\text{BQ}$」</strong>になることです。</p><p>① <strong>点 Q が B から見て A と同じ側</strong>にあるとき：Q は点 A と重なるので、<strong>$(4, 8)$</strong>。</p><p>② <strong>点 Q が B から見て A と反対側</strong>にあるとき：点 B$(-2, 2)$ が線分 AQ のちょうど真ん中（中点）になります。</p><p>A$(4, 8)$ から B$(-2, 2)$ への移動量を調べると、$x$ 座標は $4 \\to -2$ で <strong>$-6$</strong>、$y$ 座標は $8 \\to 2$ で <strong>$-6$</strong> 変化しています。</p><p>B からさらに同じだけ移動すると、$x = -2 - 6 = -8$、$y = 2 - 6 = -4$。よって <strong>$(-8, -4)$</strong>。</p>`,
+          step3: `<p><strong>入試チェックポイント：</strong> 「すべて求めよ」と書かれているときは、答えが2つ以上あるサインです。反対側（$-8, -4$）だけでなく、<strong>元の点 $\\text{A}(4, 8)$ に重なる場合も漏らさず書く</strong>のが推薦入試のポイントです。</p>`
+        }
+      },
+      {
+        id: 12,
+        sectionId: `sec5`,
+        sectionLabel: `大問(五) 平面図形（折り返し・相似）`,
+        topicLabel: `角度・相似証明・辺の長さ`,
+        difficulty: `やや難`,
+        prompt: `下の図のような、1辺が $6\\text{ cm}$ の正三角形 $\\text{ABC}$ がある。辺 $\\text{AB}$ 上に点 $\\text{F}$、辺 $\\text{AC}$ 上に点 $\\text{E}$ をとり、線分 $\\text{EF}$ を折り目として頂点 $\\text{A}$ を折り返したところ、頂点 $\\text{A}$ が辺 $\\text{BC}$ 上の点 $\\text{D}$ に重なった。$\\text{CD} = x\\text{ cm}$ とする。<br>(1) $\\angle\\text{BDF} = 48^\\circ$ のときの $\\angle\\text{DFE}$ の大きさ と、(2) $\\text{CE} = 2\\text{ cm}$ のときの $x$ の値 の組み合わせとして正しいものを選びなさい。`,
+        note: `※解答後、下の「(2) $\\triangle\\text{BDF} \\backsim \\triangle\\text{CED}$ の相似証明：記述チェック」も必ず確認しましょう。（三平方の定理は使いません）`,
+        hint: `角度は折り目 EF に対して $\\angle\\text{AFE} = \\angle\\text{DFE}$ と外角の性質を使います。長さ $x$ は $\\triangle\\text{BDF} \\backsim \\triangle\\text{CED}$ の相似比から $DF$ と $BF$ を $x$ で表して方程式を立てます！`,
+        options: [
+          `\\angle\\text{DFE} = 54^\\circ,\\; x = 1 + \\sqrt{13}`,
+          `\\angle\\text{DFE} = 54^\\circ,\\; x = 2 + \\sqrt{13}`,
+          `\\angle\\text{DFE} = 72^\\circ,\\; x = 1 + \\sqrt{13}`,
+          `\\angle\\text{DFE} = 66^\\circ,\\; x = 3 + \\sqrt{10}`
+        ],
+        correctIndex: 0,
+        diagramType: `q12_triangle_fold`,
+        descriptiveChecklist: {
+          title: `相似証明（△BDF ∽ △CED）：書くべき4要素`,
+          items: [
+            `① 三角形の宣言：「△BDF と △CED において」と最初に対象を書く`,
+            `② 60°の一致：正三角形の角と、折り返した角から ∠DBF = ∠ECD = ∠FDE = 60° を示す`,
+            `③ 2つ目の角：△EDC の外角（∠BDE = ∠CED + ∠ECD）と ∠BDE = ∠BDF + ∠FDE から ∠CED = ∠BDF を示す`,
+            `④ 相似条件と結論：「2組の角がそれぞれ等しいので、△BDF ∽ △CED」でしめる`
+          ],
+          modelAnswer: `<p><strong>（証明例）</strong><br>$\\triangle\\text{BDF}$ と $\\triangle\\text{CED}$ において、<br>$\\triangle\\text{ABC}$ は正三角形だから、$\\angle\\text{DBF} = \\angle\\text{ECD} = \\angle\\text{FAE} = 60^\\circ \\quad \\cdots \\text{①}$<br>また、点 $\\text{D}$ は線分 $\\text{EF}$ を折り目として頂点 $\\text{A}$ を折り返した点なので、<br>$\\angle\\text{FDE} = \\angle\\text{FAE} = 60^\\circ \\quad \\cdots \\text{②}$<br>$\\angle\\text{BDE}$ は $\\triangle\\text{EDC}$ の外角であるから、<br>$\\angle\\text{BDE} = \\angle\\text{CED} + \\angle\\text{ECD} = \\angle\\text{CED} + 60^\\circ \\quad \\cdots \\text{③}$<br>同様に、$\\angle\\text{BDE} = \\angle\\text{BDF} + \\angle\\text{FDE} = \\angle\\text{BDF} + 60^\\circ \\quad \\cdots \\text{④}$<br>③, ④より、$\\angle\\text{CED} = \\angle\\text{BDF} \\quad \\cdots \\text{⑤}$<br>①, ⑤より、2組の角がそれぞれ等しいので、$\\triangle\\text{BDF} \\backsim \\triangle\\text{CED}$</p>`
+        },
+        steps: {
+          step1: `<p>折り返し図形では<strong>「折り返す前と後の辺の長さ・角の大きさが同じ（$\\text{DF} = \\text{AF},\\; \\text{DE} = \\text{AE},\\; \\angle\\text{FDE} = \\angle\\text{A} = 60^\\circ$）」</strong>をすべて図に書き込むのが第1ステップです。</p>`,
+          step2: `<p><strong>(1) 角度 $\\angle\\text{DFE}$：</strong><br>$\\triangle\\text{BDF}$ において $\\angle\\text{B} = 60^\\circ,\\; \\angle\\text{BDF} = 48^\\circ$ より、外角 $\\angle\\text{AFD} = 60^\\circ + 48^\\circ = 108^\\circ$。折り目 EF で二等分されるので、$\\angle\\text{DFE} = 108^\\circ \\div 2 = 54^\\circ$。</p><p><strong>(2) 長さ $x$（$\\text{CE} = 2$ のとき）：</strong><br>$\\text{DE} = \\text{AE} = 6 - 2 = 4\\text{ cm}$、$\\text{BD} = 6 - x\\text{ cm}$。<br>$\\triangle\\text{BDF} \\backsim \\triangle\\text{CED}$ より対応する辺の比 $\\text{DF} : \\text{ED} = \\text{BD} : \\text{CE}$ から、<br>$$\\text{DF} : 4 = (6 - x) : 2 \\implies \\text{DF} = 2(6 - x) = 12 - 2x$$<br>折り返しで $\\text{AF} = \\text{DF}$ なので、$\\text{BF} = 6 - (12 - 2x) = 2x - 6$。<br>さらに相似比 $\\text{BF} : \\text{CD} = \\text{BD} : \\text{CE}$ より、<br>$$\\dfrac{2x - 6}{x} = \\dfrac{6 - x}{2} \\implies 2(2x - 6) = x(6 - x)$$<br>$$x^2 - 2x - 12 = 0$$<br>解の公式より $x = \\dfrac{2 \\pm \\sqrt{4 + 48}}{2} = 1 \\pm \\sqrt{13}$。$x > 0$ より <strong>$x = 1 + \\sqrt{13}$</strong>。</p>`,
+          step3: `<p><strong>入試チェックポイント：</strong> 推薦入試では三平方の定理を使わないため、辺の長さは<strong>「相似比 → 1元2次方程式 → 解の公式」</strong>で求めるのが定番ルートです。$BF$ を求めるときに $6 - (12 - 2x)$ のカッコ外し（$+2x$）を間違えないようにしましょう。</p>`
+        }
+      }
+    ];
+
+    const SECTIONS_META = [
+      { id: `sec1`, name: `大問(一) 計算問題`, themes: `文字式の通分・平方根・多項式の展開`, diff: `基礎〜標準` },
+      { id: `sec2`, name: `大問(二) 小問集合`, themes: `2次関数の変域・確率・作図・連立方程式記述`, diff: `標準` },
+      { id: `sec3`, name: `大問(三) データ・規則性`, themes: `箱ひげ図の読み取り・図形の規則性`, diff: `標準` },
+      { id: `sec4`, name: `大問(四) 関数（放物線と直線）`, themes: `交点・面積の最大値・等積変形`, diff: `標準〜やや難` },
+      { id: `sec5`, name: `大問(五) 平面図形`, themes: `正三角形の折り返し・角度・相似証明・辺の長さ`, diff: `やや難` }
+    ];
+
+    const OPTION_LABELS = [`ア`, `イ`, `ウ`, `エ`];
+
+    let appState = {
+      answers: {},
+      hintsOpen: {},
+      checklists: {},
+      constructionStep: 0,
+      currentQuestionId: 1,
+      filterMode: `all`
+    };
+
+    function getFilteredQuestions() {
+      if (appState.filterMode === `unanswered`) {
+        return QUESTIONS.filter(function(q) { return appState.answers[q.id] === undefined; });
+      }
+      if (appState.filterMode === `wrong`) {
+        return QUESTIONS.filter(function(q) {
+          const ans = appState.answers[q.id];
+          return ans !== undefined && ans !== q.correctIndex;
+        });
+      }
+      return QUESTIONS;
+    }
+
+    async function persistState() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+        try {
+          await window.notebookAppApi.setAppState(appState);
+        } catch (e) {
+          // Ignore persistence errors outside host
+        }
+      }
+    }
+
+    function renderMathIn(el) {
+      if (!el || typeof renderMathInElement !== `function`) return;
+      try {
+        renderMathInElement(el, {
+          delimiters: [
+            { left: `$$`, right: `$$`, display: true },
+            { left: `$`, right: `$`, display: false }
+          ],
+          throwOnError: false
+        });
+      } catch (e) {
+        // Fallback if KaTeX fails
+      }
+    }
+
+    function renderIcons() {
+      if (window.lucide && typeof window.lucide.createIcons === `function`) {
+        window.lucide.createIcons();
+      }
+    }
+
+    function buildDiagramHtml(type, showAnswer) {
+      if (type === `q6_construction`) {
+        const s1 = appState.constructionStep >= 1;
+        const s2 = appState.constructionStep >= 2;
+        const s3 = appState.constructionStep >= 3;
+        return `
+          <div class="diagram-box">
+            <svg viewBox="0 0 360 215" width="360" height="215" role="img" aria-label="半直線OAとOB、点Pの位置関係と作図手順">
+              <!-- Base rays OA and OB -->
+              <line x1="45" y1="175" x2="330" y2="175" class="svg-shape-base"></line>
+              <line x1="45" y1="175" x2="220" y2="25" class="svg-shape-base"></line>
+              <circle cx="45" cy="175" r="3.5" class="svg-dot"></circle>
+              <text x="30" y="185" class="svg-text">O</text>
+              <text x="334" y="179" class="svg-text">A</text>
+              <text x="224" y="26" class="svg-text">B</text>
+              <!-- Point P on OA (OP = 160) -->
+              <circle cx="205" cy="175" r="4" class="svg-dot"></circle>
+              <text x="200" y="195" class="svg-text">P</text>
+
+              ${s1 ? `
+                <!-- Step 1: Angle bisector of AOB (angle ~40.6 deg, bisector ~20.3 deg) -->
+                <path d="M 105 175 A 60 60 0 0 0 90.5 136" class="svg-arc"></path>
+                <path d="M 142 128 A 50 50 0 0 1 155 150" class="svg-arc"></path>
+                <path d="M 136 120 A 50 50 0 0 0 156 144" class="svg-arc"></path>
+                <line x1="45" y1="175" x2="310" y2="77" class="svg-line-accent"></line>
+                <text x="252" y="88" class="svg-text-accent">① ∠AOBの二等分線</text>
+              ` : ``}
+
+              ${s2 ? `
+                <!-- Step 2: Perpendicular bisector of OP (x = 125) -->
+                <path d="M 110 105 A 105 105 0 0 1 140 105" class="svg-arc-2"></path>
+                <path d="M 110 118 A 105 105 0 0 0 140 118" class="svg-arc-2"></path>
+                <line x1="125" y1="45" x2="125" y2="205" class="svg-line-sec"></line>
+                <line x1="125" y1="168" x2="132" y2="168" class="svg-axis"></line>
+                <line x1="132" y1="168" x2="132" y2="175" class="svg-axis"></line>
+                <text x="132" y="55" class="svg-text" style="fill: var(--secondary);">② OPの垂直二等分線</text>
+              ` : ``}
+
+              ${s3 ? `
+                <!-- Intersection Q at x=125, y=145.4 -->
+                <circle cx="125" cy="145.4" r="5.5" class="svg-dot-accent"></circle>
+                <text x="106" y="139" class="svg-text-accent">Q</text>
+              ` : ``}
+            </svg>
+            <div class="diagram-controls">
+              <button type="button" class="btn" onclick="setConstructionStep(1)">① 角の二等分線</button>
+              <button type="button" class="btn" onclick="setConstructionStep(2)">② 垂直二等分線</button>
+              <button type="button" class="btn" onclick="setConstructionStep(3)">③ 交点 Q を確認</button>
+              <button type="button" class="btn" onclick="setConstructionStep(0)">リセット</button>
+            </div>
+          </div>
+        `;
+      }
+
+      if (type === `q8_boxplot`) {
+        // Scale 0..30 -> x from 65 to 365 (10 px per point)
+        const scaleX = function(val) { return 65 + val * 10; };
+        const ticks = [0, 5, 10, 15, 20, 25, 30];
+        let gridHtml = ``;
+        for (let p = 0; p <= 30; p++) {
+          const x = scaleX(p);
+          const isMajor = p % 5 === 0;
+          gridHtml += `<line x1="${x}" y1="22" x2="${x}" y2="162" class="${isMajor ? `svg-grid-major` : `svg-grid`}"></line>`;
+          if (isMajor) {
+            gridHtml += `<text x="${x}" y="178" text-anchor="middle" class="svg-text-muted">${p}</text>`;
+          }
+        }
+        const rows = [
+          { label: `1組 (40人)`, y: 45, min: 6, q1: 12, med: 17, q3: 23, max: 28 },
+          { label: `2組 (39人)`, y: 92, min: 4, q1: 10, med: 16, q3: 24, max: 29 },
+          { label: `3組 (38人)`, y: 139, min: 8, q1: 14, med: 19, q3: 22, max: 27 }
+        ];
+        let boxHtml = ``;
+        rows.forEach(function(r) {
+          const xMin = scaleX(r.min), xQ1 = scaleX(r.q1), xMed = scaleX(r.med), xQ3 = scaleX(r.q3), xMax = scaleX(r.max);
+          boxHtml += `
+            <text x="56" y="${r.y + 4}" text-anchor="end" class="svg-text">${r.label}</text>
+            <line x1="${xMin}" y1="${r.y}" x2="${xQ1}" y2="${r.y}" class="svg-shape-base"></line>
+            <line x1="${xQ3}" y1="${r.y}" x2="${xMax}" y2="${r.y}" class="svg-shape-base"></line>
+            <line x1="${xMin}" y1="${r.y - 8}" x2="${xMin}" y2="${r.y + 8}" class="svg-shape-base"></line>
+            <line x1="${xMax}" y1="${r.y - 8}" x2="${xMax}" y2="${r.y + 8}" class="svg-shape-base"></line>
+            <rect x="${xQ1}" y="${r.y - 12}" width="${xQ3 - xQ1}" height="24" class="svg-box-fill"></rect>
+            <line x1="${xMed}" y1="${r.y - 12}" x2="${xMed}" y2="${r.y + 12}" class="svg-shape-base" style="stroke: var(--on-primary-container); stroke-width: 2.5;"></line>
+          `;
+        });
+        return `
+          <div class="diagram-box">
+            <svg viewBox="0 0 390 192" width="390" height="192" role="img" aria-label="1組、2組、3組の小テスト得点の箱ひげ図">
+              ${gridHtml}
+              <line x1="65" y1="162" x2="365" y2="162" class="svg-axis"></line>
+              <text x="372" y="178" class="svg-text-muted">(点)</text>
+              ${boxHtml}
+            </svg>
+          </div>
+        `;
+      }
+
+      if (type === `q9_matchsticks`) {
+        return `
+          <div class="diagram-box">
+            <svg viewBox="0 0 420 120" width="420" height="120" role="img" aria-label="マッチ棒で正方形を1個、2個、3個とつなげた図">
+              <!-- 1 square -->
+              <g transform="translate(20, 20)">
+                <line x1="0" y1="0" x2="0" y2="42" class="${showAnswer ? `svg-line-accent` : `svg-shape-base`}"></line>
+                <polyline points="0,0 42,0 42,42 0,42" class="${showAnswer ? `svg-line-main` : `svg-shape-base`}"></polyline>
+                <text x="21" y="64" text-anchor="middle" class="svg-text">1個（4本）</text>
+              </g>
+              <!-- 2 squares -->
+              <g transform="translate(115, 20)">
+                <line x1="0" y1="0" x2="0" y2="42" class="${showAnswer ? `svg-line-accent` : `svg-shape-base`}"></line>
+                <polyline points="0,0 42,0 42,42 0,42" class="${showAnswer ? `svg-line-main` : `svg-shape-base`}"></polyline>
+                <polyline points="42,0 84,0 84,42 42,42" class="${showAnswer ? `svg-line-main` : `svg-shape-base`}"></polyline>
+                <text x="42" y="64" text-anchor="middle" class="svg-text">2個（7本）</text>
+              </g>
+              <!-- 3 squares -->
+              <g transform="translate(245, 20)">
+                <line x1="0" y1="0" x2="0" y2="42" class="${showAnswer ? `svg-line-accent` : `svg-shape-base`}"></line>
+                <polyline points="0,0 42,0 42,42 0,42" class="${showAnswer ? `svg-line-main` : `svg-shape-base`}"></polyline>
+                <polyline points="42,0 84,0 84,42 42,42" class="${showAnswer ? `svg-line-main` : `svg-shape-base`}"></polyline>
+                <polyline points="84,0 126,0 126,42 84,42" class="${showAnswer ? `svg-line-main` : `svg-shape-base`}"></polyline>
+                <text x="63" y="64" text-anchor="middle" class="svg-text">3個（10本）</text>
+              </g>
+              ${showAnswer ? `<text x="20" y="108" class="svg-text-accent">最初の1本（茶）＋ コの字3本（青）× 個数 n ＝ 3n + 1 本</text>` : ``}
+            </svg>
+          </div>
+        `;
+      }
+
+      if (type === `q10_function` || type === `q11_function_area`) {
+        // Coordinate map: x in [-9, 6], y in [-5, 10]
+        // SVG width=360, height=250. Let x=0 -> 195, scale=18px/unit; y=0 -> 175, scale=16px/unit
+        const sx = function(x) { return 195 + x * 18; };
+        const sy = function(y) { return 175 - y * 16; };
+        let pathD = ``;
+        for (let x = -4; x <= 4.05; x += 0.25) {
+          const y = 0.5 * x * x;
+          pathD += (x === -4 ? `M ` : `L `) + sx(x).toFixed(1) + ` ` + sy(y).toFixed(1) + ` `;
+        }
+        const isQ11 = type === `q11_function_area`;
+        const showHighlight = showAnswer || isQ11;
+        return `
+          <div class="diagram-box">
+            <svg viewBox="0 0 360 250" width="360" height="250" role="img" aria-label="放物線 y=1/2 x^2 と直線の交点 A, B および点 P, Q の座標グラフ">
+              <!-- Axes -->
+              <line x1="20" y1="${sy(0)}" x2="340" y2="${sy(0)}" class="svg-axis"></line>
+              <line x1="${sx(0)}" y1="15" x2="${sx(0)}" y2="245" class="svg-axis"></line>
+              <text x="344" y="${sy(0) + 4}" class="svg-text-muted">x</text>
+              <text x="${sx(0) + 6}" y="20" class="svg-text-muted">y</text>
+              <text x="${sx(0) - 13}" y="${sy(0) + 14}" class="svg-text-muted">O</text>
+
+              <!-- Domain boundary ticks -4, 4 -->
+              <line x1="${sx(-4)}" y1="${sy(8)}" x2="${sx(-4)}" y2="${sy(0)}" class="svg-shape-dashed"></line>
+              <line x1="${sx(4)}" y1="${sy(8)}" x2="${sx(4)}" y2="${sy(0)}" class="svg-shape-dashed"></line>
+              <text x="${sx(-4)}" y="${sy(0) + 14}" text-anchor="middle" class="svg-text-muted">-4</text>
+              <text x="${sx(4)}" y="${sy(0) + 14}" text-anchor="middle" class="svg-text-muted">4</text>
+
+              ${showHighlight ? `
+                <!-- Triangle ABP -->
+                <polygon points="${sx(4)},${sy(8)} ${sx(-2)},${sy(2)} ${sx(-4)},${sy(8)}" class="svg-area-1"></polygon>
+              ` : ``}
+
+              ${isQ11 && showAnswer ? `
+                <!-- Triangle BPQ (Q at -8, -4) -->
+                <polygon points="${sx(-2)},${sy(2)} ${sx(-4)},${sy(8)} ${sx(-8)},${sy(-4)}" class="svg-area-2"></polygon>
+              ` : ``}
+
+              <!-- Parabola ① -->
+              <path d="${pathD}" class="svg-line-main"></path>
+              <text x="${sx(3.1)}" y="${sy(8.8)}" class="svg-text" style="fill: var(--primary);">①</text>
+
+              <!-- Line ②: y = x + 4 -->
+              <line x1="${sx(-8.5)}" y1="${sy(-4.5)}" x2="${sx(5.5)}" y2="${sy(9.5)}" class="svg-line-sec"></line>
+              <text x="${sx(5.2)}" y="${sy(8.2)}" class="svg-text" style="fill: var(--secondary);">②</text>
+
+              <!-- Points A(4,8) and B(-2,2) -->
+              <circle cx="${sx(4)}" cy="${sy(8)}" r="4" class="svg-dot"></circle>
+              <text x="${sx(4) + 7}" y="${sy(8) + 2}" class="svg-text">A(4, 8)</text>
+
+              <circle cx="${sx(-2)}" cy="${sy(2)}" r="4" class="svg-dot"></circle>
+              <text x="${sx(-2) + 8}" y="${sy(2) + 12}" class="svg-text">B(-2, 2)</text>
+
+              ${showHighlight ? `
+                <circle cx="${sx(-4)}" cy="${sy(8)}" r="4.5" class="svg-dot-accent"></circle>
+                <text x="${sx(-4) - 48}" y="${sy(8) - 6}" class="svg-text-accent">P(-4, 8)</text>
+              ` : ``}
+
+              ${isQ11 && showAnswer ? `
+                <circle cx="${sx(-8)}" cy="${sy(-4)}" r="4.5" class="svg-dot-accent"></circle>
+                <text x="${sx(-8) + 8}" y="${sy(-4) + 4}" class="svg-text-accent">Q(-8, -4)</text>
+              ` : ``}
+            </svg>
+          </div>
+        `;
+      }
+
+      if (type === `q12_triangle_fold`) {
+        // Exact geometric equilateral fold (B=(40,220), C=(280,220), A=(160,12.15), angle BDF=48 deg)
+        return `
+          <div class="diagram-box">
+            <svg viewBox="0 0 330 250" width="330" height="250" role="img" aria-label="1辺6cmの正三角形ABCを線分EFを折り目として折り返し、頂点Aを辺BC上の点Dに重ねた図">
+              <!-- Original folded-away part AF, AE (dashed) -->
+              <polyline points="95.4,124.0 160,12.15 217.2,111.2" class="svg-shape-dashed"></polyline>
+              <!-- Base triangle sides BF, BC, CE -->
+              <polyline points="95.4,124.0 40,220 280,220 217.2,111.2" class="svg-shape-base"></polyline>
+              <!-- Fold crease EF -->
+              <line x1="95.4" y1="124.0" x2="217.2" y2="111.2" class="svg-line-sec"></line>
+              <!-- Folded edges DF, DE -->
+              <polyline points="95.4,124.0 181.85,220 217.2,111.2" class="svg-line-main"></polyline>
+
+              <!-- 60 deg & matching angle markers -->
+              <path d="M 56 220 A 16 16 0 0 0 48 206" class="svg-arc-2"></path>
+              <path d="M 264 220 A 16 16 0 0 1 272 206" class="svg-arc-2"></path>
+              <path d="M 171 208 A 16 16 0 0 1 187 205" class="svg-arc-2"></path>
+
+              <!-- Labels -->
+              <text x="160" y="9" text-anchor="middle" class="svg-text-muted">A</text>
+              <text x="28" y="226" class="svg-text">B</text>
+              <text x="285" y="226" class="svg-text">C</text>
+              <text x="181.85" y="238" text-anchor="middle" class="svg-text" style="fill: var(--primary);">D</text>
+              <text x="224" y="114" class="svg-text">E</text>
+              <text x="82" y="124" class="svg-text">F</text>
+              <text x="232" y="236" class="svg-text-accent">x cm</text>
+              <line x1="184" y1="224" x2="278" y2="224" class="svg-arc"></line>
+            </svg>
+          </div>
+        `;
+      }
+
+      return ``;
+    }
+
+    function buildQ4ExplainDiagram() {
+      // y = -1/2 x^2 for -4 <= x <= 2
+      // Map x in [-5, 4] -> 35..265 (25px/unit, x=0 at 160), y in [-9, 1] -> 25..185 (16px/unit, y=0 at 35)
+      const sx = function(x) { return 160 + x * 25; };
+      const sy = function(y) { return 35 - y * 16; };
+      let fullD = ``;
+      for (let x = -4.2; x <= 4.25; x += 0.2) {
+        const y = -0.5 * x * x;
+        fullD += (x === -4.2 ? `M ` : `L `) + sx(x).toFixed(1) + ` ` + sy(y).toFixed(1) + ` `;
+      }
+      let domainD = ``;
+      for (let x = -4; x <= 2.05; x += 0.2) {
+        const y = -0.5 * x * x;
+        domainD += (x === -4 ? `M ` : `L `) + sx(x).toFixed(1) + ` ` + sy(y).toFixed(1) + ` `;
+      }
+      return `
+        <div class="diagram-box" style="margin-top: var(--space-sm);">
+          <svg viewBox="0 0 300 190" width="300" height="190" role="img" aria-label="y=-1/2 x^2 の変域 -4 から 2 までのグラフ">
+            <line x1="25" y1="${sy(0)}" x2="280" y2="${sy(0)}" class="svg-axis"></line>
+            <line x1="${sx(0)}" y1="15" x2="${sx(0)}" y2="180" class="svg-axis"></line>
+            <path d="${fullD}" class="svg-shape-dashed"></path>
+            <path d="${domainD}" class="svg-line-main"></path>
+            <circle cx="${sx(0)}" cy="${sy(0)}" r="4.5" class="svg-dot-accent"></circle>
+            <text x="${sx(0) + 8}" y="${sy(0) - 8}" class="svg-text-accent">最大値 0 (頂点)</text>
+            <circle cx="${sx(-4)}" cy="${sy(-8)}" r="4.5" class="svg-dot"></circle>
+            <text x="${sx(-4) + 8}" y="${sy(-8) + 4}" class="svg-text">(-4, -8) 最小値</text>
+            <circle cx="${sx(2)}" cy="${sy(-2)}" r="4" class="svg-dot"></circle>
+            <text x="${sx(2) + 8}" y="${sy(-2) + 4}" class="svg-text-muted">(2, -2)</text>
+          </svg>
+        </div>
+      `;
+    }
+
+    function updateSummaryUI() {
+      const total = QUESTIONS.length;
+      let answeredCount = 0;
+      let correctCount = 0;
+      let wrongCount = 0;
+
+      QUESTIONS.forEach(function(q) {
+        const ans = appState.answers[q.id];
+        if (ans !== undefined) {
+          answeredCount++;
+          if (ans === q.correctIndex) {
+            correctCount++;
+          } else {
+            wrongCount++;
+          }
+        }
+      });
+
+      const statProgress = document.getElementById(`stat-progress`);
+      const statCorrect = document.getElementById(`stat-correct`);
+      const statRate = document.getElementById(`stat-rate`);
+      const statWrong = document.getElementById(`stat-wrong`);
+      const progressFill = document.getElementById(`progress-fill`);
+      const progressBarWrap = document.getElementById(`progress-bar-wrap`);
+      const wrongBtn = document.getElementById(`filter-wrong`);
+      const wrongLabel = document.getElementById(`wrong-btn-label`);
+
+      if (statProgress) statProgress.textContent = `${answeredCount} / ${total} 問`;
+      if (statCorrect) statCorrect.textContent = `${correctCount} 問`;
+      if (statRate) statRate.textContent = answeredCount > 0 ? `${Math.round((correctCount / answeredCount) * 100)}%` : `—`;
+      if (statWrong) statWrong.textContent = `${wrongCount} 問`;
+      if (progressFill) progressFill.style.width = `${(answeredCount / total) * 100}%`;
+      if (progressBarWrap) progressBarWrap.setAttribute(`aria-valuenow`, String(answeredCount));
+      if (wrongLabel) wrongLabel.textContent = `間違えた問題だけ復習（${wrongCount}）`;
+      if (wrongBtn) wrongBtn.disabled = wrongCount === 0 && appState.filterMode !== `wrong`;
+
+      // Update filter button active states
+      [`all`, `unanswered`, `wrong`].forEach(function(mode) {
+        const btn = document.getElementById(`filter-${mode}`);
+        if (btn) {
+          if (appState.filterMode === mode) btn.classList.add(`btn-active-filter`);
+          else btn.classList.remove(`btn-active-filter`);
+        }
+      });
+
+      // Render Question Map
+      const mapGrid = document.getElementById(`q-map-grid`);
+      if (mapGrid) {
+        mapGrid.innerHTML = QUESTIONS.map(function(q) {
+          const ans = appState.answers[q.id];
+          let cls = `q-nav-btn`;
+          if (q.id === appState.currentQuestionId) cls += ` is-current`;
+          if (ans !== undefined) {
+            cls += (ans === q.correctIndex) ? ` is-correct` : ` is-wrong`;
+          }
+          return `<button type="button" class="${cls}" onclick="jumpToQuestion(${q.id})" aria-label="問題 ${q.id}">${q.id}</button>`;
+        }).join(``);
+      }
+
+      // Render Breakdown Table
+      const tbody = document.getElementById(`breakdown-tbody`);
+      if (tbody) {
+        tbody.innerHTML = SECTIONS_META.map(function(sec) {
+          const secQs = QUESTIONS.filter(function(q) { return q.sectionId === sec.id; });
+          const secAns = secQs.filter(function(q) { return appState.answers[q.id] !== undefined; }).length;
+          const secCorr = secQs.filter(function(q) { return appState.answers[q.id] === q.correctIndex; }).length;
+          return `
+            <tr>
+              <td><strong>${sec.name}</strong></td>
+              <td>${sec.themes}</td>
+              <td>${sec.diff}</td>
+              <td class="num">${secCorr} / ${secQs.length} 正解（解答済 ${secAns}）</td>
+            </tr>
+          `;
+        }).join(``);
+      }
+    }
+
+    function renderActiveQuestion() {
+      const container = document.getElementById(`question-container`);
+      if (!container) return;
+
+      const filtered = getFilteredQuestions();
+
+      if (filtered.length === 0) {
+        const isWrong = appState.filterMode === `wrong`;
+        container.innerHTML = `
+          <div class="empty-state">
+            <h2 class="headline-sec">${isWrong ? `間違えた問題はありません` : `未解答の問題はありません`}</h2>
+            <p class="q-prompt-text" style="margin-top: var(--space-sm);">
+              ${isWrong
+                ? `現在、誤答として記録されている問題はありません。全問表示に戻って、記述チェックや別解の確認を進めましょう。`
+                : `12問すべて解答済みです！間違えた問題がある場合は復習モードで解き直せます。`}
+            </p>
+            <div style="margin-top: var(--space-md);">
+              <button type="button" class="btn btn-primary" onclick="setFilterMode('all')">全12問を表示する</button>
+            </div>
+          </div>
+        `;
+        renderIcons();
+        return;
+      }
+
+      // Ensure currentQuestionId is inside filtered list
+      let currentIdx = filtered.findIndex(function(q) { return q.id === appState.currentQuestionId; });
+      if (currentIdx === -1) {
+        currentIdx = 0;
+        appState.currentQuestionId = filtered[0].id;
+      }
+      const q = filtered[currentIdx];
+      const userAns = appState.answers[q.id];
+      const isAnswered = userAns !== undefined;
+      const isCorrect = isAnswered && userAns === q.correctIndex;
+      const hintOpen = Boolean(appState.hintsOpen[q.id]);
+
+      let statusBadge = `<span class="status-pill status-unanswered">未解答</span>`;
+      if (isAnswered) {
+        statusBadge = isCorrect
+          ? `<span class="status-pill status-correct"><i data-lucide="check-circle-2" style="width:15px;height:15px;" aria-hidden="true"></i>正解</span>`
+          : `<span class="status-pill status-wrong"><i data-lucide="x-circle" style="width:15px;height:15px;" aria-hidden="true"></i>要復習</span>`;
+      }
+
+      const diagramHtml = buildDiagramHtml(q.diagramType, isAnswered);
+
+      const optionsHtml = q.options.map(function(optTex, idx) {
+        let cls = `option-btn`;
+        if (isAnswered) {
+          if (idx === userAns && idx === q.correctIndex) {
+            cls += ` opt-selected-correct`;
+          } else if (idx === userAns && idx !== q.correctIndex) {
+            cls += ` opt-selected-wrong`;
+          } else if (idx === q.correctIndex) {
+            cls += ` opt-reveal-correct`;
+          }
+        }
+        return `
+          <button type="button" class="${cls}" onclick="selectOption(${q.id}, ${idx})">
+            <span class="option-symbol">${OPTION_LABELS[idx]}</span>
+            <span>$${optTex}$</span>
+          </button>
+        `;
+      }).join(``);
+
+      let feedbackHtml = ``;
+      if (isAnswered) {
+        feedbackHtml = isCorrect
+          ? `<div class="feedback-banner feedback-correct"><i data-lucide="check" style="width:20px;height:20px;flex-shrink:0;" aria-hidden="true"></i><div>正解です！（${OPTION_LABELS[q.correctIndex]}）下の3ステップ解説で考え方の流れを確認しましょう。</div></div>`
+          : `<div class="feedback-banner feedback-wrong"><i data-lucide="alert-circle" style="width:20px;height:20px;flex-shrink:0;" aria-hidden="true"></i><div>おしい！正解は <strong>${OPTION_LABELS[q.correctIndex]}</strong> です。下の第1ステップから順につまずいた箇所を確認しましょう。</div></div>`;
+      }
+
+      let explanationHtml = ``;
+      if (isAnswered) {
+        const extraSvg = q.diagramType === `q4_explain_only` ? buildQ4ExplainDiagram() : ``;
+        explanationHtml = `
+          <div class="explanation-section">
+            <div class="exp-header-row">
+              <h3 class="headline-sec" style="font-size: 1.125rem;">やさしい3ステップ解説</h3>
+              <span class="label-quiet">省略せずに順番に確認</span>
+            </div>
+            <div class="step-list">
+              <div class="step-item">
+                <h4 class="step-title">第1ステップ：まず何をする？（図や式の見方）</h4>
+                <div class="step-body">${q.steps.step1}</div>
+              </div>
+              <div class="step-item">
+                <h4 class="step-title">第2ステップ：途中計算・証明の流れ</h4>
+                <div class="step-body">${q.steps.step2}${extraSvg}</div>
+              </div>
+              <div class="step-item step-check">
+                <h4 class="step-title">第3ステップ：よくあるミス・入試でのチェックポイント</h4>
+                <div class="step-body">${q.steps.step3}</div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      let checklistHtml = ``;
+      if (q.descriptiveChecklist) {
+        const savedChecks = appState.checklists[q.id] || {};
+        const itemsHtml = q.descriptiveChecklist.items.map(function(text, i) {
+          const checked = savedChecks[i] ? `checked` : ``;
+          return `
+            <label class="check-label">
+              <input type="checkbox" ${checked} onchange="toggleChecklistItem(${q.id}, ${i}, this.checked)">
+              <span>${text}</span>
+            </label>
+          `;
+        }).join(``);
+        checklistHtml = `
+          <div class="descriptive-block">
+            <h3 class="headline-sec" style="font-size: 1.1rem;">${q.descriptiveChecklist.title}</h3>
+            <p class="label-quiet" style="margin: var(--space-xs) 0 0 0;">ノートに途中式・証明を書いてから、必要な要素が書けているかチェックしましょう。</p>
+            <div class="checklist-items">${itemsHtml}</div>
+            <div class="model-answer-box">${q.descriptiveChecklist.modelAnswer}</div>
+          </div>
+        `;
+      }
+
+      const prevDisabled = currentIdx <= 0 ? `disabled` : ``;
+      const nextDisabled = currentIdx >= filtered.length - 1 ? `disabled` : ``;
+
+      container.innerHTML = `
+        <div class="q-meta-bar">
+          <div class="tag-row">
+            <span class="tag tag-section">${q.sectionLabel}</span>
+            <span class="tag tag-topic">${q.topicLabel}</span>
+            <span class="tag tag-diff">難度：${q.difficulty}</span>
+          </div>
+          ${statusBadge}
+        </div>
+
+        <div class="q-prompt-area">
+          <div class="q-number-title">問題 ${q.id} / ${QUESTIONS.length}</div>
+          <div class="q-prompt-text">${q.prompt}</div>
+          <div class="q-note">${q.note}</div>
+          ${diagramHtml}
+        </div>
+
+        <div class="hint-area">
+          <button type="button" class="btn" onclick="toggleHint(${q.id})">
+            <i data-lucide="lightbulb" style="width:16px;height:16px;" aria-hidden="true"></i>
+            <span>${hintOpen ? `ヒントを閉じる` : `考えるヒントを見る`}</span>
+          </button>
+          ${hintOpen ? `<div class="hint-box">${q.hint}</div>` : ``}
+        </div>
+
+        <div class="options-grid" role="group" aria-label="解答の選択肢">
+          ${optionsHtml}
+        </div>
+
+        ${feedbackHtml}
+        ${explanationHtml}
+        ${checklistHtml}
+
+        <div class="card-footer-nav">
+          <button type="button" class="btn" ${prevDisabled} onclick="navigateFiltered(-1)">
+            <i data-lucide="arrow-left" style="width:16px;height:16px;" aria-hidden="true"></i>
+            <span>前の問題</span>
+          </button>
+          <span class="label-quiet">${currentIdx + 1} / ${filtered.length} 表示中</span>
+          <button type="button" class="btn btn-primary" ${nextDisabled} onclick="navigateFiltered(1)">
+            <span>次の問題</span>
+            <i data-lucide="arrow-right" style="width:16px;height:16px;" aria-hidden="true"></i>
+          </button>
+        </div>
+      `;
+
+      renderMathIn(container);
+      renderIcons();
+    }
+
+    function selectOption(qId, optIdx) {
+      appState.answers[qId] = optIdx;
+      persistState();
+      updateSummaryUI();
+      renderActiveQuestion();
+    }
+
+    function toggleHint(qId) {
+      appState.hintsOpen[qId] = !appState.hintsOpen[qId];
+      persistState();
+      renderActiveQuestion();
+    }
+
+    function toggleChecklistItem(qId, itemIdx, checked) {
+      if (!appState.checklists[qId]) appState.checklists[qId] = {};
+      appState.checklists[qId][itemIdx] = checked;
+      persistState();
+    }
+
+    function setConstructionStep(step) {
+      appState.constructionStep = step;
+      renderActiveQuestion();
+    }
+
+    function jumpToQuestion(qId) {
+      if (appState.filterMode !== `all`) {
+        const filtered = getFilteredQuestions();
+        const exists = filtered.some(function(q) { return q.id === qId; });
+        if (!exists) {
+          appState.filterMode = `all`;
+        }
+      }
+      appState.currentQuestionId = qId;
+      persistState();
+      updateSummaryUI();
+      renderActiveQuestion();
+    }
+
+    function navigateFiltered(delta) {
+      const filtered = getFilteredQuestions();
+      if (filtered.length === 0) return;
+      let idx = filtered.findIndex(function(q) { return q.id === appState.currentQuestionId; });
+      if (idx === -1) idx = 0;
+      const nextIdx = Math.max(0, Math.min(filtered.length - 1, idx + delta));
+      appState.currentQuestionId = filtered[nextIdx].id;
+      persistState();
+      updateSummaryUI();
+      renderActiveQuestion();
+    }
+
+    function setFilterMode(mode) {
+      appState.filterMode = mode;
+      const filtered = getFilteredQuestions();
+      if (filtered.length > 0) {
+        const exists = filtered.some(function(q) { return q.id === appState.currentQuestionId; });
+        if (!exists) {
+          appState.currentQuestionId = filtered[0].id;
+        }
+      }
+      persistState();
+      updateSummaryUI();
+      renderActiveQuestion();
+    }
+
+    function handleResetClick(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `もう一度押すとリセット`;
+        setTimeout(function() {
+          if (btn.dataset.armed === `true`) {
+            btn.dataset.armed = `false`;
+            btn.textContent = `解答をリセット`;
+          }
+        }, 4000);
+        return;
+      }
+      btn.dataset.armed = `false`;
+      btn.textContent = `解答をリセット`;
+      appState.answers = {};
+      appState.hintsOpen = {};
+      appState.checklists = {};
+      appState.constructionStep = 0;
+      appState.filterMode = `all`;
+      appState.currentQuestionId = 1;
+      persistState();
+      updateSummaryUI();
+      renderActiveQuestion();
+    }
+
+    async function initApp() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+        try {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            appState.answers = saved.answers || {};
+            appState.hintsOpen = saved.hintsOpen || {};
+            appState.checklists = saved.checklists || {};
+            appState.constructionStep = saved.constructionStep || 0;
+            appState.currentQuestionId = saved.currentQuestionId || 1;
+            appState.filterMode = saved.filterMode || `all`;
+          }
+        } catch (e) {
+          // Use default state
+        }
+      }
+
+      updateSummaryUI();
+      renderActiveQuestion();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener(`DOMContentLoaded`, function() {
+      initApp();
+    });
+  </script>
+ </body>
+</html>
