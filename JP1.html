@@ -1,0 +1,2061 @@
+<!doctype html>
+<html lang="ja">
+ <head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self' 'unsafe-inline' blob: https://cdn.tailwindcss.com/3.4.17 https://unpkg.com/lucide@1.43.0/dist/umd/ https://unpkg.com/leaflet@1.9.4/dist/ https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/ https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/ https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/ https://cdn.jsdelivr.net/npm/plotly.js-dist-min@2.32.0/ https://cdn.jsdelivr.net/npm/echarts@6.1.0/dist/ https://cdn.jsdelivr.net/npm/scrollama@3.2.0/build/ https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/ https://cdn.jsdelivr.net/npm/mathjs@12.4.3/lib/browser/ https://cdn.jsdelivr.net/npm/three@0.160.0/build/ https://cdn.jsdelivr.net/npm/tone@14.9.17/build/ https://cdn.jsdelivr.net/npm/matter-js@0.19.0/build/ https://cdn.jsdelivr.net/npm/cannon-es@0.20.0/dist/ https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/ https://cdn.jsdelivr.net/npm/cytoscape@3.34.3/dist/ https://unpkg.com/roughjs@4.6.6/bundled/;style-src 'self' 'unsafe-inline' https://fonts.googleapis.com/css https://fonts.googleapis.com/css2 https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/ https://unpkg.com/leaflet@1.9.4/dist/ https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/ https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.46.0/dist/ https://cdn.jsdelivr.net/npm/iconoir@7.12.1/css/;img-src 'self' blob: data: https://unpkg.com/leaflet@1.9.4/dist/images/ https://cdn.jsdelivr.net/npm/heroicons@2.2.0/ https://lh3.googleusercontent.com https://contribution.usercontent.google.com https://lh3.google.com/rd-notebooklm/ https://lh3-dz.googleusercontent.com/notebooklm-qual/ https://lh3-dz.sandbox.google.com/rd-notebooklm-qual/ https://lh3-dy.googleusercontent.com/notebooklm/ https://lh3-dy.sandbox.google.com/rd-notebooklm/;font-src 'self' data: https://fonts.gstatic.com/s/ https://fonts.gstatic.com/l/ https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/fonts/ https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/ https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.46.0/dist/fonts/ https://www.gstatic.com/external_hosted/katex/dist/fonts/;connect-src 'self' https://cdn.jsdelivr.net/npm/us-atlas@3.0.1/ https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/ https://cdn.jsdelivr.net/npm/plotly.js@2.32.0/dist/topojson/;frame-src 'none';media-src 'self' blob: data:;object-src 'none';base-uri 'none';form-action 'none';worker-src 'self' blob:">
+  <script>document.addEventListener('securitypolicyviolation',function(e){try{var u=e.blockedURI||'',s=e.sourceFile||'';if(!/^https?:/i.test(u)||/^(chrome|moz|safari|safari-web)-extension(:|$)/i.test(s)){return;}window.parent.postMessage({version:'1.0',action:'ResourceBlocked',payload:{uri:u,directive:e.effectiveDirective||''}},'*');}catch(_){}});</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="kiln">
+  <title>松山東雲高等学校 推薦入試【国語】ステップ対策ドリル</title>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&amp;family=Noto+Sans+JP:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;family=Shippori+Mincho:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+:root {
+  color-scheme: light;
+
+  /* 1. Kiln style tokens */
+  --background: #f4f1ea;
+  --surface-container-low: #ebe6db;
+  --surface-container: #e3ddd0;
+  --surface-container-high: #d9d1c2;
+
+  --on-surface: #1c1b18;
+  --on-surface-variant: #5e5a51;
+
+  --outline: #1c1b18;
+  --outline-variant: #d2cbbd;
+
+  --primary: #1c1b18;
+  --on-primary: #f4f1ea;
+  --primary-container: #ebe6db;
+  --on-primary-container: #1c1b18;
+  --secondary: #4a5d46;
+  --tertiary: #9e3b2b;
+  --error: #9e2a22;
+  --on-error: #f4f1ea;
+
+  --data-1: #4a5d46;
+  --data-2: #9e3b2b;
+  --data-3: #1c1b18;
+  --data-4: #8a6f48;
+  --data-context: #c7bfb0;
+
+  /* Fonts (Japanese-first with Kiln families) */
+  --font-headline: 'Shippori Mincho', 'Noto Sans JP', serif;
+  --font-body: 'Noto Sans JP', 'Plus Jakarta Sans', sans-serif;
+  --font-label: 'Geist Mono', 'Noto Sans JP', monospace;
+
+  /* Shape */
+  --rounded: 0.125rem;
+  --rounded-lg: 0.125rem;
+  --rounded-full: 0.125rem;
+
+  /* Style effects */
+  --rule-sumi-left: 2px solid var(--outline);
+  --rule-moss-left: 3px solid var(--secondary);
+  --rule-error-left: 3px solid var(--error);
+  --rule-sumi: 1px solid var(--outline);
+  --rule-linen: 1px solid var(--outline-variant);
+  --label-tracking: 0.14em;
+
+  /* 3. Shared tokens */
+  --positive: #2e5a3c;
+  --positive-container: #e2ebe3;
+  --warning: #845618;
+  --warning-container: #f4ead6;
+  --error-container: #f6e2df;
+  --focus: var(--primary);
+
+  /* Type scale (Focused Tool) */
+  --display-size: clamp(1.55rem, 1.3rem + 1vw, 2.05rem);
+  --headline-size: clamp(1.2rem, 1.05rem + 0.45vw, 1.45rem);
+  --subhead-size: clamp(1.0625rem, 1rem + 0.2vw, 1.15rem);
+  --body-size: clamp(0.9375rem, 0.92rem + 0.12vw, 1rem);
+  --label-size: 0.75rem;
+
+  /* Spacing scale (4pt base) */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+}
+
+/* Base reset */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; margin: 0; padding: 0; }
+header { position: static !important; }
+
+body {
+  background-color: var(--background);
+  color: var(--on-surface);
+  font-family: var(--font-body);
+  font-size: var(--body-size);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.page-grid {
+  display: grid;
+  gap: var(--space-lg);
+  padding: var(--space-lg);
+  max-width: 1100px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+.page-grid * { min-width: 0; }
+
+/* Header / Title Block */
+.hero-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-lg);
+  padding-bottom: var(--space-lg);
+  border-bottom: var(--rule-linen);
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.kicker {
+  font-family: var(--font-body);
+  font-size: var(--label-size);
+  font-weight: 700;
+  color: var(--secondary);
+  margin: 0 0 var(--space-xs) 0;
+  letter-spacing: 0.04em;
+}
+
+.display {
+  font-family: var(--font-headline);
+  font-weight: 600;
+  font-size: var(--display-size);
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+  color: var(--on-surface);
+  margin: 0;
+}
+
+.subhead-moss {
+  font-family: var(--font-headline);
+  font-weight: 500;
+  font-size: var(--subhead-size);
+  color: var(--secondary);
+  line-height: 1.45;
+  margin: var(--space-sm) 0 0 0;
+}
+
+/* Kiln Defining Treatment 1: Vertical cinnabar seal stamp */
+.seal-stamp {
+  border: 1px solid var(--tertiary);
+  color: var(--tertiary);
+  font-family: var(--font-headline);
+  font-weight: 600;
+  font-size: 0.8125rem;
+  letter-spacing: 0.16em;
+  padding: var(--space-sm) var(--space-xs);
+  writing-mode: vertical-rl;
+  flex-shrink: 0;
+  user-select: none;
+}
+
+/* Status & Progress Panel */
+.status-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: var(--space-md);
+  align-items: center;
+}
+
+.washi-card {
+  background-color: var(--surface-container-low);
+  border-left: var(--rule-sumi-left);
+  border-radius: var(--rounded);
+  padding: var(--space-md) var(--space-lg);
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-sm);
+}
+
+.progress-label {
+  font-size: var(--label-size);
+  font-weight: 700;
+  color: var(--secondary);
+}
+
+.progress-numbers {
+  font-family: var(--font-label);
+  font-weight: 500;
+  font-size: var(--body-size);
+  color: var(--on-surface);
+  font-variant-numeric: tabular-nums;
+}
+
+.progress-track {
+  width: 100%;
+  height: 10px;
+  background-color: var(--surface-container-high);
+  border-radius: var(--rounded);
+  overflow: hidden;
+  margin-bottom: var(--space-sm);
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background-color: var(--secondary);
+  transition: width var(--dur-short) var(--ease-out);
+}
+
+.metrics-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  font-size: 0.875rem;
+  color: var(--on-surface-variant);
+}
+
+.metric-chip strong {
+  color: var(--on-surface);
+  font-variant-numeric: tabular-nums;
+}
+
+.mode-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  justify-content: flex-end;
+}
+
+/* Buttons (44px+ touch targets, 2px radius) */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  min-height: 44px;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--rounded);
+  border: var(--rule-sumi);
+  background-color: var(--surface-container-low);
+  color: var(--on-surface);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+  text-align: center;
+}
+
+.btn:hover:not(:disabled) {
+  background-color: var(--surface-container-high);
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--on-primary);
+  border-color: var(--primary);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--secondary);
+  border-color: var(--secondary);
+}
+
+.btn-accent-active {
+  background-color: var(--tertiary);
+  color: var(--on-error);
+  border-color: var(--tertiary);
+}
+
+.btn-accent-active:hover:not(:disabled) {
+  background-color: var(--error);
+  border-color: var(--error);
+}
+
+.btn-positive {
+  background-color: var(--positive);
+  color: var(--on-primary);
+  border-color: var(--positive);
+}
+
+.btn-positive:hover:not(:disabled) {
+  background-color: var(--secondary);
+  border-color: var(--secondary);
+}
+
+.btn-subtle {
+  border-color: var(--outline-variant);
+  background-color: var(--background);
+  color: var(--on-surface-variant);
+  font-weight: 500;
+}
+
+.btn-subtle:hover:not(:disabled) {
+  background-color: var(--surface-container-low);
+  color: var(--on-surface);
+}
+
+/* Question Map Strip */
+.q-map-section {
+  border-top: var(--rule-linen);
+  border-bottom: var(--rule-linen);
+  padding: var(--space-md) 0;
+}
+
+.q-map-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-sm);
+}
+
+.q-map-title {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--on-surface-variant);
+}
+
+.q-map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  font-size: var(--label-size);
+  color: var(--on-surface-variant);
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: var(--rounded);
+  border: 1px solid var(--outline-variant);
+  background-color: var(--background);
+}
+
+.legend-dot.is-ok {
+  background-color: var(--positive);
+  border-color: var(--positive);
+}
+
+.legend-dot.is-ng {
+  background-color: var(--error);
+  border-color: var(--error);
+}
+
+.q-map-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
+  gap: var(--space-sm);
+}
+
+.q-nav-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--rounded);
+  border: 1px solid var(--outline-variant);
+  background-color: var(--surface-container-low);
+  cursor: pointer;
+  transition: background-color var(--dur-micro) var(--ease-out);
+}
+
+.q-nav-btn:hover {
+  background-color: var(--surface-container-high);
+}
+
+.q-nav-btn.is-current {
+  border: 2px solid var(--primary);
+  background-color: var(--surface-container);
+}
+
+.q-nav-btn.is-ok {
+  background-color: var(--positive-container);
+  border-color: var(--positive);
+  color: var(--positive);
+}
+
+.q-nav-btn.is-ng {
+  background-color: var(--error-container);
+  border-color: var(--error);
+  color: var(--error);
+}
+
+.q-nav-num {
+  font-family: var(--font-label);
+  font-weight: 500;
+  font-size: 0.8125rem;
+  line-height: 1.2;
+}
+
+.q-nav-cat {
+  font-size: 0.7rem;
+  color: var(--on-surface-variant);
+  line-height: 1.2;
+  margin-top: 2px;
+}
+
+.q-nav-btn.is-ok .q-nav-cat {
+  color: var(--positive);
+}
+
+.q-nav-btn.is-ng .q-nav-cat {
+  color: var(--error);
+}
+
+/* Main Workspace */
+.workspace-split {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: var(--space-lg);
+  align-items: start;
+}
+
+.workspace-single {
+  max-width: 74ch;
+  width: 100%;
+}
+
+/* Passage Panel */
+.passage-panel {
+  background-color: var(--surface-container-low);
+  border-left: var(--rule-sumi-left);
+  border-radius: var(--rounded);
+  padding: var(--space-lg);
+}
+
+.passage-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-sm);
+  padding-bottom: var(--space-sm);
+  margin-bottom: var(--space-md);
+  border-bottom: var(--rule-linen);
+}
+
+.passage-title {
+  font-family: var(--font-headline);
+  font-size: var(--subhead-size);
+  font-weight: 600;
+  color: var(--on-surface);
+  margin: 0;
+}
+
+.passage-toggle-btn {
+  display: none;
+}
+
+.passage-body {
+  font-family: var(--font-headline);
+  font-size: 1.025rem;
+  line-height: 1.9;
+  color: var(--on-surface);
+}
+
+.passage-para {
+  margin: 0 0 var(--space-md) 0;
+}
+
+.passage-para:last-child {
+  margin-bottom: 0;
+}
+
+.para-num {
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  font-weight: 500;
+  display: inline-block;
+  padding: 0 var(--space-xs);
+  margin-right: var(--space-xs);
+  border: 1px solid var(--outline-variant);
+  background-color: var(--background);
+  color: var(--secondary);
+}
+
+.blank-inline {
+  display: inline-block;
+  padding: 0 var(--space-sm);
+  border-bottom: 2px solid var(--tertiary);
+  font-family: var(--font-body);
+  font-weight: 700;
+  color: var(--tertiary);
+}
+
+.passage-notes {
+  margin-top: var(--space-md);
+  padding-top: var(--space-sm);
+  border-top: var(--rule-linen);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  color: var(--on-surface-variant);
+  line-height: 1.6;
+}
+
+/* Question Card */
+.question-card {
+  background-color: var(--background);
+  border: var(--rule-linen);
+  border-left: var(--rule-sumi-left);
+  border-radius: var(--rounded);
+  padding: var(--space-lg);
+}
+
+.q-meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+  padding-bottom: var(--space-sm);
+  border-bottom: var(--rule-linen);
+}
+
+.q-meta-left {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.q-index-tag {
+  font-family: var(--font-label);
+  font-weight: 500;
+  font-size: var(--label-size);
+  letter-spacing: var(--label-tracking);
+  padding: var(--space-xs) var(--space-sm);
+  background-color: var(--primary);
+  color: var(--on-primary);
+  border-radius: var(--rounded);
+}
+
+.q-category-tag {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  padding: var(--space-xs) var(--space-sm);
+  background-color: var(--surface-container-low);
+  border: 1px solid var(--outline-variant);
+  color: var(--secondary);
+  border-radius: var(--rounded);
+}
+
+.q-status-pill {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--rounded);
+  background-color: var(--surface-container-low);
+  color: var(--on-surface-variant);
+}
+
+.q-status-pill.is-ok {
+  background-color: var(--positive-container);
+  color: var(--positive);
+}
+
+.q-status-pill.is-ng {
+  background-color: var(--error-container);
+  color: var(--error);
+}
+
+.q-prompt {
+  font-size: 1.08rem;
+  font-weight: 500;
+  line-height: 1.75;
+  color: var(--on-surface);
+  margin: 0 0 var(--space-md) 0;
+}
+
+.q-prompt u {
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  text-decoration-color: var(--tertiary);
+}
+
+.q-sentence-box {
+  background-color: var(--surface-container-low);
+  border-left: var(--rule-moss-left);
+  padding: var(--space-md);
+  margin-bottom: var(--space-lg);
+  font-family: var(--font-headline);
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: var(--on-surface);
+  border-radius: var(--rounded);
+}
+
+.q-sentence-box u {
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+  text-decoration-color: var(--tertiary);
+}
+
+.q-condition-box {
+  background-color: var(--surface-container-low);
+  border: 1px solid var(--outline-variant);
+  padding: var(--space-sm) var(--space-md);
+  margin-bottom: var(--space-md);
+  font-size: 0.9rem;
+  color: var(--on-surface);
+  border-radius: var(--rounded);
+}
+
+/* Choice Buttons (Large, Easy to Tap) */
+.choices-list {
+  display: grid;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.choice-btn {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  width: 100%;
+  min-height: 54px;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--rounded);
+  border: 1px solid var(--outline);
+  background-color: var(--background);
+  text-align: left;
+  font-size: 1rem;
+  line-height: 1.5;
+  cursor: pointer;
+  transition: background-color var(--dur-micro) var(--ease-out);
+}
+
+.choice-btn:hover:not(:disabled) {
+  background-color: var(--surface-container-low);
+}
+
+.choice-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.choice-key {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  border-radius: var(--rounded);
+  background-color: var(--surface-container);
+  color: var(--on-surface);
+  font-weight: 700;
+  font-size: 0.9375rem;
+}
+
+.choice-text {
+  flex: 1;
+}
+
+.choice-text u {
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  text-decoration-color: var(--secondary);
+}
+
+.choice-result-tag {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.choice-btn.is-correct {
+  background-color: var(--positive-container);
+  border-color: var(--positive);
+  box-shadow: inset 3px 0 0 var(--positive);
+}
+
+.choice-btn.is-correct .choice-key {
+  background-color: var(--positive);
+  color: var(--on-primary);
+}
+
+.choice-btn.is-correct .choice-result-tag {
+  color: var(--positive);
+}
+
+.choice-btn.is-wrong {
+  background-color: var(--error-container);
+  border-color: var(--error);
+  box-shadow: inset 3px 0 0 var(--error);
+}
+
+.choice-btn.is-wrong .choice-key {
+  background-color: var(--error);
+  color: var(--on-error);
+}
+
+.choice-btn.is-wrong .choice-result-tag {
+  color: var(--error);
+}
+
+/* Written / Descriptive Controls */
+.written-area {
+  margin-bottom: var(--space-md);
+}
+
+.input-label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-xs);
+}
+
+.input-label {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--on-surface);
+}
+
+.char-counter {
+  font-family: var(--font-label);
+  font-size: 0.8125rem;
+  padding: 2px var(--space-sm);
+  border-radius: var(--rounded);
+  background-color: var(--surface-container-low);
+  color: var(--on-surface-variant);
+  font-variant-numeric: tabular-nums;
+}
+
+.char-counter.in-range {
+  background-color: var(--positive-container);
+  color: var(--positive);
+  font-weight: 700;
+}
+
+.char-counter.over-range {
+  background-color: var(--error-container);
+  color: var(--error);
+  font-weight: 700;
+}
+
+.written-textarea {
+  width: 100%;
+  min-height: 96px;
+  padding: var(--space-md);
+  border: 1px solid var(--outline);
+  border-radius: var(--rounded);
+  background-color: var(--background);
+  color: var(--on-surface);
+  font-size: 1rem;
+  line-height: 1.65;
+  resize: vertical;
+}
+
+.written-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-top: var(--space-sm);
+}
+
+/* Hint & Explanation Boxes */
+.hint-box {
+  margin-top: var(--space-md);
+  background-color: var(--warning-container);
+  border-left: 3px solid var(--warning);
+  border-radius: var(--rounded);
+  padding: var(--space-md);
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  animation: fadeSlide var(--dur-short) var(--ease-out);
+}
+
+.hint-title {
+  font-weight: 700;
+  color: var(--warning);
+  margin: 0 0 var(--space-xs) 0;
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.exp-panel {
+  margin-top: var(--space-md);
+  background-color: var(--surface-container-low);
+  border-left: var(--rule-moss-left);
+  border-radius: var(--rounded);
+  padding: var(--space-lg);
+  animation: fadeSlide var(--dur-short) var(--ease-out);
+}
+
+.exp-panel.is-wrong-panel {
+  border-left: var(--rule-error-left);
+}
+
+.exp-verdict {
+  font-family: var(--font-headline);
+  font-size: var(--headline-size);
+  font-weight: 600;
+  margin: 0 0 var(--space-md) 0;
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.exp-verdict.is-ok {
+  color: var(--positive);
+}
+
+.exp-verdict.is-ng {
+  color: var(--error);
+}
+
+.exp-verdict.is-model {
+  color: var(--secondary);
+}
+
+.model-answer-box {
+  background-color: var(--background);
+  border: 1px solid var(--outline-variant);
+  padding: var(--space-md);
+  margin-bottom: var(--space-md);
+  border-radius: var(--rounded);
+  font-size: 1.025rem;
+  font-weight: 700;
+  color: var(--on-surface);
+}
+
+.exp-block {
+  margin-bottom: var(--space-md);
+}
+
+.exp-block:last-child {
+  margin-bottom: 0;
+}
+
+.exp-block-title {
+  display: inline-block;
+  font-size: var(--label-size);
+  font-weight: 700;
+  padding: 2px var(--space-sm);
+  margin-bottom: var(--space-xs);
+  border-radius: var(--rounded);
+  background-color: var(--surface-container);
+  color: var(--on-surface);
+}
+
+.exp-block-title.is-point {
+  background-color: var(--secondary);
+  color: var(--on-primary);
+}
+
+.exp-block p, .exp-block ul {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--on-surface);
+}
+
+.exp-block ul {
+  padding-left: 1.25rem;
+  display: grid;
+  gap: var(--space-xs);
+}
+
+.self-eval-row {
+  margin-top: var(--space-md);
+  padding-top: var(--space-md);
+  border-top: var(--rule-linen);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.self-eval-prompt {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--on-surface);
+  margin-right: var(--space-xs);
+}
+
+.retry-row {
+  margin-top: var(--space-md);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+/* Bottom Question Navigation */
+.q-footer-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+  padding-top: var(--space-md);
+  border-top: var(--rule-linen);
+}
+
+/* Completion Summary Banner */
+.summary-banner {
+  background-color: var(--surface-container-low);
+  border-left: 3px solid var(--secondary);
+  border-radius: var(--rounded);
+  padding: var(--space-lg);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.summary-banner h2 {
+  font-family: var(--font-headline);
+  font-size: var(--headline-size);
+  margin: 0 0 var(--space-xs) 0;
+  color: var(--on-surface);
+}
+
+.summary-banner p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--on-surface-variant);
+}
+
+/* Empty Review State */
+.empty-review {
+  background-color: var(--surface-container-low);
+  border-left: var(--rule-moss-left);
+  padding: var(--space-xl) var(--space-lg);
+  border-radius: var(--rounded);
+}
+
+.empty-review h2 {
+  font-family: var(--font-headline);
+  font-size: var(--headline-size);
+  margin: 0 0 var(--space-sm) 0;
+  color: var(--positive);
+}
+
+.empty-review p {
+  margin: 0 0 var(--space-md) 0;
+  color: var(--on-surface);
+}
+
+/* Footer Source Credit */
+.page-footer {
+  border-top: var(--rule-linen);
+  padding-top: var(--space-md);
+  font-size: 0.8125rem;
+  color: var(--on-surface-variant);
+  line-height: 1.6;
+}
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 800px) {
+  .status-panel {
+    grid-template-columns: 1fr;
+  }
+  .mode-controls {
+    justify-content: flex-start;
+  }
+  .workspace-split {
+    grid-template-columns: 1fr;
+  }
+  .passage-toggle-btn {
+    display: inline-flex;
+  }
+  .passage-panel.is-collapsed .passage-body,
+  .passage-panel.is-collapsed .passage-notes {
+    display: none;
+  }
+  .passage-panel.is-collapsed .passage-top {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .page-grid {
+    padding: var(--space-md);
+    gap: var(--space-md);
+  }
+  .hero-header {
+    gap: var(--space-sm);
+  }
+  .question-card, .passage-panel, .washi-card {
+    padding: var(--space-md);
+  }
+  .q-map-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .q-footer-nav {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+  .q-footer-nav .btn {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+ </head>
+ <body>
+  <div class="page-grid">
+   <header class="hero-header">
+    <div class="hero-text">
+     <p class="kicker">松山東雲高等学校 推薦入試対策（基礎〜標準・全12問）</p>
+     <h1 class="display">推薦入試【国語】ステップ対策ドリル</h1>
+     <p class="subhead-moss">タップ・クリックでサクサク解ける、やさしい解説つき演習</p>
+    </div>
+    <div class="seal-stamp" aria-hidden="true">推薦国語</div>
+   </header>
+   <section class="status-panel" aria-label="学習の進捗とモード切り替え">
+    <div class="washi-card">
+     <div class="progress-header">
+      <span class="progress-label" id="mode-indicator">学習モード：全12問チャレンジ</span> <span class="progress-numbers"><strong id="done-count">0</strong> / 12問 完了</span>
+     </div>
+     <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" id="progress-bar">
+      <div class="progress-fill" id="progress-fill"></div>
+     </div>
+     <div class="metrics-inline">
+      <span class="metric-chip">正解・できた：<strong id="ok-count">0</strong>問</span> <span class="metric-chip">復習が必要：<strong id="review-count">0</strong>問</span>
+     </div>
+    </div>
+    <div class="mode-controls">
+     <button type="button" class="btn btn-primary" id="btn-mode-all" onclick="setMode('all')"> 全12問を解く </button> <button type="button" class="btn" id="btn-mode-review" onclick="setMode('review')"> 間違えた問題だけ復習 (<span id="review-btn-num">0</span>) </button> <button type="button" class="btn btn-subtle" id="btn-reset-all" onclick="handleResetClick(this)"> 記録をリセット </button>
+    </div>
+   </section>
+   <section class="q-map-section" aria-label="問題番号ジャンプ">
+    <div class="q-map-header">
+     <span class="q-map-title">問題ジャンプ（タップで移動）</span>
+     <div class="q-map-legend">
+      <span class="legend-item"><span class="legend-dot"></span>未解答</span> <span class="legend-item"><span class="legend-dot is-ok"></span>正解・できた</span> <span class="legend-item"><span class="legend-dot is-ng"></span>要復習</span>
+     </div>
+    </div>
+    <div class="q-map-grid" id="q-map-grid"></div>
+   </section>
+   <div id="completion-area"></div>
+   <main id="question-stage" aria-live="polite"></main>
+   <footer class="page-footer">
+    <p>出典・作成方針：松山東雲高等学校 推薦入学試験（国語・50分・大問5題構成）の出題傾向および入試対策講座の内容（漢字の読み書き・送り仮名、四字熟語、接続詞、品詞識別、書体、歴史的仮名遣い、現代文・古文読解、条件付き記述・作文）をもとに作成した基礎〜標準レベルの練習問題です。</p>
+   </footer>
+  </div>
+  <script data-api-capabilities="CgoBGQQICg4CAwYH">(function(){'use strict';/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+var aa=this||self;function ba(a,b){a:{var c=["CLOSURE_FLAGS"];for(var d=aa,e=0;e<c.length;e++)if(d=d[c[e]],d==null){c=null;break a}c=d}a=c&&c[a];return a!=null?a:b}function ca(a){var b=typeof a;return b!="object"?b:a?Array.isArray(a)?"array":b:"null"}function da(a){return a};function ea(a){aa.setTimeout(()=>{throw a;},0)};var fa=ba(748402147,!0),ha=ba(1904398745,!1);var ia=/[-_.]/g,ja={"-":"+",_:"/",".":"="};function ka(a){return ja[a]||""}function la(a){a=ia.test(a)?a.replace(ia,ka):a;a=atob(a);var b=new Uint8Array(a.length);for(let c=0;c<a.length;c++)b[c]=a.charCodeAt(c);return b}var ma={};var oa=class{constructor(a,b){na(b);this.h=a;if(a!=null&&a.length===0)throw Error("ByteString should be constructed with non-empty values");}},pa;function na(a){if(a!==ma)throw Error("illegal external caller");};function qa(a,b){a.__closure__error__context__984382||(a.__closure__error__context__984382={});a.__closure__error__context__984382.severity=b};var ra=void 0;function sa(a){a=Error(a);qa(a,"warning");return a}function ta(a,b){if(a!=null){var c=ra??={};var d=c[a]||0;d>=b||(c[a]=d+1,a=Error(),qa(a,"incident"),ea(a))}};function ua(a,b=!1){return b&&Symbol.for&&a?Symbol.for(a):a!=null?Symbol(a):Symbol()}var va=ua(),wa=ua(),xa=ua(),ya=ua(),za=ua(),Aa=ua("m_m",!0);var u=ua("jas",!0),Ba,Ca=[];Ca[u]=7;Ba=Object.freeze(Ca);function Da(a){a[u]|=34;return a}function Ea(a){a[u]|=8192;return a}function Fa(a){a[u]|=32;return a}function Ga(a,b){2&b&&(a|=2);return a|1};var Ha={};function Ia(a){return a!=null&&a[Aa]===Ha}function B(a,b){return b===void 0?a.h!==Ja&&!!(2&(a.j[u]|0)):!!(2&b)&&a.h!==Ja}var Ja={};class Ka{constructor(a,b,c){this.h=a;this.i=b;this.l=c}next(){var a=this.h.next();a.done||(a.value=this.i.call(this.l,a.value));return a}[Symbol.iterator](){return this}}Object.freeze({});
+function La(a,b,c){var d=b&128?0:-1,e=a.length,f;if(f=!!e)f=a[e-1],f=f!=null&&typeof f==="object"&&f.constructor===Object;var g=e+(f?-1:0);for(b=b&128?1:0;b<g;b++)c(b-d,a[b]);if(f){a=a[e-1];for(let h in a)!isNaN(h)&&c(+h,a[h])}}var Ma={};function Na(a){a.oa=!0;return a};var Oa=Na(a=>typeof a==="number"),Pa=Na(a=>typeof a==="string");function Qa(a){if(Pa(a)){if(!/^\s*(?:-?[1-9]\d*|0)?\s*$/.test(a))throw Error(String(a));}else if(Oa(a)&&!Number.isSafeInteger(a))throw Error(String(a));return BigInt(a)}var Ta=Na(a=>a>=Ra&&a<=Sa),Ra=BigInt(Number.MIN_SAFE_INTEGER),Sa=BigInt(Number.MAX_SAFE_INTEGER);function Ua(a,b){var c=a<0;c&&(a=0-a);var d=a>>>0;a=(a-d)/4294967296>>>0;c?(c=d,d=~a,c?c=~c+1:d+=1,b=b.call(void 0,c>>>0,d>>>0)):b=b.call(void 0,d,a);return b}function Va(a,b){var c=b&2147483648;c&&(a=~a+1>>>0,b=~b>>>0,a==0&&(b=b+1>>>0));var d=b*4294967296+(a>>>0);a=Number.isSafeInteger(d)?d:Wa(a,b);return typeof a==="number"?c?-a:a:c?"-"+a:a}function Wa(a,b){b>>>=0;a>>>=0;var c;b<=2097151?c=""+(4294967296*b+a):c=""+(BigInt(b)<<BigInt(32)|BigInt(a));return c}
+function Xa(a,b){return b&2147483648?""+(BigInt(b|0)<<BigInt(32)|BigInt(a>>>0)):Wa(a,b)};function Ya(a,b=`unexpected value ${a}!`){throw Error(b);};var Za=typeof BigInt==="function"?BigInt.asIntN:void 0,$a=Number.isSafeInteger,ab=Number.isFinite,bb=Math.trunc;function cb(a){if(a==null||typeof a==="number")return a;if(a==="NaN"||a==="Infinity"||a==="-Infinity")return Number(a)}var db=/^-?([1-9][0-9]*|0)(\.[0-9]+)?$/;function eb(a){switch(typeof a){case "bigint":return!0;case "number":return ab(a);case "string":return db.test(a);default:return!1}}function fb(a){if(a!=null){if(!ab(a))throw sa("enum");a|=0}return a}
+function gb(a){return a==null?a:ab(a)?a|0:void 0}function hb(a){if(a!=null){if(typeof a!=="number")throw sa("int32");if(!ab(a))throw sa("int32");a|=0}return a}function ib(a){if(a==null)return a;if(typeof a==="string"&&a)a=+a;else if(typeof a!=="number")return;return ab(a)?a|0:void 0}
+function jb(a){var b;b??=1024;if(!eb(a))throw sa("int64");var c=typeof a;switch(b){case 512:switch(c){case "string":return kb(a);case "bigint":return String(Za(64,a));default:return lb(a)}case 1024:switch(c){case "string":return mb(a);case "bigint":return Qa(Za(64,a));default:return Qa($a(a)?a:lb(a))}case 0:switch(c){case "string":return kb(a);case "bigint":return Qa(Za(64,a));default:return nb(a)}default:return Ya(b,"Unknown format requested type for int64")}}
+function nb(a){a=bb(a);return $a(a)?a:Ua(a,Va)}function lb(a){a=bb(a);return $a(a)?String(a):Ua(a,Xa)}function kb(a){var b=bb(Number(a));if($a(b))return String(b);b=a.indexOf(".");b!==-1&&(a=a.substring(0,b));b=a.length;(a[0]==="-"?b<20||b===20&&a<="-9223372036854775808":b<19||b===19&&a<="9223372036854775807")||(a.length<16?a=Ua(Number(a),Xa):(a=BigInt(a),a=Xa.call(void 0,Number(a&BigInt(4294967295))>>>0,Number(a>>BigInt(32)&BigInt(4294967295)))));return a}
+function mb(a){var b=bb(Number(a));if($a(b))return Qa(b);b=a.indexOf(".");b!==-1&&(a=a.substring(0,b));return Qa(Za(64,BigInt(a)))}function ob(a){var b=typeof a;if(a==null)return a;if(b==="bigint")return Qa(Za(64,a));if(eb(a))return b==="string"?mb(a):Qa($a(a)?a:lb(a))}function pb(a){return a==null||typeof a==="string"?a:void 0}function qb(a,b,c,d){if(Ia(a))return a;if(!Array.isArray(a))return c?d&2?b[va]||(b[va]=rb(b)):new b:void 0;c=a[u]|0;d=c|d&32|d&2;d!==c&&(a[u]=d);return new b(a)}
+function rb(a){a=new a;Da(a.j);return a}function sb(a,b,c){if(b){if(typeof a!=="string")throw Error();}else a=pb(a)??(c?"":void 0);return a};function tb(a){return a};var ub={},vb=(()=>class extends Map{constructor(){super()}})();function wb(a){return a}function xb(a){if(a.D&2)throw Error("Cannot mutate an immutable Map");}
+var Ab=class extends vb{constructor(a,b,c=wb,d=wb){super();this.D=a[u]|0;this.C=b;this.L=c;this.ca=this.C?yb:d;for(let e=0;e<a.length;e++){let f=a[e],g=c(f[0],!1,!0),h=f[1];b?h===void 0&&(h=null):h=d(f[1],!1,!0,void 0,void 0,this.D);super.set(g,h)}}X(a){return Ea(Array.from(super.entries(),a))}clear(){xb(this);super.clear()}delete(a){xb(this);return super.delete(this.L(a,!0,!1))}entries(){if(this.C){var a=super.keys();a=new Ka(a,zb,this)}else a=super.entries();return a}values(){if(this.C){var a=super.keys();
+a=new Ka(a,Ab.prototype.get,this)}else a=super.values();return a}forEach(a,b){this.C?super.forEach((c,d,e)=>{a.call(b,e.get(d),d,e)}):super.forEach(a,b)}set(a,b){xb(this);a=this.L(a,!0,!1);return a==null?this:b==null?(super.delete(a),this):super.set(a,this.ca(b,!0,!0,this.C,!1,this.D))}has(a){return super.has(this.L(a,!1,!1))}get(a){a=this.L(a,!1,!1);var b=super.get(a);if(b!==void 0){var c=this.C;return c?(c=this.ca(b,!1,!0,c,this.fa,this.D),c!==b&&super.set(a,c),c):b}}[Symbol.iterator](){return this.entries()}};
+Ab.prototype.toJSON=void 0;function yb(a,b,c,d,e,f){a=qb(a,d,c,f);e&&(a=Bb(a));return a}function zb(a){return[a,this.get(a)]}var Cb;function Db(){return Cb||=new Ab(Da([]),void 0,void 0,void 0,ub)};function Eb(a){var b=da(xa);return b?a[b]:void 0}function Fb(a,b){for(let c in a)!isNaN(c)&&b(a,+c,a[c])}function Gb(a){var b=new Hb;Fb(a,(c,d,e)=>{b[d]=[...e]});b.h=a.h;return b}var Hb=class{};function Ib(a,b){b<100||ta(ya,1)};function Jb(a,b,c,d){var e=d!==void 0;d=!!d;var f=da(xa),g;!e&&f&&(g=a[f])&&Fb(g,Ib);f=[];var h=a.length;g=4294967295;var l=!1,k=!!(b&64),m=k?b&128?0:-1:void 0;if(!(b&1)){var r=h&&a[h-1];r!=null&&typeof r==="object"&&r.constructor===Object?(h--,g=h):r=void 0;!k||b&128||e||(l=!0,g=(Kb??tb)(g-m,m,a,r,void 0)+m)}b=void 0;for(var p=0;p<h;p++){let n=a[p];if(n!=null&&(n=c(n,d))!=null)if(k&&p>=g){let t=p-m;(b??={})[t]=n}else f[p]=n}if(r)for(let n in r){h=r[n];if(h==null||(h=c(h,d))==null)continue;p=+n;let t;
+k&&!Number.isNaN(p)&&(t=p+m)<g?f[t]=h:(b??={})[n]=h}b&&(l?f.push(b):f[g]=b);e&&(c=da(xa))&&(a=Eb(a))&&a instanceof Hb&&(f[c]=Gb(a));return f}function Lb(a){a[0]=Mb(a[0]);a[1]=Mb(a[1]);return a}
+function Mb(a){switch(typeof a){case "number":return Number.isFinite(a)?a:""+a;case "bigint":return Ta(a)?Number(a):""+a;case "boolean":return a?1:0;case "object":if(Array.isArray(a)){var b=a[u]|0;return a.length===0&&b&1?void 0:Jb(a,b,Mb)}if(Ia(a))return Nb(a);if(a instanceof oa){b=a.h;if(b==null)a="";else if(typeof b==="string")a=b;else{let c="",d=0,e=b.length-10240;for(;d<e;)c+=String.fromCharCode.apply(null,b.subarray(d,d+=10240));c+=String.fromCharCode.apply(null,d?b.subarray(d):b);b=btoa(c);
+a=a.h=b}return a}if(a instanceof Ab)return a=a.size!==0?a.X(Lb):void 0,a;return}return a}var Kb;function Nb(a){a=a.j;return Jb(a,a[u]|0,Mb)};var Ob,Pb;function Qb(a){switch(typeof a){case "boolean":return Ob||=[0,void 0,!0];case "number":return a>0?void 0:a===0?Pb||=[0,void 0]:[-a,void 0];case "string":return[0,a];case "object":return a}}function Rb(a,b){return Sb(a,b[0],b[1])}
+function Sb(a,b,c,d=0){if(a==null){var e=32;c?(a=[c],e|=128):a=[];b&&(e=e&-16760833|(b&1023)<<14)}else{if(!Array.isArray(a))throw Error("narr");e=a[u]|0;if(fa&&1&e)throw Error("rfarr");2048&e&&!(2&e)&&Tb();if(e&256)throw Error("farr");if(e&64)return(e|d)!==e&&(a[u]=e|d),a;if(c&&(e|=128,c!==a[0]))throw Error("mid");a:{c=a;e|=64;var f=c.length;if(f){var g=f-1;let l=c[g];if(l!=null&&typeof l==="object"&&l.constructor===Object){b=e&128?0:-1;g-=b;if(g>=1024)throw Error("pvtlmt");for(var h in l)if(f=+h,
+f<g)c[f+b]=l[h],delete l[h];else break;e=e&-16760833|(g&1023)<<14;break a}}if(b){h=Math.max(b,f-(e&128?0:-1));if(h>1024)throw Error("spvt");e=e&-16760833|(h&1023)<<14}}}a[u]=e|64|d;return a}function Tb(){if(fa)throw Error("carr");ta(za,5)};function Ub(a,b){if(typeof a!=="object")return a;if(Array.isArray(a)){var c=a[u]|0;return a.length===0&&c&1?void 0:Vb(a,c,b)}if(Ia(a))return Wb(a);if(a instanceof Ab){b=a.D;if(b&2)return a;if(!a.size)return;c=Da(a.X());if(a.C)for(a=0;a<c.length;a++){let d=c[a],e=d[1];e==null||typeof e!=="object"?e=void 0:Ia(e)?e=Wb(e):Array.isArray(e)?e=Vb(e,e[u]|0,!!(b&32)):e=void 0;d[1]=e}return c}if(a instanceof oa)return a}
+function Vb(a,b,c){if(b&2)return a;!c||4096&b||16&b?a=Xb(a,b,!1,c&&!(b&16)):(a[u]|=34,b&4&&Object.freeze(a));return a}function Yb(a,b,c){a=new a.constructor(b);c&&(a.h=Ja);a.l=Ja;return a}function Wb(a){var b=a.j,c=b[u]|0;return B(a,c)?a:Zb(a,b,c)?Yb(a,b):Xb(b,c)}function Xb(a,b,c,d){d??=!!(34&b);a=Jb(a,b,Ub,d);d=32;c&&(d|=2);b=b&16769217|d;a[u]=b;return a}function Bb(a){var b=a.j,c=b[u]|0;if(B(a,c)){var d;Zb(a,b,c)?d=Yb(a,b,!0):d=new a.constructor(Xb(b,c,!1));a=d}return a}
+function $b(a){if(a.h!==Ja)return!1;var b=a.j;b=Xb(b,b[u]|0);b[u]|=2048;a.j=b;a.h=void 0;a.l=void 0;return!0}function ac(a){if(!$b(a)&&B(a,a.j[u]|0))throw Error();}function bc(a,b){b===void 0&&(b=a[u]|0);b&32&&!(b&4096)&&(a[u]=b|4096)}function Zb(a,b,c){return c&2?!0:c&32&&!(c&4096)?(b[u]=c|2,a.h=Ja,!0):!1};function I(a,b,c,d){a=J(a.j,b,c,d);if(a!==null)return a}function cc(a,b,c){return J(a,b,void 0,c)}function J(a,b,c,d){if(b===-1)return null;var e=b+(c?0:-1),f=a.length-1;if(!(f<1+(c?0:-1))){if(e>=f){var g=a[f];if(g!=null&&typeof g==="object"&&g.constructor===Object){c=g[b];var h=!0}else if(e===f)c=g;else return}else c=a[e];if(d&&c!=null){d=d(c);if(d==null)return d;if(!Object.is(d,c))return h?g[b]=d:a[e]=d,d}return c}}function dc(a,b,c){ac(a);a=a.j;L(a,a[u]|0,b,c)}
+function L(a,b,c,d,e){var f=c+(e?0:-1),g=a.length-1;if(g>=1+(e?0:-1)&&f>=g){let h=a[g];if(h!=null&&typeof h==="object"&&h.constructor===Object)return h[c]=d,b}if(f<=g)return a[f]=d,b;d!==void 0&&(g=(b??=a[u]|0)>>14&1023||536870912,c>=g?d!=null&&(a[g+(e?0:-1)]={[c]:d}):a[f]=d);return b}function ec(a){a=J(a.j,2);return Ia(a)||Array.isArray(a)}
+function fc(a,b,c,d,e,f,g,h){var l=b,k=hc(b);k&&f===2&&(a=[...a],l=0,b=ic(b,d),d=L(c,d,e,a),k=!1);k||(f===1||(f!==4?0:2&b||!(16&b)&&32&d)?(b|=!a.length||g&&!(4096&b)||32&d&&!(4096&b||16&b)?2:256,b!==l&&(a[u]=b),Object.freeze(a)):(h||(b|=16),b!==l&&(a[u]=b)));2&b||!(4096&b||16&b)||bc(c,d);return a}function jc(a,b,c){a=J(a,b,c);return Array.isArray(a)?a:Ba}function hc(a){return!!(2&a)&&!!(4&a)||!!(256&a)}
+function kc(a){var b=lc;var c=a.j;var d=c[u]|0;var e=B(a,d);a:{!e&&$b(a)&&(c=a.j,d=c[u]|0);var f=J(c,1);a=!1;if(f==null){if(e){c=Db();break a}f=[]}else if(f.constructor===Ab)if(f.D&2&&!e)f=f.X();else{c=f;break a}else Array.isArray(f)?a=!!((f[u]|0)&2):f=[];if(e){if(!f.length){c=Db();break a}a||(a=!0,Da(f))}else if(a){a=!1;Ea(f);f=[...f];for(let g=0;g<f.length;g++){let h=f[g]=[...f[g]];Array.isArray(h[1])&&(h[1]=Da(h[1]))}f=Ea(f)}!a&&d&32&&Fa(f);f=new Ab(f,b,sb,void 0);d=L(c,d,1,f);a||bc(c,d);c=f}!e&&
+b&&(c.fa=!0);return c}function mc(a,b,c,d){ac(a);var e=a.j;L(e,e[u]|0,b,(d==="0"?Number(c)===0:c===d)?void 0:c);return a}function nc(a,b,c,d){ac(a);var e=a.j,f=e[u]|0;if(d==null){var g=oc(e);if(pc(g,e,f,c)===b)g.set(c,0);else return a}else{g=oc(e);let h=pc(g,e,f,c);h!==b&&(h&&(f=L(e,f,h)),g.set(c,b))}L(e,f,b,d);return a}function qc(a,b,c){return rc(a.j,b)===c?c:-1}function rc(a,b){return pc(oc(a),a,void 0,b)}function oc(a){return a[wa]??(a[wa]=new Map)}
+function pc(a,b,c,d){var e=a.get(d);if(e!=null)return e;e=0;for(let f=0;f<d.length;f++){let g=d[f];J(b,g)!=null&&(e!==0&&(c=L(b,c,e)),e=g)}a.set(d,e);return e}function sc(a,b,c){var d=a[u]|0,e=d&128?Ma:void 0,f=J(a,c,e);if(Ia(f)){if(!B(f))return $b(f),f.j;var g=f.j}else Array.isArray(f)&&(g=f,d&2&&Da(g));if(g){let h=g[u]|0;h&2&&(g=Xb(g,h))}g=Rb(g,b);g!==f&&L(a,d,c,g,e);return g}
+function tc(a,b,c,d){var e=!1;d=cc(a,d,f=>{var g=qb(f,c,!1,b);e=g!==f&&g!=null;return g});if(d!=null)return e&&!B(d)&&bc(a,b),d}function uc(a){var b=vc;a=a.j;return tc(a,a[u]|0,b,2)||b[va]||(b[va]=rb(b))}function wc(a,b,c){var d=a.j,e=d[u]|0;b=tc(d,e,b,c);if(b==null)return b;e=d[u]|0;if(!B(a,e)){let f=Bb(b);f!==b&&($b(a)&&(d=a.j,e=d[u]|0),b=f,e=L(d,e,c,b),bc(d,e))}return b}
+function xc(a,b,c,d,e,f,g,h){f=f&&f!==4?f!==1&&(a?B(a,c):2&c)?1:f:4;g=!!g||f===3;var l=!!h&&!(a?B(a,c):2&c);(f===2||l)&&a&&$b(a)&&(b=a.j,c=b[u]|0);a=jc(b,e);var k=a===Ba?7:a[u]|0,m=Ga(k,c);if(h=!(4&m)){var r=a,p=c;let n=!!(2&m);n&&(p|=2);let t=!n,v=!0,x=0,y=0;for(;x<r.length;x++){let w=qb(r[x],d,!1,p);if(w instanceof d){if(!n){let z=B(w);t&&=!z;v&&=z}r[y++]=w}}y<x&&(r.length=y);m|=4;m=v?m&-4097:m|4096;m=t?m|8:m&-9}m!==k&&(a[u]=m,2&m&&Object.freeze(a));if(l&&!(8&m||!a.length&&(f===1||(f!==4?0:2&m||
+!(16&m)&&32&c)))){hc(m)&&(a=[...a],m=ic(m,c),c=L(b,c,e,a));d=a;l=m;for(k=0;k<d.length;k++)r=d[k],m=Bb(r),r!==m&&(d[k]=m);l|=8;m=l=d.length?l|4096:l&-4097;a[u]=m}return a=fc(a,m,b,c,e,f,h,g)}function yc(a,b,c){var d=a.j;return xc(a,d,d[u]|0,b,c,void 0,!1,!0)}function zc(a){a==null&&(a=void 0);return a}function Ac(a,b,c){c=zc(c);dc(a,b,c);c&&!B(c)&&bc(a.j);return a}function Bc(a,b,c){var d=M;c=zc(c);nc(a,b,d,c);c&&!B(c)&&bc(a.j);return a}function ic(a,b){return a=(2&b?a|2:a&-3)&-273}
+function Cc(a,b,c,d,e,f){ac(a);var g=a.j;a=xc(a,g,g[u]|0,c,b,2,!0);if(f){if(typeof e!=="number"||e<0||e>a.length)throw Error();}else d=d!=null?d:new c;e!=void 0?a.splice(e,f,d):a.push(d);e=c=a===Ba?7:a[u]|0;(d=B(d))?(c&=-9,a.length===1&&(c&=-4097)):c|=4096;c!==e&&(a[u]=c);d||bc(g)};var Dc=class{constructor(a,b,c){this.buffer=a;if(c&&!b)throw Error();this.h=b}};
+function Ec(a,b){if(typeof a==="string")return new Dc(la(a),b);if(Array.isArray(a))return new Dc(new Uint8Array(a),b);if(a.constructor===Uint8Array)return new Dc(a,!1);if(a.constructor===ArrayBuffer)return a=new Uint8Array(a),new Dc(a,!1);if(a.constructor===oa)return na(ma),b=a.h,b=b==null||b!=null&&b instanceof Uint8Array?b:typeof b==="string"?la(b):null,b=(b==null?b:a.h=b)||new Uint8Array(0),new Dc(b,!0,a);if(a instanceof Uint8Array)return a=a.constructor===Uint8Array?a:new Uint8Array(a.buffer,
+a.byteOffset,a.byteLength),new Dc(a,!1);throw Error();};function Fc(a,b){var c=a.l,d=a.h,e=c[d++],f=e&127;if(e&128&&(e=c[d++],f|=(e&127)<<7,e&128&&(e=c[d++],f|=(e&127)<<14,e&128&&(e=c[d++],f|=(e&127)<<21,e&128))))if(e=c[d++],f|=e<<28,b){if(e&240)throw Error();}else if(e&128&&c[d++]&128&&c[d++]&128&&c[d++]&128&&c[d++]&128&&c[d++]&128)throw Error();Gc(a,d);return f}function Gc(a,b){a.h=b;if(b>a.i)throw Error();}
+var Hc=class{constructor(a,b,c,d){this.l=null;this.v=!1;this.h=this.i=this.m=0;this.init(a,b,c,d)}init(a,b,c,{O:d=!1,Y:e=!1}={}){this.O=d;this.Y=e;a&&(a=Ec(a,this.Y),this.l=a.buffer,this.v=a.h,this.m=b||0,this.i=c!==void 0?this.m+c:this.l.length,this.h=this.m)}clear(){this.l=null;this.v=!1;this.h=this.i=this.m=0;this.O=!1}},Ic=[];var Jc=0;function Kc(a,b,c,d){if(Lc.length){let e=Lc.pop();Mc(e,d);e.h.init(a,b,c,d);return e}return new Nc(a,b,c,d)}function Mc(a,{Z:b=!1}={}){a.Z=b}function Oc(a){a.h.clear();a.l=-1;a.i=-1;Lc.length<100&&Lc.push(a)}function Pc(a){var b=a.h;if(b.h==b.i)return!1;a.m=a.h.h;var c=ha?Fc(a.h,!0)>>>0:Fc(a.h,!1)>>>0;b=c>>>3;c&=7;if(!(c>=0&&c<=5))throw Error();if(b<1)throw Error();a.l=b;a.i=c;return!0}
+function Qc(a){try{switch(a.i){case 0:if(a.i!=0)Qc(a);else a:{var b=a.h;let h=b.h;a=h+10;let l=b.l;for(;h<a;)if((l[h++]&128)===0){Gc(b,h);break a}throw Error();}break;case 1:var c=a.h;Gc(c,c.h+8);break;case 2:if(a.i!=2)Qc(a);else{var d=Fc(a.h,!1)>>>0,e=a.h;Gc(e,e.h+d)}break;case 5:var f=a.h;Gc(f,f.h+4);break;case 3:Rc();let g=a.l;try{do{if(!Pc(a))throw Error();if(a.i==4){if(a.l!=g)throw Error();break}Qc(a)}while(1)}catch(h){if(h instanceof RangeError)throw new SyntaxError;throw h;}finally{Jc>0&&Jc--}break;
+default:throw Error();}}catch(g){if(g instanceof RangeError)throw new SyntaxError;throw g;}}function Rc(){if(Jc>=100)throw new SyntaxError;Jc++}function Sc(a,b,c){var d=a.h.i,e=Fc(a.h,!1)>>>0;e=a.h.h+e;var f=e-d;f<=0&&(a.h.i=e,c(b,a,void 0,void 0,void 0),f=e-a.h.h);if(f)throw Error();a.h.h=e;a.h.i=d}var Nc=class{constructor(a,b,c,d){if(Ic.length){let e=Ic.pop();e.init(a,b,c,d);a=e}else a=new Hc(a,b,c,d);this.h=a;this.m=this.h.h;this.i=this.l=-1;Mc(this,d)}},Lc=[];function Tc(){var a=class{constructor(){throw Error();}};Object.setPrototypeOf(a,a.prototype);return a}var Uc=Tc(),Vc=Tc();function Wc(a){return JSON.stringify(Nb(a))}var N=class{constructor(a){this.j=Sb(a,void 0,void 0,2048)}toJSON(){return Nb(this)}};N.prototype[Aa]=Ha;N.prototype.toString=function(){return this.j.toString()};var Xc=class{constructor(a,b){this.h=a;a=da(Uc);this.i=!!a&&b===a||!1}},Yc=new Xc(function(a,b,c,d,e){if(a.i!==2)return!1;Sc(a,sc(b,d,c),e);return!0},Uc),Zc=new Xc(function(a,b,c,d,e){if(a.i!==2)return!1;Sc(a,sc(b,d,c),e);return!0},Uc),$c=Symbol(),ad=Symbol(),bd=Symbol(),cd,dd;
+function ed(a){var b=fd,c=gd,d=a[$c];if(d)return d;d={};d.ea=a;d.S=Qb(a[0]);var e=a[1],f=1;e&&e.constructor===Object&&(d.extensions=e,e=a[++f],typeof e==="function"&&e.length>0&&(d.ka=!0,cd??=e,dd??=a[f+1],e=a[f+=2]));for(var g={};e&&Array.isArray(e)&&e.length&&typeof e[0]==="number"&&e[0]>0;){for(var h=0;h<e.length;h++)g[e[h]]=e;e=a[++f]}for(h=1;e!==void 0;){typeof e==="number"&&(h+=e,e=a[++f]);let m;var l=void 0;e instanceof Xc?m=e:(m=Yc,f--);if(m?.i){e=a[++f];l=a;var k=f;typeof e==="function"&&
+(e=e(),l[k]=e);l=e}e=a[++f];k=h+1;typeof e==="number"&&e<0&&(k-=e,e=a[++f]);for(;h<k;h++){let r=g[h];l?c(d,h,m,l,r):b(d,h,m,r)}}return a[$c]=d};function fd(a,b,c,d){var e=c.h;a[b]=d?(f,g,h)=>e(f,g,h,d):e}function gd(a,b,c,d,e){var f=c.h,g,h;a[b]=(l,k,m)=>f(l,k,m,h||=ed(d).S,g||=hd(d),e)}
+function hd(a){var b=a[ad];if(b!=null)return b;var c=ed(a);b=c.ka?(d,e)=>cd(d,e,c):(d,e)=>{a:{Rc();try{for(;Pc(e)&&e.i!=4;){let v=e.l,x=c[v];if(x==null){let y=c.extensions;if(y){let w=y[v];if(w){let z=id(w);z!=null&&(x=c[v]=z)}}}if(x==null||!x(e,d,v)){var f=e;let y=f.m;Qc(f);if(f.Z)var g=void 0;else{let w=f.h.h-y;f.h.h=y;c:{var h=f.h;f=w;if(f==0){g=pa||=new oa(null,ma);break c}if(f<0)throw Error();let z=h.h;var l=z+f;if(l>h.i)throw Error();h.h=l;if(h.O&&h.v)var k=h.l.subarray(z,z+f);else{var m=h.l;
+l=z;f=z+f;k=l===f?new Uint8Array(0):m.slice(l,f)}f=k;g=f.length==0?pa||=new oa(null,ma):new oa(f,ma)}}f=void 0;l=d;var r=v,p=g;p&&((f=l[xa]??(l[xa]=new Hb))[r]??(f[r]=[])).push(p)}}let t=Eb(d);t&&(t.h=c.ea[bd]);var n=!0;break a}catch(t){if(t instanceof RangeError)throw new SyntaxError;throw t;}finally{Jc>0&&Jc--}n=void 0}return n};a[ad]=b;a[bd]=jd.bind(a);return b}
+function jd(a,b,c,d){var e=this[$c],f=this[ad],g=Rb(void 0,e.S),h=Eb(a);if(h){var l=!1,k=e.extensions;if(k){e=(m,r,p)=>{if(p.length!==0)if(k[r])for(let n of p){m=Kc(n);try{l=!0,f(g,m)}finally{Oc(m)}}else d?.(a,r,p)};if(b==null)Fb(h,e);else if(h!=null){let m=h[b];m&&e(h,b,m)}if(l){let m=a[u]|0;if(m&2&&m&2048&&!c?.qa)throw Error();let r=m&128?Ma:void 0,p=(n,t)=>{if(J(a,n,r)!=null)switch(c?.pa){case 1:return;default:throw Error();}t!=null&&(m=L(a,m,n,t,r));delete h[n]};b==null?La(g,g[u]|0,(n,t)=>{p(n,
+t)}):p(b,J(g,b,r))}}}}function id(a){a=Array.isArray(a)?a[0]instanceof Xc?a:[Zc,a]:[a,void 0];var b=a[0].h;if(a=a[1]){let c=hd(a),d=ed(a).S;return(e,f,g)=>b(e,f,g,d,c)}return b};var kd;kd=new Xc(function(a,b,c){if(a.i!==0&&a.i!==2)return!1;var d=b[u]|0;if(d&2)throw Error();var e=d&128?Ma:void 0,f=jc(b,c,e),g=f===Ba?7:f[u]|0,h=Ga(g,d);if(2&h||hc(h)||16&h)h===g||hc(h)||(f[u]=h),f=[...f],g=0,h=ic(h,d),L(b,d,c,f,e);h&=-1549;h!==g&&(f[u]=h);b=f;if(a.i==2)for(c=Fc(a.h,!1)>>>0,c=a.h.h+c;a.h.h<c;)b.push(Fc(a.h,!1));else b.push(Fc(a.h,!1));return!0},Vc);function ld(a){return b=>{if(b==null||b=="")b=new a;else{b=JSON.parse(b);if(!Array.isArray(b))throw Error("dnarr");b=new a(Fa(b))}return b}};function md(a){var b=new nd,c=kc(b);for(let d in a){let e=a[d];e!==void 0&&c.set(d,od(e))}return b}function pd(a){var b={};kc(a).forEach(function(c,d){b[d]=qd(c)});return b}var nd=class extends N{},rd=ld(nd);
+function od(a){var b=new lc;switch(ca(a)){case "string":if(a!=null&&typeof a!=="string")throw Error();return nc(b,3,M,a);case "number":if(a!=null&&typeof a!=="number")throw Error(`Value of float/double field must be a number, found ${typeof a}: ${a}`);return nc(b,2,M,a);case "boolean":if(a!=null&&typeof a!=="boolean")throw Error(`Expected boolean but got ${ca(a)}: ${a}`);return nc(b,4,M,a);case "null":return nc(b,1,M,fb(0));case "array":let e=new sd;for(let f=0;f<a.length;f++){var c=e,d=od(a[f]);
+Cc(c,1,lc,d)}return Bc(b,6,e);case "object":return a=md(a),Bc(b,5,a);default:throw Error("Unexpected struct type.");}}
+function qd(a){switch(rc(a.j,M)){case 1:return null;case 2:var b=qc(a,M,2);return I(a,b,void 0,cb)??0;case 3:return b=qc(a,M,3),pb(I(a,b))??"";case 4:return b=qc(a,M,4),a=I(a,b),(a==null||typeof a==="boolean"?a:typeof a==="number"?!!a:void 0)??!1;case 5:return pd(wc(a,nd,qc(a,M,5)));case 6:b=wc(a,sd,qc(a,M,6));a=[];b=yc(b,lc,1);for(let c=0;c<b.length;c++)a[c]=qd(b[c]);return a;default:throw Error("Unexpected struct type");}}var lc=class extends N{},sd=class extends N{},M=[1,2,3,4,5,6];var td=class extends N{getAppState(){return wc(this,nd,1)}setAppState(a){return Ac(this,1,a)}};function ud(a){var b=Number;{var c=I(a,1,void 0,ob);let d=typeof c;c=c==null?c:d==="bigint"?String(Za(64,c)):eb(c)?d==="string"?kb(c):nb(c):void 0}b=b(c??"0");a=ib(I(a,2))??0;return new Date(b*1E3+a/1E6)}function vd(a,b){Number.isFinite(b)||(b=0);var c=Math.floor(b/1E3);c=c==null?c:jb(c);a=mc(a,1,c,"0");mc(a,2,hb((b%1E3+1E3)%1E3*1E6),0)}var vc=class extends N{};var wd=class extends N{i(){return gb(I(this,1))??0}};var xd=class extends N{};function yd(a){return yc(a,xd,4)}function zd(a){var b=new Ad;ac(b);var c=b.j,d=c[u]|0;if(a==null)L(c,d,4);else{var e=a===Ba?7:a[u]|0,f=e,g=hc(e),h=g||Object.isFrozen(a),l=!0,k=!0;for(let r=0;r<a.length;r++){var m=a[r];g||(m=B(m),l&&=!m,k&&=m)}g||(e=l?13:5,e=k?e&-4097:e|4096);h&&e===f||(a=[...a],f=0,e=ic(e,d));e!==f&&(a[u]=e);d=L(c,d,4,a);2&e||!(4096&e||16&e)||bc(c,d)}return b}var Ad=class extends N{setScheduledNotificationConfigs(a,b){Cc(this,4,xd,b,a,1);return this}},Bd=ld(Ad),Cd=[1,2,3,6];function Dd(a=window){a=a.__nlmTextSelectionReporter;return typeof a==="function"||a===!0}function Ed(a){return a?P(a,'input, textarea, [contenteditable=""], [contenteditable="true" i], [contenteditable="plaintext-only" i], :read-write')?!0:Fd(a):!1}
+function Gd(a){if(!a||Ed(a))return!0;try{if(Hd.call(a,'input, textarea, [contenteditable=""], [contenteditable="true" i], [contenteditable="plaintext-only" i], :read-write'))return!0}catch{return!0}a=[a];for(var b=0,c=0;a.length>0;){var d=a.pop();for(d=Id(d);d;d=Q(d)){if(++c>2E4)return!0;if(R(d)!==Node.ELEMENT_NODE)continue;let e=d;if(Id(e)){if(++b>1E3||Fd(e))return!0;a.push(e)}}}return!1}
+function Jd(a){var b=a.commonAncestorContainer,c=R(b)===Node.DOCUMENT_FRAGMENT_NODE,d=c?Kd(b):S(b);if(!d||Ed(d))return!0;var e=c?b:d;try{var f=c?Ld?Ld.call(b,'input, textarea, [contenteditable=""], [contenteditable="true" i], [contenteditable="plaintext-only" i], :read-write'):b.querySelectorAll('input, textarea, [contenteditable=""], [contenteditable="true" i], [contenteditable="plaintext-only" i], :read-write'):Md.call(d,'input, textarea, [contenteditable=""], [contenteditable="true" i], [contenteditable="plaintext-only" i], :read-write')}catch{return!0}for(let g of Array.from(f))try{if(a.intersectsNode(g))return!0}catch{return!0}b=
+[e];for(d=c=0;b.length>0;)for(e=b.pop(),e=Id(e);e;e=Q(e)){if(++d>2E4)return!0;if(R(e)!==Node.ELEMENT_NODE)continue;f=e;if(!Id(f))continue;let g;try{g=a.intersectsNode(f)}catch{return!0}if(g){if(++c>1E3||Fd(f))return!0;b.push(f)}}return!1}function Nd(a){return{top:a.top,left:a.left,right:a.right,bottom:a.bottom,width:a.width,height:a.height}}
+function S(a){if(!a)return null;var b=R(a);if(b!==Node.ELEMENT_NODE){if(b===Node.DOCUMENT_NODE)try{var c=Od?Od.call(a):a.documentElement}catch{a=a.documentElement,c=a instanceof Element?a:null}else c=T(a)??Kd(Pd(a));a=c}return a}function Qd(a,b){return a.replace(/\s+/g," ").trim().slice(0,b)}
+var Rd=Element.prototype.getAttribute,Hd=Element.prototype.querySelector,Md=Element.prototype.querySelectorAll,Ld=typeof DocumentFragment!=="undefined"?DocumentFragment.prototype.querySelectorAll:void 0,Sd=Element.prototype.closest,Td=Element.prototype.getBoundingClientRect,Ud=Object.getOwnPropertyDescriptor(Element.prototype,"tagName")?.get,Vd=Object.getOwnPropertyDescriptor(Node.prototype,"firstChild")?.get,Wd=Object.getOwnPropertyDescriptor(Node.prototype,"lastChild")?.get,Xd=Object.getOwnPropertyDescriptor(Node.prototype,
+"nextSibling")?.get,Yd=Object.getOwnPropertyDescriptor(Node.prototype,"previousSibling")?.get,Zd=Object.getOwnPropertyDescriptor(Node.prototype,"parentNode")?.get,$d=Object.getOwnPropertyDescriptor(Node.prototype,"parentElement")?.get,ae=Object.getOwnPropertyDescriptor(Node.prototype,"childNodes")?.get,be=Object.getOwnPropertyDescriptor(Node.prototype,"nodeType")?.get,ce=Object.getOwnPropertyDescriptor(Node.prototype,"nodeValue")?.get,de=Object.getOwnPropertyDescriptor(Node.prototype,"isConnected")?.get,
+ee=Node.prototype.contains,fe=Document.prototype.getSelection,ge=Object.getOwnPropertyDescriptor(Document.prototype,"activeElement")?.get,Od=Object.getOwnPropertyDescriptor(Document.prototype,"documentElement")?.get,he=EventTarget.prototype.addEventListener,ie=Object.getOwnPropertyDescriptor(HTMLElement.prototype,"isContentEditable")?.get,je=Object.getOwnPropertyDescriptor(Node.prototype,"ownerDocument")?.get,ke=Object.getOwnPropertyDescriptor(Document.prototype,"defaultView")?.get,le=Object.getOwnPropertyDescriptor(Document.prototype,
+"designMode")?.get,me=Element.prototype.checkVisibility,ne=typeof me==="function"?me:void 0,oe=Object.getOwnPropertyDescriptor(Element.prototype,"shadowRoot")?.get,pe=Object.getOwnPropertyDescriptor(Text.prototype,"assignedSlot")?.get,qe=Object.getOwnPropertyDescriptor(Element.prototype,"assignedSlot")?.get,re=typeof ShadowRoot!=="undefined"?Object.getOwnPropertyDescriptor(ShadowRoot.prototype,"host")?.get:void 0,se=typeof ShadowRoot!=="undefined"?Object.getOwnPropertyDescriptor(ShadowRoot.prototype,
+"activeElement")?.get:void 0,te=Document.prototype.createRange,ue=Range.prototype.selectNodeContents,ve=Range.prototype.setStart,we=Range.prototype.setEnd,xe=Range.prototype.getClientRects,ye=new Set("script style noscript template defs symbol clippath mask pattern marker desc metadata title canvas iframe object audio video noembed noframes select option optgroup progress meter".split(" "));function ze(a,b){if(!a)return"";try{return(Rd.call(a,b)??"").trim()}catch{return""}}
+function Ae(a){try{let b=je?je.call(a):a.ownerDocument;return b&&R(b)===Node.DOCUMENT_NODE?b:null}catch{return null}}function Fd(a){if(!a)return!1;var b=Ae(a);if(b)try{let c=le?le.call(b):b.designMode;if(typeof c==="string"&&c.toLowerCase()==="on")return!0}catch{}try{if(ie?ie.call(a)===!0:a.isContentEditable===!0)return!0}catch{}try{let c=Be(Ce(a),a)?.getPropertyValue("-webkit-user-modify");return c==="read-write"||c==="read-write-plaintext-only"}catch{return!1}}
+function P(a,b){if(!a)return null;try{return Sd.call(a,b)}catch{return null}}function Id(a){if(!a)return null;try{return Vd?Vd.call(a):a.firstChild}catch{return null}}function Q(a){if(!a)return null;try{return Xd?Xd.call(a):a.nextSibling}catch{return null}}function T(a){if(!a)return null;try{return $d?$d.call(a):a.parentElement}catch{return null}}function De(a){if(!a)return!1;try{return!(de?!de.call(a):!a.isConnected)}catch{return!1}}
+function U(a){if(!a)return"";try{let b=Ud?Ud.call(a):a.tagName;return typeof b==="string"?b.toLowerCase():""}catch{return""}}function R(a){if(!a)return 0;try{return be?be.call(a):a.nodeType}catch{return typeof a.nodeType==="number"?a.nodeType:0}}function Ee(a){if(!a)return null;try{return ce?ce.call(a):a.nodeValue}catch{return typeof a.nodeValue==="string"?a.nodeValue:null}}function Pd(a){if(!a)return null;try{return Zd?Zd.call(a):a.parentNode}catch{return null}}
+function V(a){if(!a)return null;try{return Yd?Yd.call(a):a.previousSibling}catch{return null}}function Fe(a){if(!a)return null;try{return Wd?Wd.call(a):a.lastChild}catch{return null}}function Ge(a,b){if(!a||b<0)return null;try{return(ae?ae.call(a):a.childNodes)?.[b]??null}catch{return null}}function He(a,b){if(!a||!b)return!1;try{return ee.call(a,b)}catch{return typeof a.contains==="function"?!!a.contains(b):!1}}
+function Ie(a){try{return fe.call(a)}catch{return typeof a.getSelection==="function"?a.getSelection():null}}function Je(a){var b=null;try{b=ge?ge.call(a):a.activeElement}catch{b=a.activeElement,b=b instanceof Element?b:null}for(a=0;b&&a++<1E3;){let c=Ke(b);if(!c)break;let d=null;try{d=se?se.call(c):c.activeElement}catch{d=null}if(!d||d===b)break;b=d}return b}function W(a,b,c,d){try{he.call(a,b,c,d)}catch{typeof a.addEventListener==="function"&&a.addEventListener(b,c,d)}}
+function Ce(a){if(a=Ae(a))try{let b=ke?ke.call(a):a.defaultView;if(b&&typeof b.getComputedStyle==="function")return b}catch{}return typeof window?.getComputedStyle==="function"?window:null}function Be(a,b){if(!a||typeof a.getComputedStyle!=="function")return null;try{return a.getComputedStyle(b)}catch{return null}}function Ke(a){if(!a)return null;try{let b=oe?oe.call(a):a.shadowRoot;return b&&R(b)===Node.DOCUMENT_FRAGMENT_NODE?b:null}catch{return null}}
+function Le(a){if(!a)return null;try{let b=R(a);if(b===Node.TEXT_NODE)return pe?pe.call(a):a.assignedSlot;if(b===Node.ELEMENT_NODE)return qe?qe.call(a):a.assignedSlot}catch{}return null}function Me(a,b){return Ke(a)!==null&&!Le(b)}function Kd(a){if(!a||R(a)!==Node.DOCUMENT_FRAGMENT_NODE)return null;try{let b=re?re.call(a):a.host;return b&&R(b)===Node.ELEMENT_NODE?b:null}catch{return null}}function Ne(a){var b=Le(a);return b?b:(b=T(a))?b:Kd(Pd(a))}
+function Oe(a){a=Ae(a);if(!a)return null;try{return te.call(a)}catch{return null}}function Pe(a,b){if(!b)return!0;try{ue.call(b,a);let c=xe.call(b);for(a=0;a<c.length;a++)if(c[a].width>0&&c[a].height>0)return!0;return!1}catch{return!1}}function Qe(a,b,c,d){if(!d)return!0;try{ve.call(d,a,b);we.call(d,a,c);let e=xe.call(d);for(b=0;b<e.length;b++)if(e[b].width>0&&e[b].height>0)return!0;return!1}catch{return Pe(a,d)}}
+function Re(a){a=/^([-+]?(?:\d+\.?\d*|\.\d+))(?:px)?$/i.exec(a.trim());if(!a)return null;a=Number(a[1]);return Number.isFinite(a)?a:null}function Se(a){a=/^([-+]?(?:\d+\.?\d*|\.\d+))%$/.exec(a.trim());if(!a)return null;a=Number(a[1]);return Number.isFinite(a)?a:null}
+function X(a,b){a=a.trim();var c=/^calc\((.+)\)$/i.exec(a);if(c){c=c[1].trim();if(!c||c.includes("(")||c.includes(")"))return null;a=c.match(/[+-]?\s*(?:\d+\.?\d*|\.\d+)(?:%|px)?/gi);if(!a||a.join("").replace(/\s+/g,"")!==c.replace(/\s+/g,""))return null;c=0;for(var d of a){a=X(d.replace(/\s+/g,""),b);if(a===null)return null;c+=a}return c}d=Se(a);return d!==null?d/100*b:Re(a)}
+function Te(a){var b=[],c="",d=0;for(let e=0;e<a.length;e++){let f=a[e];f==="("?(d++,c+=f):f===")"?(d=Math.max(0,d-1),c+=f):d===0&&/\s/.test(f)?c&&(b.push(c),c=""):c+=f}c&&b.push(c);return b}
+function Ue(a,b,c=!0){if(!b||!b.display||b.display==="contents")return!1;var d,e=()=>{if(d!==void 0)return d;try{d=Td.call(a)}catch{d=null}return d},f=b.getPropertyValue("clip");if(f&&f!=="auto"){var g=/^rect\(\s*([^,\s]+)[,\s]+([^,\s]+)[,\s]+([^,\s]+)[,\s]+([^,\s]+)\s*\)$/i.exec(f.trim());if(g){f=Re(g[1]);var h=Re(g[2]),l=Re(g[3]);g=Re(g[4]);if(f!==null&&l!==null&&f>=l||g!==null&&h!==null&&g>=h)return!0}}if((f=b.clipPath)&&f!=="none")if(f=f.replace(/\b(?:margin|border|padding|content|fill|stroke|view)-box\b/gi,
+"").trim(),h=/^inset\((.+)\)$/i.exec(f)){if(f=Te(h[1].split(/\bround\b/i)[0].trim()),f.length>=1&&f.length<=4){l=f[0];h=f[1]??l;var k=f[2]??l;f=f[3]??h;g=Se(l);var m=Se(h);let r=Se(k),p=Se(f);if(g!==null&&g>=100||m!==null&&m>=100||r!==null&&r>=100||p!==null&&p>=100||g!==null&&r!==null&&g+r>=100||p!==null&&m!==null&&p+m>=100)return!0;if(g=e())if(l=X(l,g.height),h=X(h,g.width),k=X(k,g.height),f=X(f,g.width),l!==null&&k!==null&&l+k>=g.height||f!==null&&h!==null&&f+h>=g.width)return!0}}else{if(/^circle\(\s*0(?:\.0+)?(?:px|%|em|rem)?(?:\s|\)|$)/i.test(f))return!0;
+if(h=/^ellipse\(\s*([^\s)]+)\s+([^\s)]+)/i.exec(f)){if(k=/^0(?:\.0+)?(?:px|%|em|rem)?$/i,k.test(h[1])||k.test(h[2]))return!0}else if(h=/^polygon\(([^)]+)\)$/i.exec(f)){g=h[1].trim().replace(/^(?:nonzero|evenodd)\s*,\s*/i,"").split(",").map(r=>r.trim()).filter(Boolean);if(g.length<3)return!0;if(h=e()){f=[];l=!0;for(k of g){m=k.split(/\s+/);if(m.length<2){l=!1;break}g=X(m[0],h.width);m=X(m[1],h.height);if(g===null||m===null){l=!1;break}f.push({x:g,y:m})}if(l&&f.length>=3){k=0;for(h=0;h<f.length;h++)l=
+f[(h+1)%f.length],k+=f[h].x*l.y-l.x*f[h].y;if(Math.abs(k)<=1E-6)return!0}}}else if(k=/^rect\((.+)\)$/i.exec(f)){if(k=Te(k[1].split(/\bround\b/i)[0].trim()),k.length===4&&(l=(f=e())?f.height:0,g=f?f.width:0,m=(r,p,n)=>r.toLowerCase()==="auto"?n:X(r,p),f=m(k[0],l,0),h=m(k[1],g,g),l=m(k[2],l,l),k=m(k[3],g,0),f!==null&&l!==null&&f>=l||k!==null&&h!==null&&k>=h))return!0}else if(k=/^xywh\((.+)\)$/i.exec(f)){if(f=Te(k[1].split(/\bround\b/i)[0].trim()),f.length===4&&(h=e(),k=X(f[2],h?h.width:0),f=X(f[3],
+h?h.height:0),k!==null&&k<=0||f!==null&&f<=0))return!0}else if(k=/^path\(\s*(?:(?:nonzero|evenodd)\s*,\s*)?(['"])(.*)\1\s*\)$/i.exec(f))if(k=k[2].trim(),!k||!/[lhvcsqta]/i.test(k))return!0}return!!(c&&b.display!=="inline"&&(c=U(a),c!=="html"&&c!=="body"&&(c=b.overflowX,k=b.overflowY,b=c==="hidden"||c==="clip"||c==="auto"||c==="scroll",c=k==="hidden"||k==="clip"||k==="auto"||k==="scroll",b||c))&&(e=e(),!e||b&&e.width<=0||c&&e.height<=0))}
+function Ve(a,b,c=!0){if(Ue(a,b,c))return!1;if(b&&b.display!=="contents"&&typeof ne==="function")try{return ne.call(a,{opacityProperty:!0})}catch{return!1}return!0}function We(a){return a?a.visibility==="hidden"||a.visibility==="collapse":!0}function Xe(a){return a&&a.fontSize?Re(a.fontSize)===0:!1}function Ye(a,b){a=Le(a);return a!==null&&!Y(a,b,!0)}function Ze(a,b,c){return a==="br"||c&&a==="text"?!0:b&&b.display&&b.display!=="contents"?!b.display.startsWith("inline"):!1}
+function $e(a,b){return!a||!a.display||a.display==="none"||a.opacity!==""&&Number(a.opacity)===0||a.getPropertyValue("content-visibility")==="hidden"?!0:b&&We(a)}function af(a){if(U(a)!=="summary")return!1;var b=0;for(a=V(a);a;a=V(a))if(++b>1E3||R(a)===Node.ELEMENT_NODE&&U(a)==="summary")return!1;return!0}
+function Y(a,b,c=!0){if(!De(a))return!1;var d=null,e=!1,f="none",g=0;for(let k=a;k&&g++<1E3;k=Ne(k)){var h=U(k);if(ye.has(h)||Rd.call(k,"hidden")!==null||d!==null&&T(d)===k&&h==="details"&&Rd.call(k,"open")===null&&!af(d))return!1;d=Be(b,k);if($e(d,c&&k===a))return!1;h=d?.display==="contents";var l;if(l=!h)a:{if(!d){l=!1;break a}l=d.getPropertyValue("translate");let m=d.getPropertyValue("scale"),r=d.getPropertyValue("rotate"),p=d.getPropertyValue("backdrop-filter"),n=d.getPropertyValue("contain");
+l=!!(d.transform&&d.transform!=="none"||l&&l!=="none"||m&&m!=="none"||r&&r!=="none"||d.perspective&&d.perspective!=="none"||d.filter&&d.filter!=="none"||p&&p!=="none"||n&&/\b(?:paint|layout|strict|content)\b/.test(n)||d.willChange&&/\b(?:transform|perspective|filter|backdrop-filter|contain|translate|scale|rotate)\b/.test(d.willChange))}l=f==="none"?!0:f==="absolute"?!(h||!d||!d.position||d.position==="static")||l:l;if(Ue(k,d,l)||!e&&d&&!h&&(e=!0,!Ve(k,d,l)))return!1;l&&d&&!h&&(f=d.position,f=f===
+"fixed"?"fixed":f==="absolute"?"absolute":"none");d=k}return g<=1E3}function bf(a){for(var b=!1,c=!1,d=[];a;a=T(a))d.push(U(a));for(a=d.length-1;a>=0;a--){let e=d[a];e==="svg"?(b=!0,c=!1):b&&e==="foreignobject"?c=b=!1:b&&e==="text"&&(c=!0)}return{A:b,F:c}}
+function cf(a,b,c,d,e){if(ye.has(b)||Rd.call(a,"hidden")!==null)return null;var f=Be(c,a);if($e(f,!1)||!Ve(a,f)||Le(a)&&!Y(a,c,!1))return null;c=We(f);var g=Xe(f);a=b==="details"&&Rd.call(a,"open")===null;var h=d;b==="svg"?(h=!0,e=!1):d&&b==="foreignobject"?e=h=!1:d&&b==="text"&&(e=!0);return{T:c,W:g,R:a,U:h,V:e,P:Ze(b,f,h)}}
+function df(a){if(!a)return"";var b=Ce(a);if(!Y(a,b,!1))return"";var c=Be(b,a);if(!c)return"";var d=[],e=Oe(a),f=0,g=0,h=0,l=(r,p,n,t,v)=>{if(!(f>=1E3||g>=2E4||h>=4E3)){g++;var x=R(r);if(x===Node.TEXT_NODE)f++,t||v||p&&!n||Ye(r,b)||!(t=Ee(r))||t.trim()&&!Pe(r,e)||(d.push(t),h+=t.length);else if(x===Node.ELEMENT_NODE)if(f++,v=U(r),v==="br")d.length>0&&d.push(" ");else if(t=Id(r)){var y=cf(r,v,b,p,n);if(y){p=y.T;n=y.W;v=y.R;x=y.U;var w=y.V;(y=y.P)&&d.length>0&&d.push(" ");for(var z=!1;t&&f<1E3&&g<2E4&&
+h<4E3;t=Q(t))if(Me(r,t))g++;else{if(v){if(z||R(t)!==Node.ELEMENT_NODE||U(t)!=="summary"){g++;continue}z=!0}l(t,x,w,p,n)}y&&d.length>0&&d.push(" ")}}}},{A:k,F:m}=bf(a);l(a,k,m,We(c),Xe(c));return d.join("")}function ef(a,b){return a&&U(a)==="details"&&Rd.call(a,"open")===null?R(b)!==Node.ELEMENT_NODE||!af(b):!1}
+function ff(a,b,c){var d=Ce(a);if(!Y(a,d,!1))return"";var e=df(a);e=Qd(e,e.length);if(e.length<=1500&&e.includes(c))return e;e=Math.max(0,1500-c.length);if(e===0)return c.slice(0,1500);var f=e*2,g=Oe(a),h=p=>{var n=R(p)===Node.ELEMENT_NODE?p:T(p);if(!n||!Y(n,d))return!1;if(R(p)===Node.TEXT_NODE){if(Me(n,p)||Ye(p,d)||Xe(Be(d,n)))return!1;let x=Ee(p);if(x&&x.trim()&&!Pe(p,g))return!1}var {A:t,F:v}=bf(n);return!t||v},l=(p,n,t,v)=>{var x=(E,G,K,C,H)=>{if(!(v.B>=1E3||v.o>=2E4||v.u>=f)){v.o++;var q=R(E);
+if(q===Node.TEXT_NODE)v.B++,C||H||G&&!K||Ye(E,d)||!(C=Ee(E))||C.trim()&&!Pe(E,g)||(t.push(C),v.u+=C.length);else if(q===Node.ELEMENT_NODE)if(v.B++,H=U(E),H==="br")t.push(" ");else if(C=n?Fe(E):Id(E)){var A=cf(E,H,d,G,K);if(A){G=A.T;K=A.W;H=A.R;q=A.U;var D=A.V;(A=A.P)&&t.push(" ");for(var O=!1;C&&v.B<1E3&&v.o<2E4&&v.u<f;C=n?V(C):Q(C))if(Me(E,C))v.o++;else{if(H)if(n){if(R(C)!==Node.ELEMENT_NODE||!af(C)){v.o++;continue}}else{if(O||R(C)!==Node.ELEMENT_NODE||U(C)!=="summary"){v.o++;continue}O=!0}x(C,q,
+D,G,K)}A&&t.push(" ")}}}},y=T(p),{A:w,F:z}=y?bf(y):{A:!1,F:!1},F=y?Be(d,y):null;y=F?We(F):!1;F=F?Xe(F):!1;x(p,w,z,y,F)},k=(p,n,t)=>{if(!He(a,p))return"";var v=[],x={B:0,o:0,u:0},y=p;if(R(p)===Node.TEXT_NODE)h(p)&&(p=Ee(p)??"",p=t?p.slice(Math.max(0,n-f),n):p.slice(n,n+f))&&(v.push(p),x.u+=p.length);else if(R(p)===Node.ELEMENT_NODE&&Y(p,d,!1))for(n=t?Ge(p,n-1):Ge(p,n);n&&x.B<1E3&&x.o<2E4&&x.u<f;)ef(p,n)||Me(p,n)?x.o++:l(n,t,v,x),n=t?V(n):Q(n);for(;y&&y!==a&&x.B<1E3&&x.o<2E4&&x.u<f;){if(R(y)===Node.ELEMENT_NODE){p=
+y;n=Be(d,p);let {A:w}=bf(p);Ze(U(p),n,w)&&v.push(" ")}if((p=T(y))&&Y(p,d,!1))for(n=t?V(y):Q(y);n&&x.B<1E3&&x.o<2E4&&x.u<f;)ef(p,n)||Me(p,n)?x.o++:l(n,t,v,x),n=t?V(n):Q(n);y=Pd(y)}return t?v.reverse().join(""):v.join("")},m=k(b.startContainer,b.startOffset,!0),r=k(b.endContainer,b.endOffset,!1);b=Math.floor(e/2);k=e-b;m=m.replace(/\s+/g," ").trimStart();r=r.replace(/\s+/g," ").trimEnd();m.length<b?k=e-m.length:r.length<k&&(b=e-r.length);return Qd(`${b===0?"":m.length>b?m.slice(-b):m}${c}${r.slice(0,
+k)}`,1500)}
+function gf(a,b,c){var d=new Set,e=f=>{f&&Y(f,Ce(f))&&(f=ze(f,"data-citation-id"))&&d.size<32&&d.add(f.slice(0,256))};e(P(b,"[data-citation-id]"));e(P(c,"[data-citation-id]"));c=a.commonAncestorContainer;b=[];if(R(c)===Node.DOCUMENT_FRAGMENT_NODE)try{b=Ld?Ld.call(c,"[data-citation-id]"):c.querySelectorAll("[data-citation-id]")}catch{b=[]}else if(c=S(c))if(c)try{b=Md.call(c,"[data-citation-id]")}catch{b=[]}else b=[];for(c=0;c<b.length&&d.size<32;c++){let f=b[c];try{a.intersectsNode(f)&&e(f)}catch{}}return Array.from(d)}
+function hf(a){if(!a||Ed(a)||P(a,'a, button, input, textarea, select, summary, [role="button"], [contenteditable]:not([contenteditable="false" i])'))return null;a=P(a,'img:not([role="presentation"]):not([aria-hidden="true"]), svg[role="img"], [data-media-ref-id]');return Ed(a)||P(a,'a, button, input, textarea, select, summary, [role="button"], [contenteditable]:not([contenteditable="false" i])')?null:a}
+function jf(a){if(a.endOffset!==0)return{range:a,endElement:S(a.endContainer)};for(var b=g=>{var h=R(g);return h===8||h===3&&!(Ee(g)??"").trim()},c=g=>{g=V(g);for(var h=0;g&&h++<1E3;){if(!b(g))return!1;g=V(g)}return!g},d=a.endContainer,e=0,f=Pd(d);f&&e++<1E3&&f!==a.commonAncestorContainer&&c(d)&&!He(f,a.startContainer);)d=f,f=Pd(d);c=a.cloneRange();try{c.setEndBefore(d)}catch{return{range:a,endElement:S(a.startContainer)}}if(c.collapsed)return{range:a,endElement:S(a.startContainer)};d=V(d);!d&&c.endOffset>
+0&&(d=Ge(c.endContainer,c.endOffset-1));for(e=0;d&&b(d)&&e++<1E3;)d=V(d);for(e=0;e++<1E3;){f=Fe(d);if(!f)break;let g=0;for(;f&&b(f)&&g++<1E3;)f=V(f);if(!f)break;d=f}return{range:c,endElement:S(d??a.startContainer)}}
+function kf(a,b){var c=hf(a);if(!c||!Y(c,Ce(c)))return null;a=Td.call(c);if(a.width<24||a.height<24)return null;var d="";for(var e=c;e&&!d;e=P(T(e),"[data-media-ref-id]"))d=ze(e,"data-media-ref-id");d=d||ze(c,"data-image-id")||ze(c,"id");e=U(c)==="img"?ze(c,"src"):"";if(e=e.trim())try{var f=new URL(e);var g=f.protocol!=="https:"&&f.protocol!=="http:"?"":`${f.origin}${f.pathname}`.slice(0,512)}catch{g=""}else g="";g=(d||g).trim().slice(0,512);d=(f=P(c,"figure"))?Hd.call(f,"figcaption"):null;d=Gd(d)?
+"":df(d);d=Qd(ze(c,"alt")||ze(c,"aria-label")||d,2E3);c=f??P(c,"p, li, td, th, blockquote, h1, h2, h3, h4, h5, h6, pre, figcaption, figure, dd, dt, label, button")??c;c=Gd(c)?"":Qd(df(c),1500);return{text:(d||g||Qd(b??"",5E3)||"Selected figure").slice(0,5E3),modality:"IMAGE",surroundingText:c,rect:Nd(a),endRect:Nd(a),...(g?{mediaRefId:g}:{}),...(d?{altOrCaption:d}:{})}}
+function lf(a,b){for(var c=new Map,d=0;a&&a!==b;){if(++d>1E3)return null;let e=Pd(a);if(!e)return null;c.set(e,a);a=e}return a===b?c:null}
+function mf(a,b){if(a.collapsed||b<=0)return"";var c=a.commonAncestorContainer,d=R(c);if(d===Node.TEXT_NODE){var e=T(c);d=e??Kd(Pd(c));if(!d)return"";var f=Ce(d);if(!Y(d,f,!0)||e!==null&&Me(e,c)||Ye(c,f)||Xe(Be(f,d)))return"";let {A:w,F:z}=bf(d);if(w&&!z)return"";var g=Ee(c)??"";e=Math.max(0,Math.min(a.startOffset,g.length));f=Math.max(e,Math.min(a.endOffset,g.length));g=g.slice(e,f);return!g||g.trim()&&(d=Oe(d),!Qe(c,e,f,d))?"":g.slice(0,b)}d=d===Node.DOCUMENT_FRAGMENT_NODE?Kd(c):S(c);if(!d)return"";
+var h=Ce(d);if(!Y(d,h,!1))return"";var l=lf(a.startContainer,c),k=lf(a.endContainer,c);if(!l||!k)return"";var m=[],r=Oe(d),p=0,n=0,t=0,v=(w,z,F,E,G,K,C)=>{if(!(p>=1E3||n>=2E4||t>=b)){n++;var H=R(w);if(H===Node.TEXT_NODE){if(p++,!(K||C||E&&!G||Ye(w,h))&&(z=Ee(w))){var q=w===a.startContainer?Math.max(0,Math.min(a.startOffset,z.length)):0,A=w===a.endContainer?Math.max(q,Math.min(a.endOffset,z.length)):z.length;!(z=z.slice(q,A))||z.trim()&&!Qe(w,q,A,r)||(m.push(z),t+=z.length)}}else{q=z?l.get(w)??null:
+null;A=F?k.get(w)??null:null;var D=w===a.startContainer?Ge(w,a.startOffset):z?q:Id(w);z=w===a.endContainer?Ge(w,a.endOffset):null;F=w===a.endContainer?null:F?A:null;if(H===Node.DOCUMENT_NODE||H===Node.DOCUMENT_FRAGMENT_NODE){if(D&&D!==z)for(w=D;w&&w!==z&&p<1E3&&n<2E4&&t<b&&(v(w,w===q,w===A,E,G,K,C),w!==F);w=Q(w));}else if(H===Node.ELEMENT_NODE)if(p++,K=U(w),K==="br")m.length>0&&m.push(" ");else if(D&&D!==z){var O=cf(w,K,h,E,G);if(O){E=O.T;G=O.W;K=O.R;C=O.U;H=O.V;for((O=O.P)&&m.length>0&&m.push(" ");D&&
+D!==z&&p<1E3&&n<2E4&&t<b&&(Me(w,D)?n++:!K||R(D)===Node.ELEMENT_NODE&&af(D)?v(D,D===q,D===A,C,H,E,G):n++,D!==F);D=Q(D));O&&m.length>0&&m.push(" ")}}}}};e=Be(h,d);if(!e)return"";var {A:x,F:y}=bf(d);v(c,!0,!0,x,y,We(e),Xe(e));return m.join("")}
+function nf(a=document){var b=Ie(a);if(!b||b.rangeCount===0||b.isCollapsed||Ed(Je(a)))return null;var c=null;a=[];var d=0;for(var e=0;e<b.rangeCount;e++){var f=jf(b.getRangeAt(e));e===0&&(c=f);if(Ed(S(f.range.startContainer))||Ed(f.endElement)||Jd(f.range))return null;d<1E4&&(f=mf(f.range,1E4-d))&&(a.push(f),d+=f.length)}a=Qd(a.join(" "),5E3);if(!a)return null;e=b.getRangeAt(0);b=S(e.startContainer);d=c.range;c=c.endElement;f=Array.from(e.getClientRects()).filter(h=>h.width>0&&h.height>0);e=e.getBoundingClientRect();
+if(!f.length&&(e.width===0||e.height===0))return null;f=f.length?f[f.length-1]:e;var g=P(c,"p, li, td, th, blockquote, h1, h2, h3, h4, h5, h6, pre, figcaption, figure, dd, dt, label, button")??c;g=Gd(g)?"":ff(g,d,a);c=gf(d,b,c);return{text:a,surroundingText:g,rect:Nd(e),endRect:Nd(f),...(c.length?{citationIds:c}:{})}}
+function of(a,b=window,c){if(Dd(b))return()=>{};var d=Qd(c?.ha??"",5E3)||"Selected figure",e=b.document,f=new AbortController;c={capture:!0,signal:f.signal};var g={capture:!0,passive:!0,signal:f.signal},h=JSON.stringify({text:""}),l=h,k=0,m=!1,r=0,p=0,n=null,t=null,v=null,x=null,y=(q,A)=>q.startContainer===A.startContainer&&q.startOffset===A.startOffset&&q.endContainer===A.endContainer&&q.endOffset===A.endOffset,w=()=>{r&&(b.clearTimeout(r),r=0)},z=()=>{p&&(b.clearTimeout(p),p=0)},F=q=>{q!==l&&(l=
+q,a(q))},E=()=>{x=v=t=n=null;w();z();k&&(b.cancelAnimationFrame(k),k=0);l=h;a(h)},G=()=>{x=null;var q=nf(e);if(q){n=null;t=q;let A=Ie(e);v=A&&A.rangeCount>0?A.getRangeAt(0).cloneRange():null;F(JSON.stringify(q))}else{if(n){if(He(e,n)&&(q=kf(n,d))){t=q;v=null;F(JSON.stringify(q));return}n=null}v=t=null;F(h)}},K=()=>{if(n)if(He(e,n)&&Y(n,Ce(n))){var q=Td.call(n);t&&q.width>=24&&q.height>=24?(q=Nd(q),t={...t,rect:q,endRect:q},F(JSON.stringify(t))):G()}else t=n=null,F(h);else{q=Ie(e);if(t&&v&&q&&q.rangeCount>
+0&&!q.isCollapsed){var A=q.getRangeAt(0);if(y(A,v)&&(q=Array.from(A.getClientRects()).filter(D=>D.width>0&&D.height>0),A=A.getBoundingClientRect(),q.length>0||A.width>0&&A.height>0)){t={...t,rect:Nd(A),endRect:Nd(q.length>0?q[q.length-1]:A)};F(JSON.stringify(t));return}}G()}},C=()=>{w();r=b.setTimeout(()=>{r=0;G()},200)};W(e,"pointerdown",q=>{if(q.pointerType==="mouse"||q.pointerType==="pen")m=!1},c);W(e,"touchstart",()=>{m=!0;x=null;w();z()},g);W(e,"touchend",C,g);W(e,"touchcancel",C,g);W(e,"selectionchange",
+()=>{m&&C()},c);W(e,"mousedown",()=>{m||E()},c);W(e,"mouseup",()=>{m||(z(),p=b.setTimeout(()=>{p=0;G()},0))},c);W(e,"click",q=>{var A=Ie(e);A&&!A.isCollapsed?n=null:(q=S(q.target),(A=(q=hf(q))?kf(q,d):null)&&q?(n=q,t=A,x=v=null,w(),z(),m=!1,F(JSON.stringify(A))):n&&(m=!1,E()))},c);W(e,"keyup",q=>{if(Ed(Je(e)))(n||l!==h)&&E();else if(q.key==="Escape")q=(q=Ie(e))&&q.rangeCount===1&&!q.isCollapsed?q.getRangeAt(0).cloneRange():null,E(),x=q;else{if((q=Ie(e))&&q.rangeCount===1&&!q.isCollapsed){q=q.getRangeAt(0);
+if(x&&y(q,x))return;x=null;if(v&&y(q,v))return}else if(x=null,n&&(!q||q.rangeCount===0||q.isCollapsed)&&De(n))return;G()}},c);W(e,"scroll",()=>{l===h||k||(k=b.requestAnimationFrame(()=>{k=0;K()}))},g);var H=()=>{f.abort();w();z();k&&(b.cancelAnimationFrame(k),k=0);b.__nlmTextSelectionReporter===H&&delete b.__nlmTextSelectionReporter};return b.__nlmTextSelectionReporter=H};function pf(a){a=a.j;var b=a[u]|0,c=jc(a,1),d=c===Ba?7:c[u]|0,e=Ga(d,b),f=!(4&e);if(f){let g=0,h=0;for(;g<c.length;g++){let l=gb(c[g]);l!=null&&(c[h++]=l)}h<g&&(c.length=h);e=(e|4)&-513;e&=-1025;e&=-4097}e!==d&&(c[u]=e,2&e&&Object.freeze(c));return c=fc(c,e,a,b,1,4,f,!1)}var qf=class extends N{};var rf=function(a,b){return(c,d)=>{a:{let f={Y:!0};d&&Object.assign(f,d);c=Kc(c,void 0,void 0,f);try{let g=new a,h=g.j;hd(b)(h,c);var e=g;break a}catch(g){if(g instanceof RangeError)throw new SyntaxError;throw g;}finally{Oc(c)}e=void 0}return e}}(qf,[0,kd]);/*
+
+
+ Copyright (c) 2015-2018 Google, Inc., Netflix, Inc., Microsoft Corp. and contributors
+ Licensed under the Apache License, Version 2.0 (the "License");
+ you may not use this file except in compliance with the License.
+ You may obtain a copy of the License at
+     http://www.apache.org/licenses/LICENSE-2.0
+ Unless required by applicable law or agreed to in writing, software
+ distributed under the License is distributed on an "AS IS" BASIS,
+ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ See the License for the specific language governing permissions and
+ limitations under the License.
+*/
+var sf=class extends Error{constructor(a){super(a?`${a.length} errors occurred during unsubscription:
+${a.map((b,c)=>`${c+1}) ${b.toString()}`).join("\n  ")}`:"");this.h=a;Object.setPrototypeOf(this,new.target.prototype);this.name="UnsubscriptionError"}};function tf(a,b){a&&(b=a.indexOf(b),0<=b&&a.splice(b,1))};function Z(a){return typeof a==="function"};var uf=class{constructor(a){this.J=a;this.closed=!1;this.l=this.i=null}unsubscribe(){if(!this.closed){this.closed=!0;let c=this.i;if(Array.isArray(c))for(var a of c)a.remove(this);else c?.remove(this);a=this.J;if(Z(a))try{a()}catch(e){var b=e instanceof sf?e.h:[e]}let d=this.l;if(d){this.l=null;for(let e of d)try{Z(e)?e():e.unsubscribe()}catch(f){b=b??[],f instanceof sf?b=[...b,...f.h]:b.push(f)}}if(b)throw new sf(b);}}add(a){if(a&&a!==this)if(this.closed)Z(a)?a():a.unsubscribe();else{if(a instanceof
+uf){if(a.closed||a.M(this))return;a.m(this)}(this.l=this.l??[]).push(a)}}M(a){var b=this.i;return b===a||Array.isArray(b)&&b.includes(a)}m(a){var b=this.i;this.i=Array.isArray(b)?(b.push(a),b):b?[b,a]:a}I(a){var b=this.i;b===a?this.i=null:Array.isArray(b)&&tf(b,a)}remove(a){var b=this.l;b&&tf(b,a);a instanceof uf&&a.I(this)}},vf=uf,wf=new uf;wf.closed=!0;vf.h=wf;function xf(a){return a instanceof uf||a&&"closed"in a&&Z(a.remove)&&Z(a.add)&&Z(a.unsubscribe)};function yf(a){setTimeout(()=>{throw a;})};var Bf=class extends uf{static create(a,b,c){return new zf(a,b,c)}constructor(){super();this.h=!1;this.destination=new Af({next:void 0});xf()&&(void 0).add(this)}next(a){this.h||this.N(a)}error(a){this.h||(this.h=!0,this.H(a))}complete(){this.h||(this.h=!0,this.v())}unsubscribe(){this.closed||(this.h=!0,super.unsubscribe())}N(a){this.destination.next(a)}H(a){try{this.destination.error(a)}finally{this.unsubscribe()}}v(){try{this.destination.complete()}finally{this.unsubscribe()}}};
+class Af{constructor(a){this.h=a}next(a){var b=this.h;if(b.next)try{b.next(a)}catch(c){yf(c)}}error(a){var b=this.h;if(b.error)try{b.error(a)}catch(c){yf(c)}else yf(a)}complete(){var a=this.h;if(a.complete)try{a.complete()}catch(b){yf(b)}}}var zf=class extends Bf{constructor(a,b,c){super();var d;Z(a)||!a?d={next:a??void 0,error:b??void 0,complete:c??void 0}:d=a;this.destination=new Af(d)}};var Cf=typeof Symbol==="function"&&Symbol.observable||"@@observable";var Df=class{constructor(a){a&&(this.i=a)}subscribe(a,b,c){a=a&&a instanceof Bf||a&&Z(a.next)&&Z(a.error)&&Z(a.complete)&&xf(a)?a:new zf(a,b,c);b=this.na;c=this.source;a.add(b?b.call(a,c):c?this.i(a):this.v(a));return a}v(a){try{return this.i(a)}catch(b){a.error(b)}}forEach(a,b){b=b??void 0??Promise;return new b((c,d)=>{var e=this.subscribe(f=>{try{a(f)}catch(g){d(g),e?.unsubscribe()}},d,c)})}i(a){return this.source?.subscribe(a)}[Cf](){return this}};Df.create=a=>new Df(a);var Ef=class extends Error{constructor(){super("object unsubscribed");Object.setPrototypeOf(this,new.target.prototype);this.name="ObjectUnsubscribedError"}};var Ff=class extends Df{constructor(){super();this.m=[];this.H=this.h=this.closed=!1;this.J=null}l(){if(this.closed)throw new Ef;}next(a){this.l();if(!this.h){let b=this.m.slice();for(let c of b)c.next(a)}}error(a){this.l();if(!this.h){this.H=this.h=!0;this.J=a;let b=this.m;for(;b.length;)b.shift().error(a)}}complete(){this.l();if(!this.h){this.h=!0;let a=this.m;for(;a.length;)a.shift().complete()}}unsubscribe(){this.h=this.closed=!0;this.m=null}v(a){this.l();return super.v(a)}i(a){this.l();this.N(a);
+return this.I(a)}I(a){var b=this.h,c=this.m;return this.H||b?uf.h:(c.push(a),new uf(()=>tf(this.m,a)))}N(a){var b=this.J,c=this.h;this.H?a.error(b):c&&a.complete()}};Ff.create=(a,b)=>new Gf(a,b);var Gf=class extends Ff{constructor(a,b){super();this.destination=a;this.source=b}next(a){this.destination?.next?.(a)}error(a){this.destination?.error?.(a)}complete(){this.destination?.complete?.()}i(a){return this.source?.subscribe(a)??uf.h}};function Hf(a){var b=a.M;a=a.buffer;b<Infinity&&b<a.length&&a.splice(0,a.length-b)}var If=class extends Ff{constructor(){super();this.M=1;this.buffer=[];this.M=1}next(a){var b=this.buffer;this.h||b.push(a);Hf(this);super.next(a)}i(a){this.l();Hf(this);var b=this.I(a),c=this.buffer.slice();for(let d=0;d<c.length&&!a.closed;d+=1)a.next(c[d]);this.N(a);return b}};function Jf(a,b,c,d){var e=setTimeout(()=>{d(Error(`callModel timed out after 60000ms for request ID: ${b}`));a.K.delete(b)},6E4);a.K.set(b,{ga:c,ma:e})}
+function Kf(a){window.addEventListener("message",b=>{if(b.source===window.parent){b=b.data;var c=b.action;b=b.payload;if(c==="ThemeChange"&&b&&(b==="light"||b==="dark"))a.ba.next(b);else if(c==="AppDataChange"&&b)a.da?.next(b);else if(c==="RenderingModeChange"&&b&&(b==="embedded"||b==="standalone"))a.aa.next(b);else if(c==="CallModelResponse"&&b){a:{try{let g=JSON.parse(b);if(!g||typeof g!=="object"){var d=null;break a}let h=g.requestId,l=g.text,k=g.isFinal;d=h&&typeof h==="string"&&l&&typeof l===
+"string"&&typeof k==="boolean"?{requestId:h,text:l,isFinal:k}:null;break a}catch(g){d=null;break a}d=void 0}var e=d;if(e){var f=a.K.get(e.requestId);f&&(f.ga(e.text,e.isFinal),e.isFinal&&(clearTimeout(f.ma),a.K.delete(e.requestId)))}else console.error("Failed to parse call model response: ",b)}else if(c==="EnableTextSelection"){d=Lf;a:{if(b)try{if((f=JSON.parse(b))&&typeof f==="object"){let g=f.fallbackFigureLabel;if(typeof g==="string"){e=g;break a}}}catch{}e=void 0}d(a,e)}}})}
+function Mf(a,b,c,d,e,f){return new Promise((g,h)=>{var l=setTimeout(()=>{window.removeEventListener("message",k);h(Error(e))},d),k=m=>{m.source===window.parent&&m.data.action===c&&(clearTimeout(l),window.removeEventListener("message",k),g(m.data.payload||null))};window.addEventListener("message",k);a.sendMessage(b,f)})}
+function Nf(a){var b=Bd(a);a={};var c=wc(b,td,qc(b,Cd,3))?.getAppState();c&&(a.appState=pd(c));(b=yd(b))&&b.length>0&&(a.scheduledNotificationConfigs=b.map(d=>{var e={type:Of(gb(I(d,3))??0)};ib(I(d,1))!=null&&(e.intervalMinutes=ib(I(d,1))??0);ec(d)&&(e.createTime=ud(uc(d)));return e}));return a}
+function Pf(a){return(a=yd(Bd(a)))&&a.length!==0?{scheduledNotificationConfigs:a.map(b=>{var c={type:Of(gb(I(b,3))??0)};ib(I(b,1))!=null&&(c.intervalMinutes=ib(I(b,1))??0);ec(b)&&(c.createTime=ud(uc(b)));c.schedulingStatus=Qf(wc(b,wd,4)?.i());return c})}:{scheduledNotificationConfigs:[]}}function Lf(a,b){Dd(window)||(a.la?.(),a.la=of(c=>{a.sendMessage("TextSelection",c)},window,b?{ha:b}:void 0))}
+class Rf{constructor(){this.G=Sf();this.API_VERSION="1.0";this.ba=new Ff;this.aa=new If;this.K=new Map;this.ja=(b,c,d,e,f)=>{this.notifyAppError(typeof b==="string"?b:f?.message||"Script execution error");return!0};this.ia=b=>{b=b.reason;this.notifyAppError(typeof b==="string"?b:b?.message||"Unhandled promise rejection")};this.clientType="notebooklm-web";Kf(this);var a=pf(this.G);a.includes(10)&&(window.onerror=this.ja,window.addEventListener("unhandledrejection",this.ia));a.includes(6)&&a.includes(2)&&
+(this.openArtifactCustomizationDialogWithInitialPrompt=b=>{b=JSON.stringify(b);this.sendMessage("OpenArtifactCustomizationDialogWithInitialPrompt",b)});a.includes(7)&&(this.updateAppData=async(b,c)=>{try{this.sendMessage("UpdateAppData",JSON.stringify({appData:b,etag:c}))}catch(d){throw Error(`Failed to update app data: ${d}`);}});if(a.includes(8)){let b=new Ff;this.addAppDataListener=c=>{b.subscribe(c)};this.da=b}a.includes(3)&&(this.askQuestion=b=>{this.sendMessage("AskQuestion",b)});a.includes(25)&&
+(this.dispatchStreamzEvent=b=>{this.sendMessage("DispatchStreamzEvent",JSON.stringify(b))});a.includes(9)&&(this.setScheduledNotificationConfigs=async b=>{try{let c=b.map(e=>{var f=new xd;f=mc(f,3,fb(Tf(e.type)),0);e.intervalMinutes!=null&&dc(f,1,hb(e.intervalMinutes));if(e.schedulingStatus!=null){var g=new wd;g=mc(g,1,fb(Uf(e.schedulingStatus)),0);Ac(f,4,g)}e.createTime!=null&&(g=new vc,vd(g,e.createTime.getTime()),Ac(f,2,g));return f}),d=Wc(zd(c));this.sendMessage("SetScheduledNotificationConfigs",
+d)}catch(c){throw c instanceof Error?c:Error(`Error serializing configs: ${c}`);}},this.getArtifactUserState=async()=>{var b=await Mf(this,"GetArtifactUserState","GetArtifactUserStateResponse",5E3,"getArtifactUserState timed out after 5000ms");if(b)try{return Nf(b)}catch(c){throw c instanceof Error?c:Error(String(c));}return null});a.includes(11)&&(this.updateScheduledNotificationConfig=async b=>{try{var c=new xd;var d=mc(c,3,fb(Tf(b.type)),0);b.intervalMinutes!=null&&dc(d,1,hb(b.intervalMinutes));
+if(b.schedulingStatus!=null){var e=new wd;var f=mc(e,1,fb(Uf(b.schedulingStatus)),0);Ac(d,4,f)}if(b.createTime!=null){let h=new vc;vd(h,b.createTime.getTime());Ac(d,2,h)}let g=Wc(d);this.sendMessage("UpdateScheduledNotificationConfig",g)}catch(g){throw g instanceof Error?g:Error(`Error serializing config: ${g}`);}},this.listScheduledNotificationConfigs=async b=>{if(b=await Mf(this,"ListScheduledNotificationConfigs","ListScheduledNotificationConfigsResponse",5E3,"listScheduledNotificationConfigs timed out after 5000ms",
+b))try{return Pf(b).scheduledNotificationConfigs??[]}catch(c){throw c instanceof Error?c:Error(String(c));}return[]});a.includes(12)&&(this.getSessionIntent=()=>Mf(this,"GetSessionIntent","GetSessionIntentResponse",5E3,"getSessionIntent timed out after 5000ms"));a.includes(13)&&(this.checkNotificationPreference=async b=>{if(b==="unspecified")throw Error("Cannot check notification preference for UNKNOWN notification type.");return await Mf(this,"CheckNotificationPreference","CheckNotificationPreferenceResponse",
+15E3,"checkNotificationPreference timed out after 15000ms",b)==="NOTIFICATION_ENABLED"},this.getNotificationPreferenceStatus=async b=>{if(b==="unspecified")throw Error("Cannot get notification preference status for UNKNOWN notification type.");return await Mf(this,"GetNotificationPreferenceStatus","GetNotificationPreferenceStatusResponse",15E3,"getNotificationPreferenceStatus timed out after 15000ms",b)==="NOTIFICATION_ENABLED"});a.includes(14)&&(this.callModel=async(b,c)=>new Promise((d,e)=>{var f=
+crypto?.randomUUID?.()||Math.random().toString(36).substring(2),g=0;Jf(this,f,(h,l)=>{if(c&&h){let k=h.slice(g);g=h.length;k&&c(k)}l&&d(h||"")},e);this.sendMessage("CallModel",JSON.stringify({prompt:b,requestId:f}))}))}sendMessage(a,b){window.parent.postMessage({version:this.API_VERSION,action:a,payload:b??""},"*")}hasCapability(a){return a!==0&&pf(this.G).includes(a)}addThemeChangeListener(a,b){this.ba.subscribe(a);b&&this.sendMessage("GetTheme","")}addRenderingModeChangeListener(a){this.aa.subscribe(a)}notifyAppReady(){pf(this.G).includes(4)&&
+this.sendMessage("AppReady")}notifyAppError(a){pf(this.G).includes(10)&&this.sendMessage("AppError",a)}setAppState(a){try{let b=md(a);if(!b)return Promise.reject(Error("Failed to convert state to Struct"));let c=Wc(b);this.sendMessage("SetAppState",c);return Promise.resolve()}catch(b){return Promise.reject(b instanceof Error?b:Error(`Error serializing app state: ${b}`))}}async getAppState(){var a=await Mf(this,"GetAppState","GetAppStateResponse",5E3,"getAppState timed out after 5000ms");if(a)try{return pd(rd(a))}catch(b){throw b instanceof
+Error?b:Error(String(b));}return null}triggerFileDownload(a){a=JSON.stringify(a);this.sendMessage("TriggerFileDownload",a)}dispatchLogEvent(a){pf(this.G).includes(1)&&this.sendMessage("DispatchLogEvent",a)}}function Tf(a){switch(a){case "study_reminder":return 1;case "fsrs_review_reminder":return 2;default:return 0}}function Of(a){switch(a){case 1:return"study_reminder";case 2:return"fsrs_review_reminder";default:return"unspecified"}}
+function Qf(a){switch(a){case 1:return"pending";case 2:return"scheduled";case 3:return"failed";case 4:return"disabled";default:return"unspecified"}}function Uf(a){switch(a){case "pending":return 1;case "scheduled":return 2;case "failed":return 3;case "disabled":return 4;default:return 0}}
+function Sf(){var a=document.querySelector("script[data-api-capabilities]")?.getAttribute("data-api-capabilities");if(!a)return new qf;try{let b=atob(a),c=new Uint8Array(b.length);for(a=0;a<b.length;a++)c[a]=b.charCodeAt(a);if(c)return rf(c)}catch(b){console.error("Failed to decode client capabilities:",b)}return new qf};window.notebookAppApi=new class extends Rf{};}).call(this);</script>
+  <script>
+const PASSAGES = {
+  modern: {
+    title: `現代文の課題文（Q8・Q9・Q12で使用）`,
+    paragraphs: [
+      { num: `1`, html: `現代では動画や画像で情報を得ることが増えているが、文字だけで書かれた文章を読むことには独自の価値がある。` },
+      { num: `2`, html: `動画では色や音があらかじめ与えられているため、受け手はそのまま画面を受け入れやすい。<span class="blank-inline">（　A　）</span>、文字だけの文章を読むときは違う。言葉を手がかりに、頭の中で情景や人物の気持ちを思い描く。つまり、読者自身が自分の経験を持ち寄って物語を組み立てているのだ。` },
+      { num: `3`, html: `この「見えないものを思い描く力」は、相手の立場に立って気持ちを推し量る力にもつながる。だからこそ、文字をじっくり読む時間は、私たちの心を豊かにする大切な機会なのである。` }
+    ],
+    notes: `（注）情景＝場面やそのときのようす。推し量る＝想像して考えおよぶ。`
+  },
+  kobun: {
+    title: `古文の課題文（Q10・Q11で使用）`,
+    paragraphs: [
+      { num: `1`, html: `昔、ある所に、もの忘れをよくする男ありけり。ある日、雨の降りければ、笠をかぶりて家を出でむとしけるに、ふと「笠を忘れたり」と思ひて、家の中をあちこち探しけり。見当たらざれば、妻に「わが笠はいづくにあるぞ」と問ひけるに、妻うち笑ひて、「御頭の上にこそ候へ」と言ひければ、男、頭に触れてみて、いと恥づかしうおぼえけり。` }
+    ],
+    notes: `（注）いづく＝どこ。御頭（おんかしら）＝あなた様の頭。候（さぶら）へ＝ございます。おぼえけり＝思われた。`
+  }
+};
+
+const QUESTIONS = [
+  {
+    id: 1,
+    shortCat: `漢字読み`,
+    category: `第1分野：漢字の読み`,
+    type: `choice`,
+    prompt: `次の文の――線の部分の読み方として最も適当なものを、一つタップ（クリック）しなさい。`,
+    sentence: `地域の発展に<u>貢献</u>する。`,
+    choices: [
+      { key: `ア`, html: `こうけん` },
+      { key: `イ`, html: `こうげん` },
+      { key: `ウ`, html: `ごうけん` },
+      { key: `エ`, html: `こうせん` }
+    ],
+    answer: `ア`,
+    reason: `「貢献」は「こうけん」と読み、ある物事や相手のために力を尽くして役立つという意味です。「貢（コウ）」に濁点はつきません。`,
+    others: [
+      `イ「こうげん」は「高原」「公言」「広言」などの読みです。`,
+      `ウ「ごうけん」は「剛健」「合憲」などの読みで、最初の文字は濁りません。`,
+      `エ「こうせん」は「光線」「交戦」「公選」などの読みです。`
+    ],
+    checkpoint: `推薦入試の漢字の読みは「平仮名」で書く問題が定番です。濁点（゛）や半濁点（゜）がつくかどうかも、声に出して丁寧に確認しましょう。`
+  },
+  {
+    id: 2,
+    shortCat: `漢字書き`,
+    category: `第1分野：漢字の書き（送り仮名）`,
+    type: `choice`,
+    prompt: `次の文の――線の部分を漢字で書くとき、正しいものを一つ選びなさい。（送り仮名に注意しよう）`,
+    sentence: `自分の弱点と<u>むきあう</u>勇気を持つ。`,
+    choices: [
+      { key: `ア`, html: `向い合う` },
+      { key: `イ`, html: `向き合う` },
+      { key: `ウ`, html: `向合う` },
+      { key: `エ`, html: `向き合ふ` }
+    ],
+    answer: `イ`,
+    reason: `「向く」の連用形「向き」と、「合う」が結びついた言葉なので、それぞれの送り仮名を省かずに「向き合う」と書きます。`,
+    others: [
+      `ア「向い合う」は「き」が抜けているため誤りです（名詞の「向かい」と混同しやすいので注意）。`,
+      `ウ「向合う」は「き」の送り仮名が不足しています。`,
+      `エ「向き合ふ」は古い仮名遣い（歴史的仮名遣い）になっており、現代の表記として不適当です。`
+    ],
+    checkpoint: `東雲の漢字の書き問題には必ず「必要なものには送り仮名を付けること」という注意書きがあります。複合動詞は両方の言葉の送り仮名をチェックしましょう。`
+  },
+  {
+    id: 3,
+    shortCat: `四字熟語`,
+    category: `第1分野：語句・四字熟語`,
+    type: `choice`,
+    prompt: `次の文の（　）に入る最も適当な四字熟語を一つ選びなさい。`,
+    sentence: `遠回しな言い方をせず、（　　　）に自分の意見を伝えた。`,
+    choices: [
+      { key: `ア`, html: `試行錯誤` },
+      { key: `イ`, html: `以心伝心` },
+      { key: `ウ`, html: `単刀直入` },
+      { key: `エ`, html: `自問自答` }
+    ],
+    answer: `ウ`,
+    reason: `「単刀直入（たんとうちょくにゅう）」は、前置きや遠回しな言い方をせず、いきなり核心に入って話すことという意味です。「遠回しな言い方をせず」とぴったり合います。`,
+    others: [
+      `ア「試行錯誤」は、失敗を繰り返しながらよりよい方法を探ることです。`,
+      `イ「以心伝心」は、言葉に出さなくても心から心へ気持ちが伝わることです。`,
+      `エ「自問自答」は、自分で自分に問いかけて自分で答えることです。`
+    ],
+    checkpoint: `四字熟語は漢字一字ずつの意味をイメージすると覚えやすいです（「単刀＝一本の刀で」「直入＝まっすぐ切り込む」）。`
+  },
+  {
+    id: 4,
+    shortCat: `接続詞`,
+    category: `第2分野：接続詞の使い方`,
+    type: `choice`,
+    prompt: `次の二つの文をつなぐとき、（　）に入る最も適当な接続詞を一つ選びなさい。`,
+    sentence: `明日は大切なテストがある。（　　　）、今夜は早めに復習を終えてよく寝よう。`,
+    choices: [
+      { key: `ア`, html: `しかし` },
+      { key: `イ`, html: `それとも` },
+      { key: `ウ`, html: `だから` },
+      { key: `エ`, html: `なぜなら` }
+    ],
+    answer: `ウ`,
+    reason: `前の文「大切なテストがある」が原因・理由で、後ろの文「早めに復習を終えて寝よう」がそのことから導かれる結論・行動です。順接の「だから（そこで）」が最も自然につながります。`,
+    others: [
+      `ア「しかし」は逆接（前の文と反対の内容）なので合いません。`,
+      `イ「それとも」は2つから1つを選ぶときに使います。`,
+      `エ「なぜなら」は、前の文が「結論」、後ろの文が「理由」のときに使います（ここでは前後が逆です）。`
+    ],
+    checkpoint: `「だから」と「なぜなら」は理由と結論の順番が逆になります。「理由 → だから → 結論」「結論 → なぜなら → 理由」の形を頭に入れておきましょう。`
+  },
+  {
+    id: 5,
+    shortCat: `品詞識別`,
+    category: `第2分野：品詞の分類（副詞・連体詞）`,
+    type: `choice`,
+    prompt: `次のア〜エの――線の言葉のうち、<strong>「連体詞」</strong>はどれか。一つ選びなさい。`,
+    sentence: `【見分け方のヒント】連体詞は「体言（名詞）」を詳しく説明し、形が変わりません。`,
+    choices: [
+      { key: `ア`, html: `<u>あの</u>山の上まで歩いてみよう。` },
+      { key: `イ`, html: `教室の中が<u>すっかり</u>静かになった。` },
+      { key: `ウ`, html: `<u>まっすぐ</u>前を見て歩く。` },
+      { key: `エ`, html: `庭の花が<u>美しく</u>咲いている。` }
+    ],
+    answer: `ア`,
+    reason: `「あの」は後ろの名詞「山」を修飾しており、言い切りの形（終止形）や活用がありません。したがって連体詞です。連体詞は「あの・この・その・どの・わが・おかしな・たいした・ある」などがあり、「た・な・か・の・る」で終わるものが多いです。`,
+    others: [
+      `イ「すっかり」は下の用言（静かだ・なった）を詳しく説明する「副詞」です。`,
+      `ウ「まっすぐ（に）」は下の動詞（見て／歩く）に続く「副詞」です。`,
+      `エ「美しく」は言い切りが「美しい」（「い」で終わる）なので、「形容詞」が活用した形です。`
+    ],
+    checkpoint: `対策講座でもよく出る重要ポイントです！「後ろが名詞＋活用なし」＝連体詞、「後ろが動詞・形容詞など」＝副詞、「言い切りがい・だ・ウ段」＝形容詞・形容動詞・動詞、の順で見分けましょう。`
+  },
+  {
+    id: 6,
+    shortCat: `書体`,
+    category: `第2分野：漢字の書体`,
+    type: `choice`,
+    prompt: `漢字から仮名が生まれるまでの書体の変化について、（　）に当てはまる最も適当な書体名を一つ選びなさい。`,
+    sentence: `楷書体（かいしょたい） → （　　　） → 草書体（そうしょたい） → 仮名`,
+    choices: [
+      { key: `ア`, html: `篆書体（てんしょたい）` },
+      { key: `イ`, html: `行書体（ぎょうしょたい）` },
+      { key: `ウ`, html: `隷書体（れいしょたい）` },
+      { key: `エ`, html: `明朝体（みんちょうたい）` }
+    ],
+    answer: `イ`,
+    reason: `漢字の書体は、一画一画をていねいに書く「楷書体」から、少しつなげて書きやすくした「行書体」、さらに大きくくずした「草書体」へと変化し、草書体から「平仮名」が生まれました。`,
+    others: [
+      `ア「篆書体」は印鑑（はんこ）などに使われる、楷書よりもさらに古い書体です。`,
+      `ウ「隷書体」はお札（紙幣）の文字などに使われる、楷書の元になった古い書体です。`,
+      `エ「明朝体」は印刷やパソコン画面で使われる活字のデザイン名です。`
+    ],
+    checkpoint: `「かい（楷書）→ ぎょう（行書）→ そう（草書）→ かな（仮名）」とリズムよく口に出して覚えておくと、10秒で解けるサービス問題になります！`
+  },
+  {
+    id: 7,
+    shortCat: `仮名遣い`,
+    category: `第2分野：歴史的仮名遣い`,
+    type: `choice`,
+    prompt: `古文に出てくる「かへる（蛙）」「ゐる（居る）」を現代仮名遣いに直した組み合わせとして正しいものを一つ選びなさい。`,
+    sentence: `かへる ／ ゐる　→　（現代仮名遣い）`,
+    choices: [
+      { key: `ア`, html: `かえる ／ いる` },
+      { key: `イ`, html: `かへる ／ ゐる` },
+      { key: `ウ`, html: `かわる ／ うる` },
+      { key: `エ`, html: `かえる ／ えいる` }
+    ],
+    answer: `ア`,
+    reason: `語中・語尾の「はひふへほ」は「わいうえお」と読むため、「かへる」は「かえる」になります。また、昔のワ行の文字「ゐ・ゑ・を」は「い・え・お」と読むため、「ゐる」は「いる」になります。`,
+    others: [
+      `イは歴史的仮名遣いのままなので誤りです。`,
+      `ウ「へ→わ」「ゐ→う」に変わってしまっています（へ→え、ゐ→い、が正解）。`,
+      `エ「ゐ」を「えい」と読んでしまっています（「ゐ→い」「ゑ→え」を混同しないように注意）。`
+    ],
+    checkpoint: `古文が始まったら、まず余白に「はひふへほ→わいうえお」「ゐゑを→いえお」と小さくメモをしておくと、本番で焦っても絶対に間違えません。`
+  },
+  {
+    id: 8,
+    shortCat: `現代文選択`,
+    category: `第3分野：現代文読解（接続語）`,
+    type: `choice`,
+    passageKey: `modern`,
+    prompt: `左（または上）の現代文の空所（　A　）に入る最も適当な言葉を一つ選びなさい。`,
+    sentence: `第2段落：動画では〜受け入れやすい。（　A　）、文字だけの文章を読むときは違う。`,
+    choices: [
+      { key: `ア`, html: `したがって` },
+      { key: `イ`, html: `つまり` },
+      { key: `ウ`, html: `一方` },
+      { key: `エ`, html: `たとえば` }
+    ],
+    answer: `ウ`,
+    reason: `空所（A）の前は「動画では受け手がそのまま受け入れやすい」という話、後ろは「文字だけの文章を読むときは違う（自分で思い描く）」という話です。2つのものを比べる（対比する）ときは「一方」がぴったりです。`,
+    others: [
+      `ア「したがって」は前の内容から導かれる結果をつなぐ順接です。`,
+      `イ「つまり」は前の内容を別の言葉で言い換えてまとめるときに使います（この段落の次の文の頭で使われています）。`,
+      `エ「たとえば」は具体的な例を挙げるときに使います。`
+    ],
+    checkpoint: `空所のすぐ前後だけでなく、1文全体の内容どうしを比べて「同じ方向か？反対（対比）か？」を確認するのが読解の鉄則です。`
+  },
+  {
+    id: 9,
+    shortCat: `現代文抜出`,
+    category: `第3分野：現代文読解（条件付き抜き出し）`,
+    type: `written`,
+    passageKey: `modern`,
+    prompt: `第2段落にある「読者自身が自分の経験を持ち寄って物語を組み立てている」とはどのようなことか。その働きを具体的に表している部分を、第2段落から<strong>二十五字以上三十字以内</strong>で一文そのまま抜き出し、<strong>最初と最後の五字</strong>を書きなさい。`,
+    conditionText: `条件：句点「。」も一字として数えること。解答欄には、一文全体または「最初の五字〜最後の五字」を書いて練習してみよう。`,
+    placeholder: `例：〇〇〇〇〇〜〇〇〇〇〇（または抜き出した一文）`,
+    minChars: 0,
+    maxChars: 35,
+    targetDesc: `本文一文は28字（25〜30字以内）`,
+    hint: `第2段落の最後にある「つまり、読者自身が〜組み立てているのだ。」の「つまり」は言い換えの目印です。ということは、その<strong>ひとつ前の文</strong>に同じ内容が具体的に書かれているはずです！一文の文字数を1字ずつ数えて25〜30字になるか確かめましょう。`,
+    modelAnswer: `最初の五字：言葉を手が　／　最後の五字：思い描く。（抜き出す文：言葉を手がかりに、頭の中で情景や人物の気持ちを思い描く。）`,
+    tips: [
+      `第2段落の2文目「言葉を手がかりに、頭の中で情景や人物の気持ちを思い描く。」を数えると、読点「、」と句点「。」を含めてちょうど28字になります（25字以上30字以内をクリア）。`,
+      `「最初と最後の五字を書け」という出題は松山東雲の入試で非常に多く出ます。指で文字を1つずつ押さえながら「1・2・3・4・5」と数える習慣をつけましょう。`,
+      `最後の五字は「描く。」で止めるのではなく、句点「。」も含めて5文字なので「思い描く。」となります。`
+    ],
+    checkpoint: `「つまり」「すなわち」を見つけたら、その直前の文と直後の文をイコールでつないで読むと、抜き出し問題の答えがすぐ見つかります。`
+  },
+  {
+    id: 10,
+    shortCat: `古文主語`,
+    category: `第4分野：古文読解（主語の把握）`,
+    type: `choice`,
+    passageKey: `kobun`,
+    prompt: `古文中の「いと恥づかしうおぼえけり」とあるが、恥ずかしく思ったのは誰か。最も適当なものを一つ選びなさい。`,
+    sentence: `男、頭に触れてみて、いと恥づかしうおぼえけり。`,
+    choices: [
+      { key: `ア`, html: `男` },
+      { key: `イ`, html: `妻` },
+      { key: `ウ`, html: `近所の人` },
+      { key: `エ`, html: `作者` }
+    ],
+    answer: `ア`,
+    reason: `直前の部分を見ると「男、頭に触れてみて（男が頭に触ってみて）」と書かれています。そのまま同じ主語で「とても恥ずかしく思われた」と続くので、主語は「男」です。`,
+    others: [
+      `イ「妻」は前の部分で「御頭の上にこそ候へ」と言って笑った人物です。会話の後の「男、〜」で主語が男に切り替わっています。`,
+      `ウ「近所の人」はこの古文の中には登場しません。`,
+      `エ「作者」が恥ずかしく思ったわけではありません。`
+    ],
+    checkpoint: `古文では主語がよく省略されますが、「〜と問ひけるに（誰が？）」「〜と言ひければ（誰が？）」のように、登場人物の名前を文の横に小さくメモしながら読むと混乱しません。`
+  },
+  {
+    id: 11,
+    shortCat: `古文説明`,
+    category: `第4分野：古文読解（人物の心情・説明）`,
+    type: `written`,
+    passageKey: `kobun`,
+    prompt: `妻が「うち笑ひて」とあるが、妻はなぜ笑ったのか。次の文の（　　）に当てはまる内容を、<strong>二十字以上二十五字以内</strong>の現代語で書きなさい。`,
+    conditionText: `「男は自分がすでに笠を（　　　　　　　　　　）。」　※句読点も一字とする。（　）の中だけを書いて文字数を数えよう。`,
+    placeholder: `例：かぶっていることに……`,
+    minChars: 20,
+    maxChars: 25,
+    targetDesc: `目標：20〜25字以内`,
+    hint: `男は最初「笠をかぶりて家を出でむとしけるに」、ふと「笠を忘れた」と思って家中を探し、妻に「どこにあるか」と尋ねました。妻は男の頭のどこを見て答えたでしょう？「すでに笠を〇〇しているのに気づかず△△していたから」という流れで20〜25字にまとめよう！`,
+    modelAnswer: `かぶっていることに気づかないで、探していたから（23字）`,
+    tips: [
+      `書き出しが「男は自分がすでに笠を〜」となっているので、それに自然につながる言葉（「かぶっていることに〜」）から書き始めます。`,
+      `なぜ笑ったのかという「理由」を聞く問題なので、文の終わりが「〜から」とつながるか（全体の文の終わりに「。」があるのでかっこ内に無理に「。」を入れなくてよいか）を確認しましょう。`,
+      `別解として「かぶっているのに気づかず探していたから」（21字）でも正解です。`
+    ],
+    checkpoint: `空欄の前後がすでに与えられている記述問題では、自分の書いた答えを当てはめて声に出さず頭の中で読み通し、日本語として変なつながりがないか確かめましょう。`
+  },
+  {
+    id: 12,
+    shortCat: `条件作文`,
+    category: `第5分野：条件付きミニ作文`,
+    type: `written`,
+    passageKey: `modern`,
+    prompt: `第3分野（現代文）の文章を踏まえ、あなたが「文章を読む時間」を大切にするために心がけたいこと、またはその理由を、条件にしたがって<strong>四十字以上五十字以内</strong>で書きなさい。`,
+    conditionText: `条件：①「想像」または「気持ち」のどちらかを使うこと。②句読点も一字とし、一文または二文で書くこと。`,
+    placeholder: `ここに40〜50字で自分の考えを書いてみよう`,
+    minChars: 40,
+    maxChars: 50,
+    targetDesc: `目標：40〜50字以内`,
+    hint: `まずは「①結論（何を心がけたいか）」を決め、次に「②理由・どうなりたいか」をつなげるときれいに40〜50字になります。最後に条件の言葉（「想像」か「気持ち」）が入っているか、文字数カウンターで40〜50字におさまっているかチェックしよう！`,
+    modelAnswer: `登場人物の気持ちを想像しながら本を読み、相手の立場になって考える力を少しずつ育てていきたい。（46字）`,
+    tips: [
+      `【組み立ての型】「（どんな読み方をするか）＋（なぜ大切か／どうなりたいか）」の2つのパーツに分けると、中学生でも迷わず45字前後でまとまります。`,
+      `解答例では「気持ち」「想像」の言葉をしっかり入れて、本文第3段落の内容（「相手の立場に立って気持ちを推し量る力」）とも結びつけています。`,
+      `文字数が足りないときは「たとえば毎日少しずつ〜」「スマホを見る時間を減らして〜」のように具体的な行動を1つ足すと調整しやすいです。`
+    ],
+    checkpoint: `作文・条件記述で一番もったいないのは「条件の言葉を入れ忘れること」と「字数オーバー・不足」です。書き終わったら必ず①字数②指定語句③誤字脱字の3つを見直しましょう！`
+  }
+];
+
+let appState = {
+  currentPos: 0,
+  mode: `all`,
+  answers: {},
+  writtenTexts: {},
+  writtenEval: {},
+  hintsShown: {},
+  expsShown: {},
+  passageCollapsed: false
+};
+
+let resetArmed = false;
+
+function escapeHtml(str) {
+  return String(str)
+    .replace(/&/g, `&amp;`)
+    .replace(/</g, `&lt;`)
+    .replace(/>/g, `&gt;`);
+}
+
+function getActiveQuestionIds() {
+  if (appState.mode === `review`) {
+    return QUESTIONS.filter(function(q) {
+      return isQuestionWrongOrReview(q.id);
+    }).map(function(q) {
+      return q.id;
+    });
+  }
+  return QUESTIONS.map(function(q) {
+    return q.id;
+  });
+}
+
+function isQuestionDone(id) {
+  const q = QUESTIONS.find(function(item) { return item.id === id; });
+  if (!q) return false;
+  if (q.type === `choice`) {
+    return Boolean(appState.answers[id]);
+  }
+  return Boolean(appState.writtenEval[id]);
+}
+
+function isQuestionOk(id) {
+  const q = QUESTIONS.find(function(item) { return item.id === id; });
+  if (!q) return false;
+  if (q.type === `choice`) {
+    return appState.answers[id] === q.answer;
+  }
+  return appState.writtenEval[id] === `ok`;
+}
+
+function isQuestionWrongOrReview(id) {
+  const q = QUESTIONS.find(function(item) { return item.id === id; });
+  if (!q) return false;
+  if (q.type === `choice`) {
+    return Boolean(appState.answers[id]) && appState.answers[id] !== q.answer;
+  }
+  return appState.writtenEval[id] === `ng`;
+}
+
+async function saveState() {
+  try {
+    if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+      await window.notebookAppApi.setAppState(appState);
+    }
+  } catch (err) {
+    // Fail gracefully if host API unavailable
+  }
+}
+
+function updateSummaryAndMap() {
+  let doneCount = 0;
+  let okCount = 0;
+  let reviewCount = 0;
+
+  QUESTIONS.forEach(function(q) {
+    if (isQuestionDone(q.id)) doneCount++;
+    if (isQuestionOk(q.id)) okCount++;
+    if (isQuestionWrongOrReview(q.id)) reviewCount++;
+  });
+
+  const doneEl = document.getElementById(`done-count`);
+  const okEl = document.getElementById(`ok-count`);
+  const revEl = document.getElementById(`review-count`);
+  const revBtnNum = document.getElementById(`review-btn-num`);
+  const fillEl = document.getElementById(`progress-fill`);
+  const barEl = document.getElementById(`progress-bar`);
+  const modeInd = document.getElementById(`mode-indicator`);
+  const btnAll = document.getElementById(`btn-mode-all`);
+  const btnRev = document.getElementById(`btn-mode-review`);
+
+  if (doneEl) doneEl.textContent = String(doneCount);
+  if (okEl) okEl.textContent = String(okCount);
+  if (revEl) revEl.textContent = String(reviewCount);
+  if (revBtnNum) revBtnNum.textContent = String(reviewCount);
+  if (fillEl) fillEl.style.width = `${Math.round((doneCount / QUESTIONS.length) * 100)}%`;
+  if (barEl) barEl.setAttribute(`aria-valuenow`, String(doneCount));
+
+  if (modeInd) {
+    modeInd.textContent = appState.mode === `review`
+      ? `学習モード：間違えた・要復習の問題 (${reviewCount}問)`
+      : `学習モード：全12問チャレンジ`;
+  }
+
+  if (btnAll && btnRev) {
+    if (appState.mode === `all`) {
+      btnAll.classList.add(`btn-primary`);
+      btnRev.classList.remove(`btn-accent-active`);
+    } else {
+      btnAll.classList.remove(`btn-primary`);
+      btnRev.classList.add(`btn-accent-active`);
+    }
+  }
+
+  // Render jump map
+  const mapGrid = document.getElementById(`q-map-grid`);
+  if (mapGrid) {
+    const activeIds = getActiveQuestionIds();
+    const currentId = activeIds[appState.currentPos];
+    let html = ``;
+    QUESTIONS.forEach(function(q) {
+      const ok = isQuestionOk(q.id);
+      const ng = isQuestionWrongOrReview(q.id);
+      const isCur = currentId === q.id;
+      let cls = `q-nav-btn`;
+      if (isCur) cls += ` is-current`;
+      if (ok) cls += ` is-ok`;
+      else if (ng) cls += ` is-ng`;
+
+      html += `<button type="button" class="${cls}" onclick="jumpToQuestion(${q.id})" aria-label="第${q.id}問 ${q.shortCat}">
+        <span class="q-nav-num">Q${q.id}</span>
+        <span class="q-nav-cat">${q.shortCat}</span>
+      </button>`;
+    });
+    mapGrid.innerHTML = html;
+  }
+
+  // Completion banner
+  const compArea = document.getElementById(`completion-area`);
+  if (compArea) {
+    if (doneCount === QUESTIONS.length && appState.mode === `all`) {
+      const msg = reviewCount === 0
+        ? `全12問すべてクリアしました！基本がとてもよく身についています。この調子で仕上げの過去問にも挑戦してみましょう。`
+        : `全12問ひととおり取り組みました！（正解・できた：${okCount}問 ／ 要復習：${reviewCount}問）「間違えた問題だけ復習」ボタンを押して、まちがえた問題をなくしましょう。`;
+      compArea.innerHTML = `<section class="summary-banner" aria-label="完了メッセージ">
+        <div>
+          <h2>全12問 完了おつかれさまでした！</h2>
+          <p>${msg}</p>
+        </div>
+        ${reviewCount > 0 ? `<button type="button" class="btn btn-accent-active" onclick="setMode('review')">間違えた問題だけ復習する (${reviewCount}問)</button>` : ``}
+      </section>`;
+    } else {
+      compArea.innerHTML = ``;
+    }
+  }
+}
+
+function buildPassageHTML(passageKey) {
+  const p = PASSAGES[passageKey];
+  if (!p) return ``;
+  let parasHtml = ``;
+  p.paragraphs.forEach(function(para) {
+    parasHtml += `<p class="passage-para"><span class="para-num">${para.num}</span>${para.html}</p>`;
+  });
+  const collapsedClass = appState.passageCollapsed ? ` is-collapsed` : ``;
+  const toggleLabel = appState.passageCollapsed ? `課題文を開く` : `閉じる`;
+  return `<aside class="passage-panel${collapsedClass}" id="passage-panel" aria-label="${p.title}">
+    <div class="passage-top">
+      <h2 class="passage-title">${p.title}</h2>
+      <button type="button" class="btn btn-subtle passage-toggle-btn" onclick="togglePassage()">${toggleLabel}</button>
+    </div>
+    <div class="passage-body">${parasHtml}</div>
+    <div class="passage-notes">${p.notes}</div>
+  </aside>`;
+}
+
+function buildChoiceExplanationHTML(q, chosenKey) {
+  const isOk = chosenKey === q.answer;
+  const verdictCls = isOk ? `is-ok` : `is-ng`;
+  const panelCls = isOk ? `` : ` is-wrong-panel`;
+  const verdictText = isOk
+    ? `〇 正解です！（答え：${q.answer}）`
+    : `✕ 惜しい！もう一度確認しよう（あなたの答え：${chosenKey} ／ 正解：${q.answer}）`;
+
+  let othersHtml = ``;
+  q.others.forEach(function(line) {
+    othersHtml += `<li>${line}</li>`;
+  });
+
+  return `<div class="exp-panel${panelCls}">
+    <div class="exp-verdict ${verdictCls}">${verdictText}</div>
+    <div class="exp-block">
+      <span class="exp-block-title">1. 正解の理由</span>
+      <p>${q.reason}</p>
+    </div>
+    <div class="exp-block">
+      <span class="exp-block-title">2. 他の選択肢がなぜ違うか</span>
+      <ul>${othersHtml}</ul>
+    </div>
+    <div class="exp-block">
+      <span class="exp-block-title is-point">3. テスト本番でのチェックポイント</span>
+      <p>${q.checkpoint}</p>
+    </div>
+    <div class="retry-row">
+      <button type="button" class="btn btn-subtle" onclick="retryChoice(${q.id})">この問題を解き直す</button>
+    </div>
+  </div>`;
+}
+
+function buildWrittenExplanationHTML(q) {
+  let tipsHtml = ``;
+  q.tips.forEach(function(line) {
+    tipsHtml += `<li>${line}</li>`;
+  });
+  const evalState = appState.writtenEval[q.id];
+  return `<div class="exp-panel">
+    <div class="exp-verdict is-model">解答例と書き方のコツ</div>
+    <div class="model-answer-box">${q.modelAnswer}</div>
+    <div class="exp-block">
+      <span class="exp-block-title">1. 書き方のステップ・ポイント</span>
+      <ul>${tipsHtml}</ul>
+    </div>
+    <div class="exp-block">
+      <span class="exp-block-title is-point">2. テスト本番でのチェックポイント</span>
+      <p>${q.checkpoint}</p>
+    </div>
+    <div class="self-eval-row">
+      <span class="self-eval-prompt">できばえを記録しよう：</span>
+      <button type="button" class="btn ${evalState === 'ok' ? 'btn-positive' : ''}" onclick="markWritten(${q.id}, 'ok')">〇 書けた！</button>
+      <button type="button" class="btn ${evalState === 'ng' ? 'btn-accent-active' : ''}" onclick="markWritten(${q.id}, 'ng')">△ 復習リストへ</button>
+    </div>
+  </div>`;
+}
+
+function getCharBadgeInfo(q, text) {
+  const len = text.length;
+  let cls = `char-counter`;
+  if (q.minChars > 0 && len > 0) {
+    if (len >= q.minChars && len <= q.maxChars) {
+      cls += ` in-range`;
+    } else if (len > q.maxChars) {
+      cls += ` over-range`;
+    }
+  } else if (q.minChars === 0 && len > q.maxChars) {
+    cls += ` over-range`;
+  }
+  return { cls: cls, label: `現在 ${len} 字（${q.targetDesc}）` };
+}
+
+function renderCurrentQuestion() {
+  const stage = document.getElementById(`question-stage`);
+  if (!stage) return;
+
+  const activeIds = getActiveQuestionIds();
+
+  if (appState.mode === `review` && activeIds.length === 0) {
+    stage.innerHTML = `<div class="empty-review">
+      <h2>復習が必要な問題はありません！</h2>
+      <p>間違えた問題・要復習の問題がすべてクリアされたか、まだ復習対象がありません。全12問モードで他の問題にもチャレンジしましょう。</p>
+      <button type="button" class="btn btn-primary" onclick="setMode('all')">全12問モードに戻る</button>
+    </div>`;
+    updateSummaryAndMap();
+    return;
+  }
+
+  if (appState.currentPos >= activeIds.length) {
+    appState.currentPos = activeIds.length - 1;
+  }
+  if (appState.currentPos < 0) {
+    appState.currentPos = 0;
+  }
+
+  const currentId = activeIds[appState.currentPos];
+  const q = QUESTIONS.find(function(item) { return item.id === currentId; });
+  if (!q) return;
+
+  const ok = isQuestionOk(q.id);
+  const ng = isQuestionWrongOrReview(q.id);
+  let statusText = `未解答`;
+  let statusCls = `q-status-pill`;
+  if (ok) {
+    statusText = `〇 正解・できた`;
+    statusCls += ` is-ok`;
+  } else if (ng) {
+    statusText = `△ 要復習`;
+    statusCls += ` is-ng`;
+  }
+
+  let interactiveHtml = ``;
+  if (q.type === `choice`) {
+    const chosen = appState.answers[q.id] || ``;
+    let choicesHtml = ``;
+    q.choices.forEach(function(ch) {
+      let btnCls = `choice-btn`;
+      let tag = ``;
+      if (chosen) {
+        if (ch.key === q.answer) {
+          btnCls += ` is-correct`;
+          tag = `<span class="choice-result-tag">〇 正解</span>`;
+        } else if (ch.key === chosen) {
+          btnCls += ` is-wrong`;
+          tag = `<span class="choice-result-tag">✕ あなたの選択</span>`;
+        }
+      }
+      const disabledAttr = chosen ? ` disabled` : ``;
+      choicesHtml += `<button type="button" class="${btnCls}" onclick="selectChoice(${q.id}, '${ch.key}')"${disabledAttr}>
+        <span class="choice-key">${ch.key}</span>
+        <span class="choice-text">${ch.html}</span>
+        ${tag}
+      </button>`;
+    });
+
+    const expHtml = chosen ? buildChoiceExplanationHTML(q, chosen) : ``;
+    interactiveHtml = `<div class="choices-list">${choicesHtml}</div>${expHtml}`;
+  } else {
+    const savedText = appState.writtenTexts[q.id] || ``;
+    const hintOpen = Boolean(appState.hintsShown[q.id]);
+    const expOpen = Boolean(appState.expsShown[q.id]);
+    const badgeInfo = getCharBadgeInfo(q, savedText);
+
+    const hintBtnText = hintOpen ? `考えるヒントを隠す` : `考えるヒントを見る`;
+    const expBtnText = expOpen ? `解答例とコツを隠す` : `解答例と書き方のコツを見る`;
+
+    const hintHtml = hintOpen ? `<div class="hint-box">
+      <div class="hint-title">考えるヒント（どこを読むか・条件の確認）</div>
+      <div>${q.hint}</div>
+    </div>` : ``;
+
+    const expHtml = expOpen ? buildWrittenExplanationHTML(q) : ``;
+
+    interactiveHtml = `<div class="q-condition-box">${q.conditionText}</div>
+      <div class="written-area">
+        <div class="input-label-row">
+          <label for="written-input-${q.id}" class="input-label">あなたの答え（下書きメモ）</label>
+          <span class="${badgeInfo.cls}" id="char-counter-${q.id}">${badgeInfo.label}</span>
+        </div>
+        <textarea id="written-input-${q.id}" class="written-textarea" placeholder="${q.placeholder}" oninput="onWrittenInput(${q.id}, this.value)">${escapeHtml(savedText)}</textarea>
+        <div class="written-actions">
+          <button type="button" class="btn" onclick="toggleHint(${q.id})">${hintBtnText}</button>
+          <button type="button" class="btn btn-primary" onclick="toggleWrittenExp(${q.id})">${expBtnText}</button>
+        </div>
+        ${hintHtml}
+        ${expHtml}
+      </div>`;
+  }
+
+  const prevDisabled = appState.currentPos <= 0 ? ` disabled` : ``;
+  const nextDisabled = appState.currentPos >= activeIds.length - 1 ? ` disabled` : ``;
+  const posLabel = `問題 ${appState.currentPos + 1} / ${activeIds.length}`;
+
+  const cardHtml = `<section class="question-card" aria-label="第${q.id}問">
+    <div class="q-meta-row">
+      <div class="q-meta-left">
+        <span class="q-index-tag">Q${String(q.id).padStart(2, '0')} / 12</span>
+        <span class="q-category-tag">${q.category}</span>
+      </div>
+      <span class="${statusCls}">${statusText}</span>
+    </div>
+    <p class="q-prompt">${q.prompt}</p>
+    ${q.sentence ? `<div class="q-sentence-box">${q.sentence}</div>` : ``}
+    ${interactiveHtml}
+    <div class="q-footer-nav">
+      <button type="button" class="btn" onclick="moveQuestion(-1)"${prevDisabled}>← 前の問題</button>
+      <span class="progress-numbers">${posLabel}</span>
+      <button type="button" class="btn btn-primary" onclick="moveQuestion(1)"${nextDisabled}>次の問題へ →</button>
+    </div>
+  </section>`;
+
+  if (q.passageKey) {
+    stage.innerHTML = `<div class="workspace-split">
+      ${buildPassageHTML(q.passageKey)}
+      ${cardHtml}
+    </div>`;
+  } else {
+    stage.innerHTML = `<div class="workspace-single">
+      ${cardHtml}
+    </div>`;
+  }
+
+  updateSummaryAndMap();
+}
+
+function selectChoice(qId, choiceKey) {
+  appState.answers[qId] = choiceKey;
+  saveState();
+  renderCurrentQuestion();
+}
+
+function retryChoice(qId) {
+  delete appState.answers[qId];
+  saveState();
+  renderCurrentQuestion();
+}
+
+function onWrittenInput(qId, val) {
+  appState.writtenTexts[qId] = val;
+  const q = QUESTIONS.find(function(item) { return item.id === qId; });
+  const counterEl = document.getElementById(`char-counter-${qId}`);
+  if (q && counterEl) {
+    const info = getCharBadgeInfo(q, val);
+    counterEl.className = info.cls;
+    counterEl.textContent = info.label;
+  }
+  saveState();
+}
+
+function toggleHint(qId) {
+  appState.hintsShown[qId] = !appState.hintsShown[qId];
+  saveState();
+  renderCurrentQuestion();
+}
+
+function toggleWrittenExp(qId) {
+  appState.expsShown[qId] = !appState.expsShown[qId];
+  saveState();
+  renderCurrentQuestion();
+}
+
+function markWritten(qId, evalVal) {
+  appState.writtenEval[qId] = evalVal;
+  saveState();
+  renderCurrentQuestion();
+}
+
+function togglePassage() {
+  appState.passageCollapsed = !appState.passageCollapsed;
+  saveState();
+  renderCurrentQuestion();
+}
+
+function moveQuestion(delta) {
+  const activeIds = getActiveQuestionIds();
+  const nextPos = appState.currentPos + delta;
+  if (nextPos >= 0 && nextPos < activeIds.length) {
+    appState.currentPos = nextPos;
+    saveState();
+    renderCurrentQuestion();
+    window.scrollTo({ top: 0, behavior: `smooth` });
+  }
+}
+
+function jumpToQuestion(qId) {
+  if (appState.mode === `review`) {
+    const revIds = getActiveQuestionIds();
+    const idx = revIds.indexOf(qId);
+    if (idx === -1) {
+      appState.mode = `all`;
+      appState.currentPos = QUESTIONS.findIndex(function(q) { return q.id === qId; });
+    } else {
+      appState.currentPos = idx;
+    }
+  } else {
+    appState.currentPos = QUESTIONS.findIndex(function(q) { return q.id === qId; });
+  }
+  saveState();
+  renderCurrentQuestion();
+}
+
+function setMode(newMode) {
+  appState.mode = newMode;
+  appState.currentPos = 0;
+  saveState();
+  renderCurrentQuestion();
+}
+
+function handleResetClick(btn) {
+  if (!btn) return;
+  if (!resetArmed) {
+    resetArmed = true;
+    btn.textContent = `もう一度押すとリセット`;
+    btn.classList.add(`btn-accent-active`);
+    setTimeout(function() {
+      if (resetArmed) {
+        resetArmed = false;
+        const b = document.getElementById(`btn-reset-all`);
+        if (b) {
+          b.textContent = `記録をリセット`;
+          b.classList.remove(`btn-accent-active`);
+        }
+      }
+    }, 4000);
+    return;
+  }
+
+  resetArmed = false;
+  btn.textContent = `記録をリセット`;
+  btn.classList.remove(`btn-accent-active`);
+
+  appState = {
+    currentPos: 0,
+    mode: `all`,
+    answers: {},
+    writtenTexts: {},
+    writtenEval: {},
+    hintsShown: {},
+    expsShown: {},
+    passageCollapsed: false
+  };
+  saveState();
+  renderCurrentQuestion();
+}
+
+async function initApp() {
+  try {
+    if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+      const saved = await window.notebookAppApi.getAppState();
+      if (saved && typeof saved === `object`) {
+        appState = {
+          currentPos: typeof saved.currentPos === `number` ? saved.currentPos : 0,
+          mode: saved.mode === `review` ? `review` : `all`,
+          answers: saved.answers && typeof saved.answers === `object` ? saved.answers : {},
+          writtenTexts: saved.writtenTexts && typeof saved.writtenTexts === `object` ? saved.writtenTexts : {},
+          writtenEval: saved.writtenEval && typeof saved.writtenEval === `object` ? saved.writtenEval : {},
+          hintsShown: saved.hintsShown && typeof saved.hintsShown === `object` ? saved.hintsShown : {},
+          expsShown: saved.expsShown && typeof saved.expsShown === `object` ? saved.expsShown : {},
+          passageCollapsed: Boolean(saved.passageCollapsed)
+        };
+      }
+    }
+  } catch (err) {
+    // Proceed with empty default state
+  }
+
+  renderCurrentQuestion();
+
+  try {
+    if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+      window.notebookAppApi.notifyAppReady();
+    }
+  } catch (err) {
+    // Ignore if outside host iframe
+  }
+}
+
+initApp();
+</script>
+ </body>
+</html>
