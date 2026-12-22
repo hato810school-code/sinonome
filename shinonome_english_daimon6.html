@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>松山東雲高等学校 推薦入試【英語】大問(六) 読解長文対策問題演習</title>
+<style>
+  :root {
+    --primary: #1e40af;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --accent-light: #f0fdfa;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #cbd5e1;
+    --correct: #15803d;
+    --correct-bg: #dcfce7;
+    --wrong: #b91c1c;
+    --wrong-bg: #fee2e2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.78;
+    margin: 0;
+    padding: 20px;
+  }
+  .container {
+    max-width: 1140px;
+    margin: 0 auto;
+  }
+  header {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: #fff;
+    padding: 24px 28px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.15);
+  }
+  header h1 {
+    margin: 0 0 8px 0;
+    font-size: 1.4rem;
+  }
+  header p {
+    margin: 0;
+    font-size: 0.94rem;
+    opacity: 0.92;
+  }
+  .status-bar {
+    position: sticky;
+    top: 10px;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(6px);
+    border: 1.5px solid var(--primary);
+    border-radius: 10px;
+    padding: 12px 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  }
+  .score-summary {
+    font-weight: bold;
+    font-size: 1.05rem;
+    color: var(--primary);
+  }
+  .score-summary span {
+    display: inline-block;
+    margin-right: 14px;
+  }
+  .btn-reset-top {
+    background: #e2e8f0;
+    color: #334155;
+    border: none;
+    border-radius: 6px;
+    padding: 7px 14px;
+    font-size: 0.88rem;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  .btn-reset-top:hover {
+    background: #cbd5e1;
+  }
+  .point-box {
+    background: var(--accent-light);
+    border-left: 5px solid var(--accent);
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+  }
+  .point-box h2 {
+    margin: 0 0 8px 0;
+    font-size: 1.05rem;
+    color: var(--accent);
+  }
+  .point-box ul {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 0.94rem;
+  }
+  .section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+  }
+  .section-title {
+    font-size: 1.08rem;
+    font-weight: bold;
+    color: var(--primary);
+    border-bottom: 2px solid var(--primary-light);
+    padding-bottom: 8px;
+    margin: 0 0 18px 0;
+  }
+  .split-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+    gap: 22px;
+    align-items: start;
+  }
+  .passage-col {
+    position: sticky;
+    top: 72px;
+    z-index: 40;
+    background: #f8fafc;
+    border: 1.5px solid #93c5fd;
+    border-radius: 10px;
+    padding: 18px;
+    max-height: calc(100vh - 96px);
+    overflow-y: auto;
+  }
+  .passage-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #bfdbfe;
+  }
+  .passage-title {
+    font-weight: bold;
+    color: var(--primary);
+    font-size: 0.96rem;
+  }
+  .toggle-passage-btn {
+    display: none;
+  }
+  .passage-body {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 0.99rem;
+    line-height: 1.88;
+    color: #0f172a;
+  }
+  .para-row {
+    margin-bottom: 14px;
+    text-indent: 0;
+  }
+  .para-num {
+    display: inline-block;
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-weight: bold;
+    font-size: 0.85rem;
+    color: #fff;
+    background: var(--primary);
+    width: 22px;
+    height: 22px;
+    line-height: 22px;
+    text-align: center;
+    border-radius: 50%;
+    margin-right: 6px;
+  }
+  .marker-tag {
+    display: inline-block;
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size: 0.8rem;
+    font-weight: bold;
+    background: #dbeafe;
+    color: #1e3a8a;
+    padding: 0 6px;
+    border-radius: 4px;
+    margin: 0 2px;
+  }
+  .notes-box {
+    margin-top: 14px;
+    padding-top: 10px;
+    border-top: 1px dashed #93c5fd;
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size: 0.84rem;
+    color: #334155;
+    line-height: 1.65;
+  }
+  .questions-col {
+    min-width: 0;
+  }
+  @media (max-width: 900px) {
+    .split-layout {
+      grid-template-columns: 1fr;
+    }
+    .passage-col {
+      position: sticky;
+      top: 66px;
+      z-index: 90;
+      background: #f1f5f9;
+      padding: 12px 14px;
+      max-height: 38vh;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    .passage-col.collapsed .passage-body,
+    .passage-col.collapsed .notes-box {
+      display: none;
+    }
+    .passage-col.collapsed .passage-header {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+    .toggle-passage-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--primary);
+      border: 1px solid #93c5fd;
+      border-radius: 5px;
+      padding: 2px 9px;
+      font-size: 0.78rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+  }
+  .q-item {
+    padding: 16px 0;
+    border-bottom: 1px dashed #e2e8f0;
+  }
+  .q-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+  .q-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+  }
+  .q-num {
+    font-weight: bold;
+    color: var(--primary);
+    font-size: 1.05rem;
+  }
+  .q-theme {
+    font-size: 0.82rem;
+    color: var(--muted);
+    margin-left: 8px;
+  }
+  .q-badge {
+    font-size: 0.8rem;
+    font-weight: bold;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: #f1f5f9;
+    color: var(--muted);
+  }
+  .q-badge.ok {
+    background: var(--correct-bg);
+    color: var(--correct);
+  }
+  .q-badge.ng {
+    background: var(--wrong-bg);
+    color: var(--wrong);
+  }
+  .q-prompt {
+    font-size: 0.98rem;
+    margin-bottom: 10px;
+    line-height: 1.75;
+  }
+  .quote-box {
+    background: #eff6ff;
+    border-left: 4px solid var(--primary);
+    padding: 8px 12px;
+    margin: 8px 0 10px 0;
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 0.95rem;
+    color: #0f172a;
+    border-radius: 0 6px 6px 0;
+  }
+  .choices-preview {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin-bottom: 10px;
+    font-size: 0.94rem;
+    line-height: 1.7;
+  }
+  .checkbox-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 6px;
+  }
+  .checkbox-list label {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 0.94rem;
+    padding: 6px 10px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+  }
+  .checkbox-list label:hover {
+    background: #eff6ff;
+  }
+  .answer-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+  }
+  .ans-input, .ans-select {
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size: 0.95rem;
+    padding: 6px 10px;
+    border: 2px solid var(--primary);
+    border-radius: 6px;
+    background: #fff;
+    color: #0f172a;
+    outline: none;
+  }
+  .ans-input {
+    min-width: 240px;
+    flex: 1;
+    max-width: 440px;
+  }
+  .ans-select {
+    font-weight: bold;
+  }
+  .ans-input.is-correct, .ans-select.is-correct {
+    border-color: var(--correct);
+    background: var(--correct-bg);
+    color: var(--correct);
+  }
+  .ans-input.is-wrong, .ans-select.is-wrong {
+    border-color: var(--wrong);
+    background: var(--wrong-bg);
+    color: var(--wrong);
+  }
+  .btn-check {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 15px;
+    font-size: 0.88rem;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  .btn-check:hover {
+    background: #1d4ed8;
+  }
+  .btn-hint {
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 5px 11px;
+    font-size: 0.84rem;
+    cursor: pointer;
+  }
+  .btn-hint:hover {
+    background: #e2e8f0;
+  }
+  .hint-text {
+    display: none;
+    font-size: 0.88rem;
+    color: var(--accent);
+    background: var(--accent-light);
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin-top: 8px;
+    border-left: 3px solid var(--accent);
+  }
+  .feedback {
+    display: none;
+    margin-top: 12px;
+    padding: 14px 16px;
+    border-radius: 8px;
+    font-size: 0.93rem;
+    animation: fadeIn 0.2s ease-out;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .feedback.correct {
+    display: block;
+    background: var(--correct-bg);
+    color: #14532d;
+    border: 1px solid #86efac;
+  }
+  .feedback.wrong {
+    display: block;
+    background: var(--wrong-bg);
+    color: #7f1d1d;
+    border: 1px solid #fca5a5;
+  }
+  .exp-box {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px dashed rgba(0,0,0,0.15);
+    color: #1e293b;
+    font-size: 0.92rem;
+  }
+  .exp-step {
+    margin-bottom: 6px;
+  }
+  .exp-step:last-child {
+    margin-bottom: 0;
+  }
+  .exp-tag {
+    display: inline-block;
+    font-size: 0.76rem;
+    font-weight: bold;
+    padding: 1px 7px;
+    border-radius: 4px;
+    margin-right: 6px;
+    background: rgba(30, 64, 175, 0.1);
+    color: var(--primary);
+  }
+  .exp-point {
+    background: rgba(255, 255, 255, 0.75);
+    padding: 7px 11px;
+    border-radius: 6px;
+    margin-top: 8px;
+    border-left: 3px solid var(--primary);
+  }
+  .controls {
+    display: flex;
+    justify-content: center;
+    margin: 28px 0;
+  }
+  .btn-reset {
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #e2e8f0;
+    color: #334155;
+  }
+  .btn-reset:hover {
+    background: #cbd5e1;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>松山東雲高等学校 推薦入試【英語】大問(六) 読解長文対策問題演習</h1>
+    <p>テーマ：紙の本とデジタル読書（全6問／空所補充・語句選択・文挿入・接続表現・抜き出し・内容一致2つ選択）</p>
+  </header>
+
+  <div class="status-bar">
+    <div class="score-summary">
+      <span>解答済み：<strong id="answered-count">0</strong> / 6問</span>
+      <span>正解数：<strong id="correct-count">0</strong>問</span>
+    </div>
+    <button type="button" class="btn-reset-top" onclick="resetQuiz()">すべてリセット</button>
+  </div>
+
+  <div class="point-box">
+    <h2>大問(六) 読解長文を攻略するポイント</h2>
+    <ul>
+      <li><strong>段落ごとの役割をつかむ：</strong>「1段落：導入・問題提起」「2段落：比較（それぞれの強み）」「3段落：具体例（図書館の変化）」「4段落：結論・提案」の流れを意識すると、空所補充や文挿入が一気に解きやすくなります。</li>
+      <li><strong>接続表現に注目する：</strong><code>However,</code>（逆接）、<code>On the other hand,</code>（対比）、<code>For example,</code>（例示）、<code>Therefore,</code>（結論）は前後の論理関係のサインです。</li>
+      <li><strong>内容一致（2つ選択）は「言い換え」と「極端な表現」に注意：</strong><code>always</code> / <code>never</code> / <code>every</code> のような強い限定語が本文とズレていないか丁寧に照合しましょう。</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-title">【対策問題 大問(六)】次の英文は、陽菜 (Hina) が英語の授業で行ったプレゼンテーション原稿である。これを読んで、1〜6の問いに答えなさい。（1〜4はそれぞれ段落を示す番号である。）</div>
+
+    <div class="split-layout">
+      <div class="passage-col" id="passage-panel">
+        <div class="passage-header">
+          <div class="passage-title">【本文】（プレゼンテーション原稿・スクロール追従）</div>
+          <button type="button" class="toggle-passage-btn" onclick="togglePassage(this)">本文を折りたたむ</button>
+        </div>
+        <div class="passage-body">
+          <div class="para-row"><span class="para-num">1</span>Do you like reading paper books, or do you prefer digital devices like tablets? Today, I want to talk about reading habits and the future of books. In recent years, e-books and audiobooks have become more popular. Many students read stories on their smartphones during train rides. Because of this, some people worry that paper books will disappear.</div>
+          <div class="para-row"><span class="para-num">2</span>However, research shows that paper books and digital reading have different strengths. When people read on screens, they sometimes skim pages quickly and remember fewer details. On the other hand, holding a physical book helps some learners focus longer. At the same time, digital tools are helpful for students with poor eyesight because they can change the font size easily.</div>
+          <div class="para-row"><span class="para-num">3</span>Libraries are also changing to support both styles. Some schools now offer <span class="marker-tag">① (A)</span> so students can borrow e-books at home. In addition, many libraries still keep quiet reading rooms and host book clubs. Sharing ideas with friends makes reading more enjoyable and helps us understand other people's feelings.</div>
+          <div class="para-row"><span class="para-num">4</span>What kind of reading will we do in the future? It is <span class="marker-tag">② (B)</span> to say that one style is completely better than the other. What matters most is choosing the right tool for the purpose and keeping a healthy balance. <span class="marker-tag">③ (C)</span> we should spend less time looking at screens right before bed. Small daily choices can help us build a lifelong love of learning.</div>
+        </div>
+        <div class="notes-box">
+          <strong>(注)</strong> e-book 電子書籍　audiobook オーディオブック　skim ざっと目を通す　physical book 紙の本　poor eyesight 視力が弱いこと　font size 文字の大きさ　lifelong 生涯にわたる
+        </div>
+      </div>
+
+      <div class="questions-col">
+        <!-- 問1 -->
+        <div class="q-item"
+          data-mode="select"
+          data-ans="ア"
+          data-hint="空所 ① (A) の後ろにある「so students can borrow e-books at home（生徒が自宅で電子書籍を借りられるように）」に合うものを選びましょう。"
+          data-trans="本文（3段落）：Some schools now offer <strong>digital libraries</strong> so students can borrow e-books at home.<br>（いくつかの学校では、生徒が自宅で電子書籍を借りられるように、デジタル図書館を提供しています。）"
+          data-how="電子書籍（e-books）を自宅で借りるための仕組みなので、<strong>ア（digital libraries）</strong>が最も自然です。"
+          data-rule="【空所補充のコツ】<br>・直後の <code>so + 文</code>（結果・目的）に注目すると、入る語句が絞り込めます。">
+          <div class="q-header">
+            <div><span class="q-num">1</span><span class="q-theme">［空所補充・名詞句］</span></div>
+            <span class="q-badge">未解答</span>
+          </div>
+          <div class="q-prompt">本文中の <span class="marker-tag">① (A)</span> に入る最も適当なものを、次のア〜エの中から一つ選び、その記号を書け。</div>
+          <div class="choices-preview">
+            ア digital libraries<br>
+            イ paper dictionaries<br>
+            ウ school buses<br>
+            エ video games
+          </div>
+          <div class="answer-row">
+            <select class="ans-select" aria-label="1の解答">
+              <option value="">記号を選択</option>
+              <option value="ア">ア</option>
+              <option value="イ">イ</option>
+              <option value="ウ">ウ</option>
+              <option value="エ">エ</option>
+            </select>
+            <button type="button" class="btn-check" onclick="checkSelect(this)">判定する</button>
+            <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+          </div>
+          <div class="hint-text"></div>
+          <div class="feedback"></div>
+        </div>
+
+        <!-- 問2 -->
+        <div class="q-item"
+          data-mode="select"
+          data-ans="イ"
+          data-hint="次の文で「一番大切なのは、目的に合わせて適切なツールを選び、健全なバランスを保つことだ」と述べています。"
+          data-trans="本文（4段落）：It is <strong>hard</strong> to say that one style is completely better than the other.<br>（どちらか一方のスタイルがもう一方より完全に優れていると言うのは難しいです。）"
+          data-how="本文全体で「紙の本とデジタルのどちらにも強みがある」と説明しているため、「一方だけが完全に優れていると言うのは難しい」となる <strong>イ（hard）</strong>が正解です。"
+          data-rule="【形容詞選択のコツ】<br>・筆者の結論（バランスが大切）と矛盾しない語を選びましょう。">
+          <div class="q-header">
+            <div><span class="q-num">2</span><span class="q-theme">［空所補充・形容詞］</span></div>
+            <span class="q-badge">未解答</span>
+          </div>
+          <div class="q-prompt">本文中の <span class="marker-tag">② (B)</span> に入る最も適当な語を、次のア〜エの中から一つ選び、その記号を書け。</div>
+          <div class="choices-preview">
+            ア easy<br>
+            イ hard<br>
+            ウ noisy<br>
+            エ expensive
+          </div>
+          <div class="answer-row">
+            <select class="ans-select" aria-label="2の解答">
+              <option value="">記号を選択</option>
+              <option value="ア">ア</option>
+              <option value="イ">イ</option>
+              <option value="ウ">ウ</option>
+              <option value="エ">エ</option>
+            </select>
+            <button type="button" class="btn-check" onclick="checkSelect(this)">判定する</button>
+            <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+          </div>
+          <div class="hint-text"></div>
+          <div class="feedback"></div>
+        </div>
+
+        <!-- 問3 -->
+        <div class="q-item"
+          data-mode="select"
+          data-ans="イ"
+          data-hint="「例えば、目が疲れたときにはオーディオブックを聴くことが役に立つ」という具体例です。デジタル機器や目の話が出ている段落はどこでしょう？"
+          data-trans="挿入文：For example, listening to an audiobook can be useful when your eyes are tired.<br>（例えば、目が疲れているときには、オーディオブックを聴くことが役立ちます。）"
+          data-how="2段落は「紙の本とデジタル読書のそれぞれの強み」を述べており、最後で視力が弱い生徒にとってのデジタルツールの利点に触れているため、<strong>イ（2段落）</strong>の末尾に入れるのが最も自然です。"
+          data-rule="【文挿入のコツ】<br>・挿入文のキーワード（<code>audiobook</code>、<code>eyes are tired</code>）と関連が深い段落を探しましょう。">
+          <div class="q-header">
+            <div><span class="q-num">3</span><span class="q-theme">［文挿入・段落構成］</span></div>
+            <span class="q-badge">未解答</span>
+          </div>
+          <div class="q-prompt">次の英文を挿入するのに最も適当な段落を、ア〜エの中から一つ選び、その記号を書け。</div>
+          <div class="quote-box">For example, listening to an audiobook can be useful when your eyes are tired.</div>
+          <div class="choices-preview">
+            ア 1段落<br>
+            イ 2段落<br>
+            ウ 3段落<br>
+            エ 4段落
+          </div>
+          <div class="answer-row">
+            <select class="ans-select" aria-label="3の解答">
+              <option value="">記号を選択</option>
+              <option value="ア">ア</option>
+              <option value="イ">イ</option>
+              <option value="ウ">ウ</option>
+              <option value="エ">エ</option>
+            </select>
+            <button type="button" class="btn-check" onclick="checkSelect(this)">判定する</button>
+            <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+          </div>
+          <div class="hint-text"></div>
+          <div class="feedback"></div>
+        </div>
+
+        <!-- 問4 -->
+        <div class="q-item"
+          data-mode="select"
+          data-ans="エ"
+          data-hint="前の文は「健全なバランスを保つことが一番大切だ」、後ろの文は「私たちは寝る直前に画面を見る時間を減らすべきだ」です。因果関係・結論をつなぐ表現はどれですか？"
+          data-trans="本文（4段落）：What matters most is choosing the right tool for the purpose and keeping a healthy balance. <strong>Therefore,</strong> we should spend less time looking at screens right before bed."
+          data-how="「バランスを保つことが大切だ → <strong>したがって（だから）</strong>寝る前の画面時間を減らすべきだ」という論理関係になるため、<strong>エ（Therefore,）</strong>が正解です。"
+          data-rule="【接続表現の整理】<br>・<code>For example,</code>（例示）／ <code>However,</code>（逆接）／ <code>In fact,</code>（実際は）／ <code>Therefore,</code>（したがって・結論）">
+          <div class="q-header">
+            <div><span class="q-num">4</span><span class="q-theme">［接続表現・論理］</span></div>
+            <span class="q-badge">未解答</span>
+          </div>
+          <div class="q-prompt">本文中の <span class="marker-tag">③ (C)</span> に入る最も適当な接続表現を、次のア〜エの中から一つ選び、その記号を書け。</div>
+          <div class="choices-preview">
+            ア For example,<br>
+            イ However,<br>
+            ウ In fact,<br>
+            エ Therefore,
+          </div>
+          <div class="answer-row">
+            <select class="ans-select" aria-label="4の解答">
+              <option value="">記号を選択</option>
+              <option value="ア">ア</option>
+              <option value="イ">イ</option>
+              <option value="ウ">ウ</option>
+              <option value="エ">エ</option>
+            </select>
+            <button type="button" class="btn-check" onclick="checkSelect(this)">判定する</button>
+            <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+          </div>
+          <div class="hint-text"></div>
+          <div class="feedback"></div>
+        </div>
+
+        <!-- 問5 -->
+        <div class="q-item"
+          data-mode="writing"
+          data-ans="(a) change the font size　(b) eyes"
+          data-alt="(a) change the font size / (b) eyesight（または eyes）"
+          data-hint="2段落の最後の文「because they can 〜 easily」から (a) を、そして「視力・目」を表す語を (b) に入れましょう。"
+          data-trans="根拠（2段落）：<code>because they can change the font size easily.</code><br>解答例：(a) <code>change the font size</code>　(b) <code>eyes</code>"
+          data-how="Q: なぜデジタルツールは一部の生徒にとって役立つのですか？<br>A: 簡単に<strong>文字の大きさを変えること（change the font size）</strong>ができ、<strong>目（eyes）</strong>を休めたいときに本を聴くことができるからです。"
+          data-rule="【抜き出し・空所完成のコツ】<br>・設問の <code>can (a) easily</code> と同じ形（動詞の原形から始まる表現）を本文から探すと確実に拾えます。">
+          <div class="q-header">
+            <div><span class="q-num">5</span><span class="q-theme">［内容把握・語句抜き出し］</span></div>
+            <span class="q-badge">未解答</span>
+          </div>
+          <div class="q-prompt">次の質問と答えが本文の内容と一致するように、(a), (b) に当てはまる英語を書きなさい。</div>
+          <div class="quote-box">
+            Q: Why are digital tools helpful for some students?<br>
+            A: Because they can <strong>(a)</strong> easily and listen to books when they want to rest their <strong>(b)</strong>.
+          </div>
+          <div class="answer-row">
+            <input type="text" class="ans-input" placeholder="例：(a) change ... (b) ..." aria-label="5の解答">
+            <button type="button" class="btn-check" onclick="checkWriting(this)">模範解答を見る</button>
+            <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+          </div>
+          <div class="hint-text"></div>
+          <div class="feedback"></div>
+        </div>
+
+        <!-- 問6 -->
+        <div class="q-item"
+          data-mode="multi"
+          data-ans="イ,エ"
+          data-hint="アの「always（いつも）」、ウの「have stopped（やめてしまった）」、オの「never（決して〜ない）」、カの「more boring（より退屈になる）」が本文と合っているか確認しましょう。"
+          data-trans="各選択肢の正誤：<br>・ア ×（どちらか一方だけが優れているとは言えない）<br>・<strong>イ 〇</strong>（2段落：視力の弱い生徒は文字の大きさを簡単に変えられる）<br>・ウ ×（3段落：多くの図書館は読書会を開き続けている）<br>・<strong>エ 〇</strong>（2段落：画面で読むと内容をあまり覚えられないことがある）<br>・オ ×（本文にそのような主張はない）<br>・カ ×（3段落：友達とアイデアを共有すると読書がより楽しくなる）"
+          data-how="本文の内容と一致するものは <strong>イ</strong> と <strong>エ</strong> の2つです。"
+          data-rule="【2つ選択の鉄則】<br>・消去法で「本文と逆・言い過ぎ」の選択肢を確実に消していくと、正解の2つがくっきり残ります。">
+          <div class="q-header">
+            <div><span class="q-num">6</span><span class="q-theme">［内容一致・2つ選択］</span></div>
+            <span class="q-badge">未解答</span>
+          </div>
+          <div class="q-prompt">本文に書かれている内容と一致するものを、次のア〜カの中から<strong>二つ</strong>選び、その記号を書け。</div>
+          <div class="checkbox-list">
+            <label><input type="checkbox" value="ア"> ア Paper books are always better than digital tools for every student.</label>
+            <label><input type="checkbox" value="イ"> イ Changing the font size on digital devices can help people with weak eyesight.</label>
+            <label><input type="checkbox" value="ウ"> ウ School libraries have stopped hosting book clubs because of e-books.</label>
+            <label><input type="checkbox" value="エ"> エ Reading on screens can sometimes cause people to remember fewer details.</label>
+            <label><input type="checkbox" value="オ"> オ Hina thinks students should never use smartphones on trains.</label>
+            <label><input type="checkbox" value="カ"> カ Talking about books with friends makes reading more boring.</label>
+          </div>
+          <div class="answer-row">
+            <button type="button" class="btn-check" onclick="checkMulti(this)">判定する</button>
+            <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+          </div>
+          <div class="hint-text"></div>
+          <div class="feedback"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button type="button" class="btn-reset" onclick="resetQuiz()">解答をすべてリセットする</button>
+  </div>
+</div>
+
+<script>
+function buildExplanationHTML(item) {
+  const trans = item.dataset.trans;
+  const how = item.dataset.how;
+  const rule = item.dataset.rule;
+  return `
+    <div class="exp-box">
+      <div class="exp-step"><span class="exp-tag">根拠と訳</span><br>${trans}</div>
+      <div class="exp-step"><span class="exp-tag">解説</span><br>${how}</div>
+      <div class="exp-point">${rule}</div>
+    </div>
+  `;
+}
+
+function checkSelect(btn) {
+  const item = btn.closest('.q-item');
+  const select = item.querySelector('.ans-select');
+  const ans = item.dataset.ans;
+  const fb = item.querySelector('.feedback');
+  const badge = item.querySelector('.q-badge');
+
+  const userVal = select.value;
+  if (!userVal) {
+    select.focus();
+    return;
+  }
+
+  select.classList.remove('is-correct', 'is-wrong');
+  const expHTML = buildExplanationHTML(item);
+
+  if (userVal === ans) {
+    select.classList.add('is-correct');
+    badge.className = 'q-badge ok';
+    badge.textContent = '〇 正解';
+    fb.className = 'feedback correct';
+    fb.innerHTML = `<strong>〇 正解！</strong>（正解：<strong>${ans}</strong>）${expHTML}`;
+  } else {
+    select.classList.add('is-wrong');
+    badge.className = 'q-badge ng';
+    badge.textContent = '✕ 不正解';
+    fb.className = 'feedback wrong';
+    fb.innerHTML = `<strong>✕ 不正解</strong>（あなたの解答：<strong>${userVal}</strong> ／ 正解：<strong>${ans}</strong>）${expHTML}`;
+  }
+
+  item.dataset.solved = (userVal === ans) ? 'correct' : 'wrong';
+  updateScoreBar();
+}
+
+function checkMulti(btn) {
+  const item = btn.closest('.q-item');
+  const checked = Array.from(item.querySelectorAll('input[type="checkbox"]:checked')).map(c => c.value);
+  const ansList = item.dataset.ans.split(',');
+  const fb = item.querySelector('.feedback');
+  const badge = item.querySelector('.q-badge');
+  const expHTML = buildExplanationHTML(item);
+
+  if (checked.length === 0) {
+    fb.className = 'feedback wrong';
+    fb.innerHTML = '選択肢を2つ選んでから「判定する」を押してください。';
+    return;
+  }
+
+  const isCorrect = checked.length === ansList.length && checked.every(v => ansList.includes(v));
+  if (isCorrect) {
+    badge.className = 'q-badge ok';
+    badge.textContent = '〇 正解';
+    fb.className = 'feedback correct';
+    fb.innerHTML = `<strong>〇 正解！</strong>（正解：<strong>${ansList.join('・')}</strong>）${expHTML}`;
+  } else {
+    badge.className = 'q-badge ng';
+    badge.textContent = '✕ 不正解';
+    fb.className = 'feedback wrong';
+    fb.innerHTML = `<strong>✕ 不正解</strong>（あなたの選択：<strong>${checked.join('・')}</strong> ／ 正解：<strong>${ansList.join('・')}</strong>）${expHTML}`;
+  }
+
+  item.dataset.solved = isCorrect ? 'correct' : 'wrong';
+  updateScoreBar();
+}
+
+function checkWriting(btn) {
+  const item = btn.closest('.q-item');
+  const input = item.querySelector('.ans-input');
+  const ans = item.dataset.ans;
+  const alt = item.dataset.alt || '';
+  const fb = item.querySelector('.feedback');
+  const expHTML = buildExplanationHTML(item);
+
+  const userText = input.value.trim();
+  input.classList.remove('is-correct', 'is-wrong');
+
+  fb.className = 'feedback correct';
+  fb.innerHTML = `
+    <strong>【解答例】</strong><strong>${ans}</strong>
+    ${alt ? `<br><span style="font-size:0.88rem;">（別解例：${alt}）</span>` : ''}
+    ${userText ? `<br><span style="font-size:0.88rem;">（あなたの入力：${userText}）</span>` : ''}
+    ${expHTML}
+    <div style="margin-top:10px; display:flex; gap:8px; flex-wrap:wrap;">
+      <button type="button" class="btn-check" style="background:#15803d;" onclick="markSelf(this, true)">〇 できた</button>
+      <button type="button" class="btn-check" style="background:#b91c1c;" onclick="markSelf(this, false)">✕ やり直し</button>
+    </div>
+  `;
+
+  if (!item.dataset.solved) {
+    item.dataset.solved = 'pending';
+    updateScoreBar();
+  }
+}
+
+function markSelf(btn, isOk) {
+  const item = btn.closest('.q-item');
+  const input = item.querySelector('.ans-input');
+  const badge = item.querySelector('.q-badge');
+  input.classList.remove('is-correct', 'is-wrong');
+  if (isOk) {
+    input.classList.add('is-correct');
+    badge.className = 'q-badge ok';
+    badge.textContent = '〇 できた';
+    item.dataset.solved = 'correct';
+  } else {
+    input.classList.add('is-wrong');
+    badge.className = 'q-badge ng';
+    badge.textContent = '✕ やり直し';
+    item.dataset.solved = 'wrong';
+  }
+  updateScoreBar();
+}
+
+function togglePassage(btn) {
+  const panel = document.getElementById('passage-panel');
+  panel.classList.toggle('collapsed');
+  btn.textContent = panel.classList.contains('collapsed') ? '本文を開く' : '本文を折りたたむ';
+}
+
+function toggleHint(btn) {
+  const item = btn.closest('.q-item');
+  const hintBox = item.querySelector('.hint-text');
+  if (hintBox.style.display === 'block') {
+    hintBox.style.display = 'none';
+    btn.textContent = 'ヒントを見る';
+  } else {
+    hintBox.innerHTML = '💡 <strong>ヒント：</strong>' + item.dataset.hint;
+    hintBox.style.display = 'block';
+    btn.textContent = 'ヒントを隠す';
+  }
+}
+
+function updateScoreBar() {
+  const items = document.querySelectorAll('.q-item');
+  let answered = 0;
+  let correct = 0;
+
+  items.forEach(item => {
+    if (item.dataset.solved) {
+      answered++;
+      if (item.dataset.solved === 'correct') {
+        correct++;
+      }
+    }
+  });
+
+  document.getElementById('answered-count').textContent = answered;
+  document.getElementById('correct-count').textContent = correct;
+}
+
+function resetQuiz() {
+  document.querySelectorAll('.q-item').forEach(item => {
+    delete item.dataset.solved;
+    const sel = item.querySelector('.ans-select');
+    if (sel) {
+      sel.value = '';
+      sel.classList.remove('is-correct', 'is-wrong');
+    }
+    const inp = item.querySelector('.ans-input');
+    if (inp) {
+      inp.value = '';
+      inp.classList.remove('is-correct', 'is-wrong');
+    }
+    item.querySelectorAll('input[type="checkbox"]').forEach(c => c.checked = false);
+    const fb = item.querySelector('.feedback');
+    fb.className = 'feedback';
+    fb.innerHTML = '';
+    const badge = item.querySelector('.q-badge');
+    badge.className = 'q-badge';
+    badge.textContent = '未解答';
+    const hintBox = item.querySelector('.hint-text');
+    hintBox.style.display = 'none';
+    const hintBtn = item.querySelector('.btn-hint');
+    hintBtn.textContent = 'ヒントを見る';
+  });
+  updateScoreBar();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+</script>
+</body>
+</html>
