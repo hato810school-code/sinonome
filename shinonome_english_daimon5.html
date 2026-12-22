@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>松山東雲高等学校 推薦入試【英語】大問(五) 本番寄りの予想問題演習（スマホ利用時間と成績）</title>
+<style>
+  :root {
+    --primary: #1e40af;
+    --primary-light: #eff6ff;
+    --accent: #0f766e;
+    --accent-light: #f0fdfa;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #cbd5e1;
+    --correct: #15803d;
+    --correct-bg: #dcfce7;
+    --wrong: #b91c1c;
+    --wrong-bg: #fee2e2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.78;
+    margin: 0;
+    padding: 20px;
+  }
+  .container {
+    max-width: 1140px;
+    margin: 0 auto;
+  }
+  header {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: #fff;
+    padding: 24px 28px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.15);
+  }
+  header h1 {
+    margin: 0 0 8px 0;
+    font-size: 1.4rem;
+  }
+  header p {
+    margin: 0;
+    font-size: 0.94rem;
+    opacity: 0.92;
+  }
+  .status-bar {
+    position: sticky;
+    top: 10px;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(6px);
+    border: 1.5px solid var(--primary);
+    border-radius: 10px;
+    padding: 12px 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  }
+  .score-summary {
+    font-weight: bold;
+    font-size: 1.05rem;
+    color: var(--primary);
+  }
+  .score-summary span {
+    display: inline-block;
+    margin-right: 14px;
+  }
+  .btn-reset-top {
+    background: #e2e8f0;
+    color: #334155;
+    border: none;
+    border-radius: 6px;
+    padding: 7px 14px;
+    font-size: 0.88rem;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  .btn-reset-top:hover {
+    background: #cbd5e1;
+  }
+  .point-box {
+    background: var(--accent-light);
+    border-left: 5px solid var(--accent);
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+  }
+  .point-box h2 {
+    margin: 0 0 8px 0;
+    font-size: 1.05rem;
+    color: var(--accent);
+  }
+  .point-box ul {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 0.94rem;
+  }
+  .section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+  }
+  .section-title {
+    font-size: 1.08rem;
+    font-weight: bold;
+    color: var(--primary);
+    border-bottom: 2px solid var(--primary-light);
+    padding-bottom: 8px;
+    margin: 0 0 18px 0;
+  }
+  .split-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+    gap: 22px;
+    align-items: start;
+  }
+  .dialogue-col {
+    position: sticky;
+    top: 72px;
+    z-index: 40;
+    background: #f8fafc;
+    border: 1.5px solid #93c5fd;
+    border-radius: 10px;
+    padding: 18px;
+    max-height: calc(100vh - 96px);
+    overflow-y: auto;
+  }
+  .dialogue-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #bfdbfe;
+  }
+  .dialogue-title {
+    font-weight: bold;
+    color: var(--primary);
+    font-size: 0.96rem;
+  }
+  .toggle-dialogue-btn {
+    display: none;
+  }
+  .dialogue-body {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 0.98rem;
+    line-height: 1.85;
+    color: #0f172a;
+  }
+  .line-row {
+    margin-bottom: 10px;
+  }
+  .speaker {
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-weight: bold;
+    color: var(--primary);
+    margin-right: 4px;
+  }
+  .marker-tag {
+    display: inline-block;
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size: 0.78rem;
+    font-weight: bold;
+    background: #dbeafe;
+    color: #1e3a8a;
+    padding: 0 6px;
+    border-radius: 4px;
+    margin: 0 2px;
+  }
+  .notes-box {
+    margin-top: 14px;
+    padding-top: 10px;
+    border-top: 1px dashed #93c5fd;
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size: 0.84rem;
+    color: #334155;
+    line-height: 1.65;
+  }
+  .questions-col {
+    min-width: 0;
+  }
+  @media (max-width: 900px) {
+    .split-layout {
+      grid-template-columns: 1fr;
+    }
+    .dialogue-col {
+      position: sticky;
+      top: 66px;
+      z-index: 90;
+      background: #f1f5f9;
+      padding: 12px 14px;
+      max-height: 38vh;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    .dialogue-col.collapsed .dialogue-body,
+    .dialogue-col.collapsed .notes-box {
+      display: none;
+    }
+    .dialogue-col.collapsed .dialogue-header {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+    .toggle-dialogue-btn {
+      display: inline-block;
+      background: #fff;
+      color: var(--primary);
+      border: 1px solid #93c5fd;
+      border-radius: 5px;
+      padding: 2px 9px;
+      font-size: 0.78rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+  }
+  .q-item {
+    padding: 16px 0;
+    border-bottom: 1px dashed #e2e8f0;
+  }
+  .q-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+  .q-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+  }
+  .q-num {
+    font-weight: bold;
+    color: var(--primary);
+    font-size: 1.05rem;
+  }
+  .q-theme {
+    font-size: 0.82rem;
+    color: var(--muted);
+    margin-left: 8px;
+  }
+  .q-badge {
+    font-size: 0.8rem;
+    font-weight: bold;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: #f1f5f9;
+    color: var(--muted);
+  }
+  .q-badge.ok {
+    background: var(--correct-bg);
+    color: var(--correct);
+  }
+  .q-badge.ng {
+    background: var(--wrong-bg);
+    color: var(--wrong);
+  }
+  .q-prompt {
+    font-size: 0.98rem;
+    margin-bottom: 10px;
+    line-height: 1.75;
+  }
+  .choices-preview {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin-bottom: 10px;
+    font-size: 0.94rem;
+    line-height: 1.7;
+  }
+  .sub-q-block {
+    margin-bottom: 12px;
+    padding: 10px 12px;
+    background: #fafcff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+  }
+  .sub-q-block:last-of-type {
+    margin-bottom: 6px;
+  }
+  .sub-q-label {
+    font-weight: bold;
+    color: #0f172a;
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+  }
+  .answer-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+  }
+  .ans-input, .ans-select {
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size: 0.95rem;
+    padding: 6px 10px;
+    border: 2px solid var(--primary);
+    border-radius: 6px;
+    background: #fff;
+    color: #0f172a;
+    outline: none;
+  }
+  .ans-input {
+    min-width: 240px;
+    flex: 1;
+    max-width: 440px;
+  }
+  .ans-select {
+    font-weight: bold;
+  }
+  .ans-input.is-correct, .ans-select.is-correct {
+    border-color: var(--correct);
+    background: var(--correct-bg);
+    color: var(--correct);
+  }
+  .ans-input.is-wrong, .ans-select.is-wrong {
+    border-color: var(--wrong);
+    background: var(--wrong-bg);
+    color: var(--wrong);
+  }
+  .btn-check {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 15px;
+    font-size: 0.88rem;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  .btn-check:hover {
+    background: #1d4ed8;
+  }
+  .btn-hint {
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 5px 11px;
+    font-size: 0.84rem;
+    cursor: pointer;
+  }
+  .btn-hint:hover {
+    background: #e2e8f0;
+  }
+  .hint-text {
+    display: none;
+    font-size: 0.88rem;
+    color: var(--accent);
+    background: var(--accent-light);
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin-top: 8px;
+    border-left: 3px solid var(--accent);
+  }
+  .feedback {
+    display: none;
+    margin-top: 12px;
+    padding: 14px 16px;
+    border-radius: 8px;
+    font-size: 0.93rem;
+    animation: fadeIn 0.2s ease-out;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .feedback.correct {
+    display: block;
+    background: var(--correct-bg);
+    color: #14532d;
+    border: 1px solid #86efac;
+  }
+  .feedback.wrong {
+    display: block;
+    background: var(--wrong-bg);
+    color: #7f1d1d;
+    border: 1px solid #fca5a5;
+  }
+  .exp-box {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px dashed rgba(0,0,0,0.15);
+    color: #1e293b;
+    font-size: 0.92rem;
+  }
+  .exp-step {
+    margin-bottom: 6px;
+  }
+  .exp-step:last-child {
+    margin-bottom: 0;
+  }
+  .exp-tag {
+    display: inline-block;
+    font-size: 0.76rem;
+    font-weight: bold;
+    padding: 1px 7px;
+    border-radius: 4px;
+    margin-right: 6px;
+    background: rgba(30, 64, 175, 0.1);
+    color: var(--primary);
+  }
+  .exp-point {
+    background: rgba(255, 255, 255, 0.75);
+    padding: 7px 11px;
+    border-radius: 6px;
+    margin-top: 8px;
+    border-left: 3px solid var(--primary);
+  }
+  .controls {
+    display: flex;
+    justify-content: center;
+    margin: 28px 0;
+  }
+  .btn-reset {
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #e2e8f0;
+    color: #334155;
+  }
+  .btn-reset:hover {
+    background: #cbd5e1;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>松山東雲高等学校 推薦入試【英語】大問(五) 本番寄り予想問題演習</h1>
+    <p>テーマ：スマホ利用時間と成績の相関（約370語・全7問／空所補充・英作文・指示語説明・整序・内容選択・正誤判定）</p>
+  </header>
+
+  <div class="status-bar">
+    <div class="score-summary">
+      <span>解答済み：<strong id="answered-count">0</strong> / 7問</span>
+      <span>自己採点〇：<strong id="correct-count">0</strong>問</span>
+    </div>
+    <button type="button" class="btn-reset-top" onclick="resetQuiz()">すべてリセット</button>
+  </div>
+
+  <div class="point-box">
+    <h2>本番寄りの会話長文を攻略するポイント</h2>
+    <ul>
+      <li><strong>「相関（関係性）」と「原因・理由」を分けて読む：</strong>「利用時間が長いほど平均点が低い傾向がある」というデータ・事実と、「なぜそうなるか（睡眠時間や集中力の低下）」を混同しないようにしましょう。</li>
+      <li><strong>指示語・対比表現（however / while / that など）に注意：</strong>長くなるほど <code>that</code> や <code>it</code> が指す内容、意見の対比（使い方やルールづくり）が設問に直結します。</li>
+      <li><strong>記述・英作文は「誰が・どうする・なぜ」をシンプルに：</strong>中学で習う基本構文（<code>It is ... to do</code> / <code>make + O + C</code> / <code>stop ... from -ing</code> など）を組み合わせて確実に文を完成させましょう。</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-title">【予想問題 大問(五)】次の対話文は、翔太 (Shota) と美咲 (Misaki) が、学校の調査結果をもとにスマートフォンの利用時間とテストの成績の関係について話している場面です。これを読んで、1〜7の問いに答えなさい。</div>
+
+    <div class="split-layout">
+      <div class="dialogue-col" id="dialogue-panel">
+        <div class="dialogue-header">
+          <div class="dialogue-title">【対話文】（約370語・スクロール追従）</div>
+          <button type="button" class="toggle-dialogue-btn" onclick="toggleDialogue(this)">折りたたむ</button>
+        </div>
+        <div class="dialogue-body">
+          <div class="line-row"><span class="speaker">Misaki:</span> Shota, did you read the survey results from our student council last week?</div>
+          <div class="line-row"><span class="speaker">Shota:</span> Yes, I did. It was about how long junior high school students use smartphones every day and how it relates to their test scores.</div>
+          <div class="line-row"><span class="speaker">Misaki:</span> Right. The data showed that students who use smartphones for less than one hour a day have higher average scores than those who use them for more than three hours.</div>
+          <div class="line-row"><span class="speaker">Shota:</span> That surprised me at first, but I can understand why. When I spent too much time watching videos at night, <span class="marker-tag">①</span><u>私は朝起きるのがつらくなり、授業に集中できなかった。</u></div>
+          <div class="line-row"><span class="speaker">Misaki:</span> You're not alone. Many students say using smartphones late at night shortens their sleep time and makes them tired during school hours.</div>
+          <div class="line-row"><span class="speaker">Shota:</span> However, does a long smartphone time always mean bad grades? Some students who use smartphones for two hours get good scores because they manage their study time well.</div>
+          <div class="line-row"><span class="speaker">Misaki:</span> That's a good point. Correlation does not always mean one simple cause. Still, using smartphones without any rules can easily take time away from studying and sleeping, so <span class="marker-tag">(A)</span>.</div>
+          <div class="line-row"><span class="speaker">Shota:</span> I agree. Last month, I decided to put my smartphone in the living room at nine thirty every evening. <span class="marker-tag">②</span><u>That</u> helped me go to bed earlier and review my notes in the morning.</div>
+          <div class="line-row"><span class="speaker">Misaki:</span> Wow, that sounds effective! Have you ever tried using a study timer app, too?</div>
+          <div class="line-row"><span class="speaker">Shota:</span> No, I haven't, but I'd like to try one before the next exam. What about you, Misaki?</div>
+          <div class="line-row"><span class="speaker">Misaki:</span> I use a timer so I don't check messages while doing my homework. I think smartphones can be useful tools if we use them wisely.</div>
+          <div class="line-row"><span class="speaker">Shota:</span> True. Let's share these ideas at our next class meeting. <span class="marker-tag">③</span>( habits / our / improve / can / good / rules ).</div>
+          <div class="line-row"><span class="speaker">Misaki:</span> Definitely! <span class="marker-tag">④</span><u>スマホを上手に使って、次のテストでより良い点数をとれるようにしましょう。</u></div>
+        </div>
+        <div class="notes-box">
+          <strong>(注)</strong> survey 調査　student council 生徒会　relate to 〜と関係がある　average 平均の　shorten 短くする　manage 管理する　correlation 相関　effective 効果的な　wisely 賢く
+        </div>
+      </div>
+
+      <div class="questions-col">
+        <!-- 問1 -->
+        <div class="q-item"
+          data-mode="select"
+          data-ans="ウ"
+          data-hint="空所 (A) の直前は「ルールなしでスマホを使うと、勉強や睡眠の時間を簡単に奪ってしまう」という流れです。このあとに続く最も自然な結論を選びましょう。"
+          data-trans="空所 (A) の前後：ルールなしでスマホを使うと勉強や睡眠の時間が減りやすいので、だから〜。／美咲：それはいい考えね。先月、毎晩9時半にリビングにスマホを置くことにしたの。"
+          data-how="直後に翔太が「毎晩9時半にリビングにスマホを置くことにした」と具体例を挙げていることから、ルールを決める必要性に触れている <strong>ウ</strong> が最も自然です。"
+          data-rule="【空所補充のコツ】<br>・空所の<strong>直前（理由・前提）</strong>と<strong>直後（具体例・反応）</strong>の両方を見ると、文脈のつながりが明確になります。">
+          <div class="q-header">
+            <div><span class="q-num">1</span><span class="q-theme">［空所補充・文脈］</span></div>
+            <span class="q-badge">未解答</span>
+          </div>
+          <div class="q-prompt">対話文中の <span class="marker-tag">(A)</span> に当てはまる最も適当なものを、次のア〜エの中から一つ選びなさい。</div>
+          <div class="choices-preview">
+            ア we should never use smartphones for homework<br>
+            イ students in our school do not like taking tests<br>
+            ウ setting clear rules for smartphone use is important<br>
+            エ watching videos at night makes us wake up earlier
+          </div>
+          <div class="answer-row">
+            <select class="ans-select" aria-label="1の解答">
+              <option value="">記号を選択</option>
+              <option value="ア">ア</option>
+              <option value="イ">イ</option>
+              <option value="ウ">ウ</option>
+              <option value="エ">エ</option>
+            </select>
+            <button type="button" class="btn-check" onclick="checkSelect(this)">判定する</button>
+            <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+          </div>
+          <div class="hint-text"></div>
+          <div class="feedback"></div>
+        </div>
+
+        <!-- 問2 -->
+        <div class="q-item"
+          data-mode="writing"
+          data-ans="it became hard for me to wake up in the morning, and I couldn't concentrate in class."
+          data-alt="I had a hard time waking up in the morning and couldn't concentrate on my classes."
+          data-hint="「〜するのがつらくなった（it became hard/difficult for me to wake up ...）」と「授業に集中できなかった（couldn't concentrate in/on class）」をつなげてみましょう。"
+          data-trans="下線部①：私は朝起きるのがつらくなり、授業に集中できなかった。<br>解答例：<code>it became hard for me to wake up in the morning, and I couldn't concentrate in class.</code>"
+          data-how="「〜するのがつらい」は <code>hard</code> や <code>difficult</code>、「朝起きる」は <code>wake up in the morning</code>、「授業に集中する」は <code>concentrate in class</code>（または <code>on class</code>）で表せます。過去の出来事なので時制は過去形にします。"
+          data-rule="【英作文の重要表現】<br>・<code>It becomes + 形容詞 + (for 人) + to do</code>（（人にとって）〜するのが…になる）<br>・<code>concentrate in/on 〜</code>（〜に集中する）">
+          <div class="q-header">
+            <div><span class="q-num">2</span><span class="q-theme">［和文英訳・過去文脈］</span></div>
+            <span class="q-badge">未解答</span>
+          </div>
+          <div class="q-prompt">対話文中の下線部 <span class="marker-tag">①</span> の日本語の内容を英語に直しなさい。</div>
+          <div class="answer-row">
+            <input type="text" class="ans-input" placeholder="英文を入力して自己採点できます" aria-label="2の解答">
+            <button type="button" class="btn-check" onclick="checkWriting(this)">模範解答を見る</button>
+            <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+          </div>
+          <div class="hint-text"></div>
+          <div class="feedback"></div>
+        </div>
+
+        <!-- 問3 -->
+        <div class="q-item"
+          data-mode="writing"
+          data-ans="毎晩9時半にスマートフォンをリビングに置くことにしたこと"
+          data-alt="毎晩9時半にスマホをリビングに置くことにしたこと"
+          data-hint="下線部②「That」の直前の文（Shotaの発話）で、先月始めた行動を確認しましょう。"
+          data-trans="下線部②の直前：Last month, I decided to put my smartphone in the living room at nine thirty every evening.<br>解答例：毎晩9時半にスマートフォンをリビングに置くことにしたこと。"
+          data-how="直前の文にある「毎晩9時半にリビングにスマホを置くことにした」という行動が <code>That</code> にあたります。時刻（9時半）と場所（リビング）を落とさずに書くと正確です。"
+          data-rule="【指示語の説明問題】<br>・直前の文にある<strong>具体的な行動・事実</strong>を抜き出し、日本語の体言止め（「〜こと」）などで簡潔にまとめます。">
+          <div class="q-header">
+            <div><span class="q-num">3</span><span class="q-theme">［指示語・内容説明］</span></div>
+            <span class="q-badge">未解答</span>
+          </div>
+          <div class="q-prompt">対話文中の下線部 <span class="marker-tag">②</span> の <code>That</code> の具体的な内容はどのようなものか、日本語で書きなさい。</div>
+          <div class="answer-row">
+            <input type="text" class="ans-input" placeholder="日本語を入力して自己採点できます" aria-label="3の解答">
+            <button type="button" class="btn-check" onclick="checkWriting(this)">模範解答を見る</button>
+            <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+          </div>
+          <div class="hint-text"></div>
+          <div class="feedback"></div>
+        </div>
+
+        <!-- 問4 -->
+        <div class="q-item"
+          data-mode="writing"
+          data-ans="Good rules can improve our habits."
+          data-alt="Good rules can improve our habits"
+          data-hint="「よいルール（Good rules）」を主語にして、「〜できる（can）」＋「改善する（improve）」＋「私たちの習慣（our habits）」の語順で並べてみましょう。"
+          data-trans="下線部③：よいルールは私たちの習慣を改善することができます。<br>解答：<code>Good rules can improve our habits.</code>"
+          data-how="「よいルール」が主語（<code>Good rules</code>）、<code>can improve</code> が動詞、「私たちの習慣」が目的語（<code>our habits</code>）です。<code>S + can + V + O</code> の基本語順になります。"
+          data-rule="【語句整序のポイント】<br>・形容詞（<code>Good</code>）は名詞（<code>rules</code>）の前、所有格（<code>our</code>）も名詞（<code>habits</code>）の前に置きます。">
+          <div class="q-header">
+            <div><span class="q-num">4</span><span class="q-theme">［語句整序・基本語順］</span></div>
+            <span class="q-badge">未解答</span>
+          </div>
+          <div class="q-prompt">対話文中の下線部 <span class="marker-tag">③</span> が意味の通る正しい英文になるように、語句を正しく並べかえなさい。</div>
+          <div class="answer-row">
+            <input type="text" class="ans-input" placeholder="並べ替えた英文を入力" aria-label="4の解答">
+            <button type="button" class="btn-check" onclick="checkWriting(this)">模範解答を見る</button>
+            <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+          </div>
+          <div class="hint-text"></div>
+          <div class="feedback"></div>
+        </div>
+
+        <!-- 問5 -->
+        <div class="q-item"
+          data-mode="writing"
+          data-ans="Let's use smartphones wisely so we can get better scores on the next test."
+          data-alt="Let's use smartphones wisely and try to get better scores on the next exam."
+          data-hint="「〜しましょう（Let's 〜）」で始め、「スマホを上手に使う（use smartphones wisely）」と「次のテストでより良い点数をとる（get better scores on the next test/exam）」を組み合わせましょう。"
+          data-trans="下線部④：スマホを上手に使って、次のテストでより良い点数をとれるようにしましょう。<br>解答例：<code>Let's use smartphones wisely so we can get better scores on the next test.</code>"
+          data-how="提案・勧誘の <code>Let's + 動詞の原形</code> を使い、「上手に」は対話文にも出ている <code>wisely</code> を使うと自然です。「〜できるように」は <code>so (that) we can 〜</code> や <code>to get 〜</code> で表せます。"
+          data-rule="【和文英訳の工夫】<br>・本文中の語句（<code>wisely</code>、<code>scores</code> など）を活かすと、文脈に合った自然な英文になります。">
+          <div class="q-header">
+            <div><span class="q-num">5</span><span class="q-theme">［和文英訳・勧誘と目的］</span></div>
+            <span class="q-badge">未解答</span>
+          </div>
+          <div class="q-prompt">対話文中の下線部 <span class="marker-tag">④</span> の日本語の内容を英語に直しなさい。</div>
+          <div class="answer-row">
+            <input type="text" class="ans-input" placeholder="英文を入力して自己採点できます" aria-label="5の解答">
+            <button type="button" class="btn-check" onclick="checkWriting(this)">模範解答を見る</button>
+            <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+          </div>
+          <div class="hint-text"></div>
+          <div class="feedback"></div>
+        </div>
+
+        <!-- 問6 -->
+        <div class="q-item"
+          data-mode="select"
+          data-ans="イ"
+          data-hint="調査結果（1時間未満 vs 3時間超）、2時間使う生徒の例、美咲のタイマーの使い方などを本文と照らし合わせましょう。"
+          data-trans="本文の根拠：<br>・<code>students who use smartphones for less than one hour a day have higher average scores than those who use them for more than three hours.</code><br>・<code>Misaki: I use a timer so I don't check messages while doing my homework.</code>"
+          data-how="<strong>ア</strong>は「3時間超の方が高い」と逆、<strong>ウ</strong>は「美咲はタイマーを使っている」と逆、<strong>エ</strong>は「翔太はまだ使ったことがない（No, I haven't）」と異なるため、<strong>イ</strong> が正解です。"
+          data-rule="【内容一致選択の鉄則】<br>・比較級（<code>higher</code> / <code>lower</code>）、否定語（<code>never</code> / <code>haven't</code>）、主語（Shota と Misaki）の取り違えに注意しましょう。">
+          <div class="q-header">
+            <div><span class="q-num">6</span><span class="q-theme">［内容一致・記号選択］</span></div>
+            <span class="q-badge">未解答</span>
+          </div>
+          <div class="q-prompt">対話文の内容に合うものとして最も適当なものを、次のア〜エの中から一つ選びなさい。</div>
+          <div class="choices-preview">
+            ア Students using smartphones for over three hours have higher average scores than those using them under one hour.<br>
+            イ Some students using smartphones for two hours get good scores by managing study time well.<br>
+            ウ Misaki never uses a timer when she does her homework.<br>
+            エ Shota has already used a study timer app many times.
+          </div>
+          <div class="answer-row">
+            <select class="ans-select" aria-label="6の解答">
+              <option value="">記号を選択</option>
+              <option value="ア">ア</option>
+              <option value="イ">イ</option>
+              <option value="ウ">ウ</option>
+              <option value="エ">エ</option>
+            </select>
+            <button type="button" class="btn-check" onclick="checkSelect(this)">判定する</button>
+            <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+          </div>
+          <div class="hint-text"></div>
+          <div class="feedback"></div>
+        </div>
+
+        <!-- 問7 -->
+        <div class="q-item"
+          data-mode="select"
+          data-ans="✕"
+          data-hint="二人は「スマホは完全に禁止すべきだ（never use smartphones）」と言っていますか？それとも「ルールや使い方を工夫すべきだ」と言っていますか？"
+          data-trans="文：翔太と美咲は、中学生はスマートフォンを一切使わないようにすべきだと考えている。<br>本文：<code>I think smartphones can be useful tools if we use them wisely.</code> / <code>Let's share these ideas at our next class meeting.</code>"
+          data-how="二人はスマートフォンを一切使わないようにするのではなく、ルールをつくったり賢く使ったりすることを提案しているので、<strong>✕</strong> が正解です。"
+          data-rule="【正誤判定の注意点】<br>・「一切〜ない」「必ず〜だ」のような強い言い切り表現が本文の趣旨と合っているかを確かめましょう。">
+          <div class="q-header">
+            <div><span class="q-num">7</span><span class="q-theme">［正誤判定・本文照合］</span></div>
+            <span class="q-badge">未解答</span>
+          </div>
+          <div class="q-prompt">次の文が対話文の内容に合っていれば <strong>〇</strong>、合っていなければ <strong>✕</strong> を選びなさい。<br>「翔太と美咲は、中学生はスマートフォンを一切使わないようにすべきだと考えている。」</div>
+          <div class="answer-row">
+            <select class="ans-select" aria-label="7の解答">
+              <option value="">〇 / ✕ を選択</option>
+              <option value="〇">〇</option>
+              <option value="✕">✕</option>
+            </select>
+            <button type="button" class="btn-check" onclick="checkSelect(this)">判定する</button>
+            <button type="button" class="btn-hint" onclick="toggleHint(this)">ヒントを見る</button>
+          </div>
+          <div class="hint-text"></div>
+          <div class="feedback"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button type="button" class="btn-reset" onclick="resetQuiz()">解答をすべてリセットする</button>
+  </div>
+</div>
+
+<script>
+function buildExplanationHTML(item) {
+  const trans = item.dataset.trans;
+  const how = item.dataset.how;
+  const rule = item.dataset.rule;
+  return `
+    <div class="exp-box">
+      <div class="exp-step"><span class="exp-tag">根拠と解答例</span><br>${trans}</div>
+      <div class="exp-step"><span class="exp-tag">考え方の手順</span><br>${how}</div>
+      <div class="exp-point">${rule}</div>
+    </div>
+  `;
+}
+
+function checkSelect(btn) {
+  const item = btn.closest('.q-item');
+  const select = item.querySelector('.ans-select');
+  const ans = item.dataset.ans;
+  const fb = item.querySelector('.feedback');
+  const badge = item.querySelector('.q-badge');
+
+  const userVal = select.value;
+  if (!userVal) {
+    select.focus();
+    return;
+  }
+
+  select.classList.remove('is-correct', 'is-wrong');
+  const expHTML = buildExplanationHTML(item);
+
+  if (userVal === ans) {
+    select.classList.add('is-correct');
+    badge.className = 'q-badge ok';
+    badge.textContent = '〇 正解';
+    fb.className = 'feedback correct';
+    fb.innerHTML = `<strong>〇 正解！</strong>（正解：<strong>${ans}</strong>）${expHTML}`;
+  } else {
+    select.classList.add('is-wrong');
+    badge.className = 'q-badge ng';
+    badge.textContent = '✕ 不正解';
+    fb.className = 'feedback wrong';
+    fb.innerHTML = `<strong>✕ 不正解</strong>（あなたの解答：<strong>${userVal}</strong> ／ 正解：<strong>${ans}</strong>）${expHTML}`;
+  }
+
+  item.dataset.solved = (userVal === ans) ? 'correct' : 'wrong';
+  updateScoreBar();
+}
+
+function checkWriting(btn) {
+  const item = btn.closest('.q-item');
+  const input = item.querySelector('.ans-input');
+  const ans = item.dataset.ans;
+  const alt = item.dataset.alt || '';
+  const fb = item.querySelector('.feedback');
+  const badge = item.querySelector('.q-badge');
+  const expHTML = buildExplanationHTML(item);
+
+  const userText = input.value.trim();
+  input.classList.remove('is-correct', 'is-wrong');
+
+  fb.className = 'feedback correct';
+  fb.innerHTML = `
+    <strong>【解答例】</strong><strong>${ans}</strong>
+    ${alt ? `<br><span style="font-size:0.88rem;">（別解例：${alt}）</span>` : ''}
+    ${userText ? `<br><span style="font-size:0.88rem;">（あなたの入力：${userText}）</span>` : ''}
+    ${expHTML}
+    <div style="margin-top:10px; display:flex; gap:8px; flex-wrap:wrap;">
+      <button type="button" class="btn-check" style="background:#15803d;" onclick="markSelf(this, true)">〇 できた</button>
+      <button type="button" class="btn-check" style="background:#b91c1c;" onclick="markSelf(this, false)">✕ やり直し</button>
+    </div>
+  `;
+
+  if (!item.dataset.solved) {
+    item.dataset.solved = 'pending';
+    updateScoreBar();
+  }
+}
+
+function markSelf(btn, isOk) {
+  const item = btn.closest('.q-item');
+  const input = item.querySelector('.ans-input');
+  const badge = item.querySelector('.q-badge');
+  input.classList.remove('is-correct', 'is-wrong');
+  if (isOk) {
+    input.classList.add('is-correct');
+    badge.className = 'q-badge ok';
+    badge.textContent = '〇 できた';
+    item.dataset.solved = 'correct';
+  } else {
+    input.classList.add('is-wrong');
+    badge.className = 'q-badge ng';
+    badge.textContent = '✕ やり直し';
+    item.dataset.solved = 'wrong';
+  }
+  updateScoreBar();
+}
+
+function toggleDialogue(btn) {
+  const panel = document.getElementById('dialogue-panel');
+  panel.classList.toggle('collapsed');
+  btn.textContent = panel.classList.contains('collapsed') ? '対話文を開く' : '折りたたむ';
+}
+
+function toggleHint(btn) {
+  const item = btn.closest('.q-item');
+  const hintBox = item.querySelector('.hint-text');
+  if (hintBox.style.display === 'block') {
+    hintBox.style.display = 'none';
+    btn.textContent = 'ヒントを見る';
+  } else {
+    hintBox.innerHTML = '💡 <strong>ヒント：</strong>' + item.dataset.hint;
+    hintBox.style.display = 'block';
+    btn.textContent = 'ヒントを隠す';
+  }
+}
+
+function updateScoreBar() {
+  const items = document.querySelectorAll('.q-item');
+  let answered = 0;
+  let correct = 0;
+
+  items.forEach(item => {
+    if (item.dataset.solved) {
+      answered++;
+      if (item.dataset.solved === 'correct') {
+        correct++;
+      }
+    }
+  });
+
+  document.getElementById('answered-count').textContent = answered;
+  document.getElementById('correct-count').textContent = correct;
+}
+
+function resetQuiz() {
+  document.querySelectorAll('.q-item').forEach(item => {
+    delete item.dataset.solved;
+    const sel = item.querySelector('.ans-select');
+    if (sel) {
+      sel.value = '';
+      sel.classList.remove('is-correct', 'is-wrong');
+    }
+    const inp = item.querySelector('.ans-input');
+    if (inp) {
+      inp.value = '';
+      inp.classList.remove('is-correct', 'is-wrong');
+    }
+    const fb = item.querySelector('.feedback');
+    fb.className = 'feedback';
+    fb.innerHTML = '';
+    const badge = item.querySelector('.q-badge');
+    badge.className = 'q-badge';
+    badge.textContent = '未解答';
+    const hintBox = item.querySelector('.hint-text');
+    hintBox.style.display = 'none';
+    const hintBtn = item.querySelector('.btn-hint');
+    hintBtn.textContent = 'ヒントを見る';
+  });
+  updateScoreBar();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+</script>
+</body>
+</html>
