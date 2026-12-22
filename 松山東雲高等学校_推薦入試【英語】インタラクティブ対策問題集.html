@@ -1,0 +1,2161 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="handbook">
+  <title>松山東雲高等学校 推薦入試【英語】インタラクティブ対策問題集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&family=Public+Sans:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (Handbook) */
+      --background: #ffffff;
+      --surface-container-low: #f3f2f1;
+      --surface-container: #e8e7e5;
+      --surface-container-high: #dbdad9;
+
+      /* Ink */
+      --on-surface: #0b0c0c;
+      --on-surface-variant: #505a5f;
+
+      /* Rules */
+      --outline: #0b0c0c;
+      --outline-variant: #b1b4b6;
+
+      /* Accents */
+      --primary: #162e51;
+      --on-primary: #ffffff;
+      --primary-container: #d2e2f1;
+      --on-primary-container: #0c2d4a;
+      --secondary: #4c2c92;
+      --tertiary: #1a569e;
+      --error: #d4351c;
+      --on-error: #ffffff;
+
+      /* Data series */
+      --data-1: #1a569e;
+      --data-2: #c75a0a;
+      --data-3: #28a197;
+      --data-4: #4c2c92;
+      --data-context: #b1b4b6;
+
+      /* Semantic tokens */
+      --positive: #00703c;
+      --positive-container: #e6f4ea;
+      --on-positive-container: #004d29;
+      --warning: #8a4b00;
+      --warning-container: #fef5e7;
+      --error-container: #fdf2f0;
+      --error-text-dark: #942514;
+      --focus: #ffdd00;
+
+      /* Fonts */
+      --font-headline: 'Noto Sans JP', 'Public Sans', sans-serif;
+      --font-body: 'Noto Sans JP', 'Public Sans', sans-serif;
+      --font-label: 'Noto Sans JP', 'Public Sans', monospace, sans-serif;
+
+      /* Shape */
+      --rounded: 0;
+      --rounded-lg: 0;
+      --rounded-full: 0;
+
+      /* Effects */
+      --top-index-rule: 6px solid var(--primary);
+      --inset-rule: 5px solid var(--tertiary);
+      --inset-positive: 5px solid var(--positive);
+      --inset-error: 5px solid var(--error);
+      --inset-warning: 5px solid var(--warning);
+      --button-ground: 0 2px 0 var(--primary);
+      --button-ground-secondary: 0 2px 0 var(--on-surface-variant);
+      --focus-yellow: #ffdd00;
+      --focus-ring: 3px solid var(--focus-yellow);
+      --focus-bar: inset 0 0 0 2px var(--on-surface);
+      --focus-underline: 0 -2px var(--focus-yellow), 0 4px var(--on-surface);
+
+      /* Type scale (Focused Tool) */
+      --display-size: clamp(1.625rem, 1.35rem + 1.1vw, 2.25rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.95rem, 0.92rem + 0.15vw, 1.03rem);
+      --label-size: 0.78rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      position: static !important;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+      letter-spacing: 0;
+      text-transform: none;
+    }
+
+    .page-grid {
+      display: grid;
+      gap: var(--space-lg);
+      padding: var(--space-lg);
+      max-width: 1120px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+
+    .page-grid * {
+      min-width: 0;
+    }
+
+    /* Top Index Bar (Handbook Treatment #1) */
+    .index-header {
+      border-top: var(--top-index-rule);
+      border-bottom: 1px solid var(--on-surface);
+      padding: var(--space-sm) 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      color: var(--on-surface);
+    }
+
+    .index-kicker {
+      color: var(--primary);
+      font-weight: 800;
+    }
+
+    .index-meta {
+      color: var(--on-surface-variant);
+      font-weight: 700;
+    }
+
+    .hero-block {
+      padding-top: var(--space-md);
+      padding-bottom: var(--space-md);
+      border-bottom: 2px solid var(--on-surface);
+    }
+
+    .hero-title {
+      font-family: var(--font-headline);
+      font-size: var(--display-size);
+      font-weight: 800;
+      line-height: 1.15;
+      margin: 0 0 var(--space-sm) 0;
+      color: var(--on-surface);
+    }
+
+    .hero-lede {
+      margin: 0;
+      max-width: 68ch;
+      color: var(--on-surface);
+      font-size: var(--subhead-size);
+      line-height: 1.55;
+    }
+
+    /* Progress & Summary Figures */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    .inset {
+      border-left: var(--inset-rule);
+      background-color: var(--surface-container-low);
+      padding: var(--space-md) var(--space-lg);
+    }
+
+    .inset--positive {
+      border-left: var(--inset-positive);
+    }
+
+    .inset--warning {
+      border-left: var(--inset-warning);
+    }
+
+    .metric-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      margin-bottom: var(--space-xs);
+    }
+
+    .metric-value {
+      font-family: var(--font-headline);
+      font-size: clamp(1.5rem, 1.25rem + 0.8vw, 1.9rem);
+      font-weight: 800;
+      line-height: 1.15;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface);
+    }
+
+    .metric-desc {
+      margin-top: var(--space-xs);
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+    }
+
+    .progress-track {
+      margin-top: var(--space-sm);
+      width: 100%;
+      height: 10px;
+      background-color: var(--surface-container-high);
+      border: 1px solid var(--outline-variant);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background-color: var(--primary);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+
+    /* Quick Question Navigator */
+    .nav-strip {
+      border-top: 1px solid var(--outline-variant);
+      border-bottom: 1px solid var(--outline-variant);
+      padding: var(--space-md) 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .nav-strip-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .nav-strip-label {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface);
+      margin-right: var(--space-xs);
+    }
+
+    .q-jump-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 44px;
+      height: 44px;
+      padding: 0 var(--space-sm);
+      border: 2px solid var(--outline);
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+
+    .q-jump-btn:hover {
+      background-color: var(--surface-container-low);
+    }
+
+    .q-jump-btn.is-correct {
+      background-color: var(--positive-container);
+      border-color: var(--positive);
+      color: var(--on-positive-container);
+    }
+
+    .q-jump-btn.is-review {
+      background-color: var(--error-container);
+      border-color: var(--error);
+      color: var(--error-text-dark);
+    }
+
+    /* Grounded Action Buttons (Handbook Treatment #3) */
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: 0.95rem;
+      line-height: 1.2;
+      background-color: var(--primary);
+      color: var(--on-primary);
+      border: 0;
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      box-shadow: var(--button-ground);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+      text-align: left;
+    }
+
+    .button:hover {
+      background-color: var(--tertiary);
+    }
+
+    .button:active {
+      transform: translateY(2px);
+      box-shadow: none;
+    }
+
+    .button--secondary {
+      background-color: var(--surface-container-low);
+      color: var(--on-surface);
+      border: 1px solid var(--outline);
+      box-shadow: var(--button-ground-secondary);
+    }
+
+    .button--secondary:hover {
+      background-color: var(--surface-container);
+    }
+
+    .button--secondary.is-active {
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+      border: 2px solid var(--primary);
+    }
+
+    .button--danger-outline {
+      background-color: var(--background);
+      color: var(--error);
+      border: 2px solid var(--error);
+      box-shadow: none;
+    }
+
+    .button--danger-outline:hover {
+      background-color: var(--error-container);
+    }
+
+    .button--positive {
+      background-color: var(--positive-container);
+      color: var(--on-positive-container);
+      border: 2px solid var(--positive);
+      box-shadow: none;
+    }
+
+    .button--positive:hover {
+      background-color: var(--surface-container);
+    }
+
+    .button:focus-visible,
+    .q-jump-btn:focus-visible,
+    .choice-btn:focus-visible,
+    .word-tile:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible {
+      outline: var(--focus-ring);
+      outline-offset: 0;
+      box-shadow: var(--focus-bar);
+    }
+
+    .control-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    /* Notice / Empty Review Banner */
+    .filter-banner {
+      display: none;
+      border-left: var(--inset-rule);
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+      padding: var(--space-md) var(--space-lg);
+    }
+
+    .filter-banner.is-visible {
+      display: block;
+    }
+
+    /* Exam Section Block */
+    .exam-section {
+      padding-top: var(--space-lg);
+      border-top: 3px solid var(--on-surface);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+    }
+
+    .exam-section.is-hidden {
+      display: none;
+    }
+
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    .section-kicker {
+      display: inline-block;
+      align-self: flex-start;
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      padding: var(--space-xs) var(--space-sm);
+    }
+
+    .section-title {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 800;
+      line-height: 1.25;
+      margin: 0;
+      color: var(--on-surface);
+    }
+
+    .section-subtitle {
+      margin: 0;
+      color: var(--on-surface-variant);
+      max-width: 68ch;
+    }
+
+    /* Split layout for Reading Sections (Daimon 5 & 6) */
+    .reading-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+
+    .passage-panel {
+      position: sticky;
+      top: var(--space-md);
+      background-color: var(--surface-container-low);
+      border-left: var(--inset-rule);
+      padding: var(--space-lg);
+      max-height: calc(100vh - 2rem);
+      overflow-y: auto;
+    }
+
+    .passage-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      padding-bottom: var(--space-sm);
+      border-bottom: 1px solid var(--outline-variant);
+      margin-bottom: var(--space-md);
+    }
+
+    .passage-title {
+      font-weight: 800;
+      font-size: 1rem;
+      color: var(--primary);
+      margin: 0;
+    }
+
+    .passage-text {
+      font-size: 1rem;
+      line-height: 1.8;
+      color: var(--on-surface);
+    }
+
+    .passage-line {
+      margin: 0 0 var(--space-sm) 0;
+    }
+
+    .speaker-name {
+      font-weight: 800;
+      color: var(--primary);
+      margin-right: var(--space-xs);
+    }
+
+    .inline-marker {
+      display: inline-block;
+      background-color: var(--primary);
+      color: var(--on-primary);
+      font-weight: 800;
+      font-size: 0.8rem;
+      padding: 0 var(--space-xs);
+      margin: 0 var(--space-xs);
+    }
+
+    .passage-notes {
+      margin-top: var(--space-md);
+      padding-top: var(--space-sm);
+      border-top: 1px solid var(--outline-variant);
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      line-height: 1.65;
+    }
+
+    .passage-trans-box {
+      display: none;
+      margin-top: var(--space-md);
+      padding: var(--space-md);
+      background-color: var(--background);
+      border: 1px solid var(--outline-variant);
+      font-size: 0.9rem;
+      line-height: 1.7;
+    }
+
+    .passage-trans-box.is-open {
+      display: block;
+    }
+
+    .questions-stack {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xl);
+    }
+
+    /* Individual Question Block */
+    .q-card {
+      padding-bottom: var(--space-xl);
+      border-bottom: 1px solid var(--outline-variant);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .q-card:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .q-card.is-hidden {
+      display: none;
+    }
+
+    .q-top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    .q-title-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 34px;
+      height: 30px;
+      padding: 0 var(--space-xs);
+      background-color: var(--primary);
+      color: var(--on-primary);
+      font-weight: 800;
+      font-size: 0.85rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .q-category-tag {
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+      font-size: var(--label-size);
+      font-weight: 700;
+      padding: var(--space-xs) var(--space-sm);
+    }
+
+    .q-status-tag {
+      font-size: var(--label-size);
+      font-weight: 700;
+      padding: var(--space-xs) var(--space-sm);
+      background-color: var(--surface-container-low);
+      color: var(--on-surface-variant);
+      border: 1px solid var(--outline-variant);
+    }
+
+    .q-status-tag.is-correct {
+      background-color: var(--positive-container);
+      color: var(--on-positive-container);
+      border-color: var(--positive);
+    }
+
+    .q-status-tag.is-wrong {
+      background-color: var(--error-container);
+      color: var(--error-text-dark);
+      border-color: var(--error);
+    }
+
+    .review-toggle-btn {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      background-color: var(--background);
+      color: var(--on-surface);
+      border: 1px solid var(--outline);
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .review-toggle-btn:hover {
+      background-color: var(--surface-container-low);
+    }
+
+    .review-toggle-btn.is-flagged {
+      background-color: var(--warning-container);
+      color: var(--warning);
+      border: 2px solid var(--warning);
+    }
+
+    .q-instruction {
+      margin: 0;
+      font-weight: 700;
+      color: var(--on-surface);
+      max-width: 68ch;
+    }
+
+    .q-stimulus {
+      background-color: var(--surface-container-low);
+      border-left: var(--inset-rule);
+      padding: var(--space-md) var(--space-lg);
+      font-size: 1.05rem;
+      line-height: 1.75;
+    }
+
+    .q-stimulus p {
+      margin: 0 0 var(--space-xs) 0;
+    }
+
+    .q-stimulus p:last-child {
+      margin-bottom: 0;
+    }
+
+    .blank-slot {
+      display: inline-block;
+      min-width: 72px;
+      border-bottom: 2px solid var(--on-surface);
+      text-align: center;
+      font-weight: 700;
+      padding: 0 var(--space-xs);
+    }
+
+    /* Choice Buttons Grid */
+    .choices-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-sm);
+    }
+
+    .choice-btn {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      width: 100%;
+      min-height: 52px;
+      padding: var(--space-sm) var(--space-md);
+      background-color: var(--background);
+      color: var(--on-surface);
+      border: 2px solid var(--outline);
+      text-align: left;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+
+    .choice-btn:hover {
+      background-color: var(--surface-container-low);
+    }
+
+    .choice-key {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 28px;
+      background-color: var(--surface-container);
+      color: var(--on-surface);
+      font-weight: 800;
+      font-size: 0.9rem;
+      flex-shrink: 0;
+    }
+
+    .choice-btn.is-selected-correct {
+      background-color: var(--positive-container);
+      border-color: var(--positive);
+      color: var(--on-positive-container);
+    }
+
+    .choice-btn.is-selected-correct .choice-key {
+      background-color: var(--positive);
+      color: var(--on-primary);
+    }
+
+    .choice-btn.is-selected-wrong {
+      background-color: var(--error-container);
+      border-color: var(--error);
+      color: var(--error-text-dark);
+    }
+
+    .choice-btn.is-selected-wrong .choice-key {
+      background-color: var(--error);
+      color: var(--on-error);
+    }
+
+    .choice-btn.is-answer-highlight {
+      border-color: var(--positive);
+      background-color: var(--positive-container);
+    }
+
+    /* Input & Writing Area */
+    .input-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      max-width: 640px;
+    }
+
+    .input-label {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--on-surface);
+    }
+
+    .input-hint-caption {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      margin-bottom: var(--space-xs);
+    }
+
+    .text-input, .text-area {
+      width: 100%;
+      padding: var(--space-sm) var(--space-md);
+      border: 2px solid var(--outline);
+      border-radius: var(--rounded);
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+
+    .text-input {
+      min-height: 46px;
+      max-width: 340px;
+    }
+
+    .text-area {
+      min-height: 88px;
+      resize: vertical;
+    }
+
+    /* Word Ordering UI (Q9) */
+    .order-tray {
+      min-height: 58px;
+      padding: var(--space-sm);
+      background-color: var(--surface-container-low);
+      border: 2px solid var(--outline);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .order-placeholder {
+      color: var(--on-surface-variant);
+      font-size: 0.9rem;
+    }
+
+    .word-bank {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .word-tile {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background-color: var(--background);
+      color: var(--on-surface);
+      border: 2px solid var(--outline);
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .word-tile:hover {
+      background-color: var(--primary-container);
+    }
+
+    .word-tile.is-used {
+      background-color: var(--surface-container);
+      color: var(--on-surface-variant);
+      border-color: var(--outline-variant);
+      cursor: default;
+    }
+
+    .word-tile--placed {
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: var(--primary);
+    }
+
+    /* Progressive Hint & Explanation Panels */
+    .hint-box {
+      display: none;
+      border-left: var(--inset-warning);
+      background-color: var(--warning-container);
+      padding: var(--space-md) var(--space-lg);
+      font-size: 0.95rem;
+    }
+
+    .hint-box.is-open {
+      display: block;
+    }
+
+    .hint-box-title {
+      font-weight: 800;
+      color: var(--warning);
+      margin-bottom: var(--space-xs);
+    }
+
+    .explanation-box {
+      display: none;
+      border-left: var(--inset-rule);
+      background-color: var(--surface-container-low);
+      padding: var(--space-md) var(--space-lg);
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .explanation-box.is-open {
+      display: flex;
+    }
+
+    .explanation-box.is-correct {
+      border-left: var(--inset-positive);
+    }
+
+    .explanation-box.is-wrong {
+      border-left: var(--inset-error);
+    }
+
+    .verdict-banner {
+      font-weight: 800;
+      font-size: 1.05rem;
+    }
+
+    .verdict-banner.is-correct {
+      color: var(--positive);
+    }
+
+    .verdict-banner.is-wrong {
+      color: var(--error);
+    }
+
+    .verdict-banner.is-model {
+      color: var(--primary);
+    }
+
+    .exp-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-sm);
+    }
+
+    .exp-block {
+      background-color: var(--background);
+      border: 1px solid var(--outline-variant);
+      padding: var(--space-sm) var(--space-md);
+    }
+
+    .exp-block-title {
+      font-size: var(--label-size);
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: var(--space-xs);
+    }
+
+    .exp-block p {
+      margin: 0 0 var(--space-xs) 0;
+      font-size: 0.94rem;
+    }
+
+    .exp-block p:last-child {
+      margin-bottom: 0;
+    }
+
+    .svo-chip {
+      display: inline-block;
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+      font-weight: 700;
+      padding: 0 var(--space-xs);
+      margin-right: var(--space-xs);
+    }
+
+    .vocab-list {
+      margin: var(--space-xs) 0 0 0;
+      padding-left: var(--space-md);
+      font-size: 0.9rem;
+      color: var(--on-surface-variant);
+    }
+
+    .self-grade-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+      padding-top: var(--space-xs);
+    }
+
+    .self-grade-label {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--on-surface);
+    }
+
+    .footer-note {
+      border-top: 1px solid var(--outline-variant);
+      padding-top: var(--space-md);
+      padding-bottom: var(--space-xl);
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+    }
+
+    @media (max-width: 920px) {
+      .reading-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .passage-panel {
+        position: static;
+        max-height: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md);
+        gap: var(--space-md);
+      }
+
+      .control-row {
+        align-items: stretch;
+      }
+
+      .button {
+        width: 100%;
+        justify-content: center;
+      }
+
+      .q-card .button {
+        width: auto;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-grid">
+    <header>
+      <div class="index-header">
+        <span class="index-kicker">MATSUYAMA SHINONOME HIGH SCHOOL ・ 推薦入試 英語対策</span>
+        <span class="index-meta">全12問 ・ 大問(一)〜(六)完全対応</span>
+      </div>
+      <div class="hero-block">
+        <h1 class="hero-title">松山東雲高校 推薦入試【英語】対策問題集</h1>
+        <p class="hero-lede">
+          推薦入試（50分・全6大問）の本番難易度と出題形式に合わせた演習アプリです。選択問題はタップで即判定、並び替え・書き換え・英作文・内容説明は「ヒント」→「解答例とやさしい解説」の順で確認できます。
+        </p>
+      </div>
+    </header>
+
+    <!-- Progress Summary -->
+    <section aria-label="学習の進捗と復習管理">
+      <div class="summary-grid">
+        <div class="inset">
+          <div class="metric-label">解答進捗</div>
+          <div class="metric-value" id="metric-progress">0 / 12 問</div>
+          <div class="metric-desc" id="metric-progress-desc">まだ解答が始まっていません。Q1から始めましょう。</div>
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+        </div>
+        <div class="inset inset--positive">
+          <div class="metric-label">正解数（自己採点含む）</div>
+          <div class="metric-value" id="metric-correct">0 問</div>
+          <div class="metric-desc" id="metric-accuracy">正答率：—</div>
+        </div>
+        <div class="inset inset--warning">
+          <div class="metric-label">要復習リスト</div>
+          <div class="metric-value" id="metric-review">0 問</div>
+          <div class="metric-desc">間違えた問題や「復習マーク」を付けた問題が入ります。</div>
+        </div>
+      </div>
+
+      <div class="nav-strip">
+        <div class="nav-strip-row" aria-label="問題番号ジャンプ">
+          <span class="nav-strip-label">問題ジャンプ：</span>
+          <div id="jump-buttons" class="nav-strip-row"></div>
+        </div>
+        <div class="control-row">
+          <button type="button" class="button" id="btn-review-mode" onclick="toggleReviewFilter()">間違えた・要復習だけ復習する</button>
+          <button type="button" class="button button--secondary is-active" id="btn-filter-all" onclick="setFilterMode('all')">すべて表示 (12問)</button>
+          <button type="button" class="button button--secondary" id="btn-filter-unanswered" onclick="setFilterMode('unanswered')">未解答のみ</button>
+          <button type="button" class="button button--danger-outline" id="btn-reset-all" onclick="handleResetAll(this)">解答をすべてリセット</button>
+        </div>
+      </div>
+
+      <div class="filter-banner" id="filter-banner" role="status"></div>
+    </section>
+
+    <!-- Questions Container -->
+    <main id="quiz-root"></main>
+
+    <footer class="footer-note">
+      <p>出典・参照：ノートブック「松山東雲高等学校高校入試対策室」（令和8年度 松山東雲高等学校 推薦入学試験 英語／令和9年度 入試対策講座 資料の傾向をもとに作成したオリジナル演習問題です）。解答の進捗は自動保存されます。</p>
+    </footer>
+  </div>
+
+  <api-shim></api-shim>
+  <script>
+    const QUESTIONS = [
+      {
+        id: 'q1',
+        num: 1,
+        section: 'd1',
+        category: '大問(一) 1. 文強勢',
+        type: 'choice',
+        instruction: `次の対話文を読むとき、Bの文の中で最も強く読む部分をア〜エの中から1つ選びなさい。`,
+        stimulusHTML: `<p><strong>A:</strong> Did you go to Kyoto by train yesterday?</p><p><strong>B:</strong> No. I went there by bus.</p>`,
+        choices: [
+          { key: `ア`, text: `I` },
+          { key: `イ`, text: `went` },
+          { key: `ウ`, text: `there` },
+          { key: `エ`, text: `bus` }
+        ],
+        answer: `エ`,
+        translation: `A：昨日、京都へ電車で行きましたか？<br>B：いいえ。バスでそこへ行きました。`,
+        vocab: [
+          `by train：電車で（交通手段）`,
+          `by bus：バスで`,
+          `yesterday：昨日`
+        ],
+        structure: `<span class="svo-chip">S</span> I（私は） / <span class="svo-chip">V</span> went（行った） / <span class="svo-chip">M</span> there（そこへ） / <span class="svo-chip">M</span> by bus（バスで）`,
+        reason: `文強勢（強く読む場所）では、相手の言葉を<strong>訂正する部分</strong>や<strong>新しい情報</strong>をいちばん強く発音します。Aさんが「電車で（by train）」とたずねたのに対し、Bさんは「No.」と否定して「バスで（by bus）」と訂正しているので、<strong>bus</strong> を最も強く読みます。`,
+        trap: `I・went・there はすでに話題に出ている情報なので弱く読みます。「Aの文とどこが入れ替わったか（train → bus）」を探すのがコツです。`
+      },
+      {
+        id: 'q2',
+        num: 2,
+        section: 'd1',
+        category: '大問(一) 2. 発音識別',
+        type: 'choice',
+        instruction: `次のア〜エの単語の中で、下線部 <u>ch</u> の発音が他と異なるものを1つ選びなさい。`,
+        stimulusHTML: `<p>同じつづり「ch」でも、単語によって「チャ」「ク」「シュ」など読み方が変わります。</p>`,
+        choices: [
+          { key: `ア`, html: `<u>ch</u>aracter` },
+          { key: `イ`, html: `<u>ch</u>ef` },
+          { key: `ウ`, html: `s<u>ch</u>ool` },
+          { key: `エ`, html: `<u>ch</u>orus` }
+        ],
+        answer: `イ`,
+        translation: `ア character（性格・登場人物）／ イ chef（料理長・シェフ）／ ウ school（学校）／ エ chorus（合唱・コーラス）`,
+        vocab: [
+          `character：性格、登場人物（最初の ch は [k]）`,
+          `chef：料理人（ch は [ʃ]）`,
+          `chorus：合唱（ch は [k]）`
+        ],
+        structure: `発音ルール整理：<code>ch</code> には主に ① [tʃ]（チャ・チ：` + `chair` + `） ② [k]（カ・ク：` + `school` + `） ③ [ʃ]（シャ・シ：` + `chef` + `）の3種類があります。`,
+        reason: `ア（character）、ウ（school）、エ（chorus）の ch はすべて<strong>「ク（[k]）」</strong>の音で発音されます。イの <strong>chef</strong> だけが「シュ（[ʃ]）」の音になるため、これが正解です。`,
+        trap: `日本語でも「キャラクター」「スクール」「コーラス」と「カ行」で読む語と、「シェフ（サ行/シャ行）」で読む語を思い出すと迷いにくくなります。`
+      },
+      {
+        id: 'q3',
+        num: 3,
+        section: 'd1',
+        category: '大問(一) 3. 文の区切り',
+        type: 'choice',
+        instruction: `次の英文を読むとき、1か所だけ区切ってポーズを置くとすれば、ア〜エのどこが最も適当か1つ選びなさい。`,
+        stimulusHTML: `<p>The students <strong>[ア]</strong> practicing <strong>[イ]</strong> soccer <strong>[ウ]</strong> in the park <strong>[エ]</strong> are my friends.</p>`,
+        choices: [
+          { key: `ア`, text: `The students / practicing ...` },
+          { key: `イ`, text: `... practicing / soccer ...` },
+          { key: `ウ`, text: `... soccer / in the park ...` },
+          { key: `エ`, text: `... in the park / are my friends.` }
+        ],
+        answer: `エ`,
+        translation: `公園でサッカーを練習している生徒たちは、私の友だちです。`,
+        vocab: [
+          `practice：〜を練習する`,
+          `in the park：公園で`,
+          `friend：友だち`
+        ],
+        structure: `<span class="svo-chip">S</span> The students practicing soccer in the park（公園でサッカーを練習している生徒たちは） / <span class="svo-chip">V</span> are（〜です） / <span class="svo-chip">C</span> my friends（私の友だち）`,
+        reason: `英文を1か所だけ区切るときは、<strong>「長い主語（S）の終わり＝動詞（V）の直前」</strong>で区切るのがルールです。この文の本来の動詞は <code>are</code> なので、<code>The students</code> から <code>in the park</code> までがひとまとまりの主語です。よって <strong>エ</strong> で区切ります。`,
+        trap: `practicing は「練習している」と前の名詞（The students）を後ろから詳しく説明しているだけなので、そこで切らないようにしましょう。`
+      },
+      {
+        id: 'q4',
+        num: 4,
+        section: 'd2',
+        category: '大問(二) 同義文書き換え①',
+        type: 'word_input',
+        instruction: `次のA・Bの二つの文がほぼ同じ意味を表すように、（　）に適当な<strong>1語</strong>を英語で入力しなさい。`,
+        stimulusHTML: `<p><strong>A:</strong> This box is so heavy that I cannot move it.</p><p><strong>B:</strong> This box is not light ( <span class="blank-slot" id="preview-q4">　</span> ) for me to move.</p>`,
+        answers: [`enough`],
+        hint: `Aは「とても重いので、私はそれを動かせない」という意味です。Bは「私が動かすには<strong>十分に</strong>軽くない」と反対の形容詞（light）で言い換えます。「〜するほど十分に…」を表す <code>形容詞 + (　) + for 人 + to 動詞</code> の語を思い出しましょう。`,
+        translation: `A：この箱はとても重いので、私はそれを動かすことができません。<br>B：この箱は、私が動かすには十分に軽くありません。`,
+        vocab: [
+          `heavy：重い ⇔ light：軽い`,
+          `move：〜を動かす`,
+          `enough：十分に`
+        ],
+        structure: `<span class="svo-chip">S</span> This box / <span class="svo-chip">V</span> is not / <span class="svo-chip">C</span> light enough（十分に軽い） / <span class="svo-chip">M</span> for me to move（私が動かすのに）`,
+        reason: `<code>so ＋ 形容詞 ＋ that ＋ 主語 ＋ cannot 〜</code>（とても…なので〜できない）は、<code>not ＋ 反対の形容詞 ＋ enough ＋ (for 人) ＋ to 動詞の原形</code> に書き換えられます。空所には「十分に」を表す <strong>enough</strong> が入ります。`,
+        trap: `enough の語順に注意！<code>enough light</code> ではなく、必ず形容詞の<strong>後ろ</strong>（<code>light enough</code>）に置きます。また、Bの文末に <code>it</code> をつけない点も入試でよく問われます。`
+      },
+      {
+        id: 'q5',
+        num: 5,
+        section: 'd2',
+        category: '大問(二) 同義文書き換え②',
+        type: 'word_input',
+        instruction: `次のA・Bの二つの文がほぼ同じ意味を表すように、（　）に適当な<strong>1語</strong>を英語で入力しなさい。`,
+        stimulusHTML: `<p><strong>A:</strong> My sister began to study French two years ago, and she is still studying it.</p><p><strong>B:</strong> My sister has ( <span class="blank-slot" id="preview-q5">　</span> ) studying French for two years.</p>`,
+        answers: [`been`],
+        hint: `「2年前に始めて、今もまだ勉強し続けている」という継続中の動作を表します。<code>have / has ＋ (　) ＋ 動詞の-ing形</code>（現在完了進行形）の決まった形を思い出しましょう。`,
+        translation: `A：私の姉（妹）は2年前にフランス語を勉強し始め、今もまだ勉強しています。<br>B：私の姉（妹）は2年間ずっとフランス語を勉強し続けています。`,
+        vocab: [
+          `begin（過去形 began）：〜を始める`,
+          `French：フランス語`,
+          `still：まだ、今も`
+        ],
+        structure: `<span class="svo-chip">S</span> My sister / <span class="svo-chip">V</span> has been studying（ずっと勉強し続けている） / <span class="svo-chip">O</span> French / <span class="svo-chip">M</span> for two years（2年間）`,
+        reason: `過去のある時点から現在までずっと動作を続けているときは、現在完了進行形 <strong><code>have / has ＋ been ＋ 動詞の-ing形</code></strong> を使います。Bには <code>has</code> と <code>studying</code> があるので、間に <strong>been</strong> を入れます。`,
+        trap: `後ろが <code>studying</code>（-ing形）になっているので、<code>studied</code> と書いてはいけません。「has ＋ been ＋ -ing」の3語セットで覚えましょう。`
+      },
+      {
+        id: 'q6',
+        num: 6,
+        section: 'd3',
+        category: '大問(三) 前置詞・語法選択',
+        type: 'choice',
+        instruction: `次の英文の（　）に入る最も適当な語をア〜エの中から1つ選びなさい。`,
+        stimulusHTML: `<p>The culture in Japan is quite different (　　) that in Canada.</p>`,
+        choices: [
+          { key: `ア`, text: `with` },
+          { key: `イ`, text: `by` },
+          { key: `ウ`, text: `from` },
+          { key: `エ`, text: `for` }
+        ],
+        answer: `ウ`,
+        translation: `日本の文化は、カナダの文化とまったく異なります。`,
+        vocab: [
+          `culture：文化`,
+          `quite：まったく、とても`,
+          `be different from 〜：〜と異なる（違う）`
+        ],
+        structure: `<span class="svo-chip">S</span> The culture in Japan（日本の文化は） / <span class="svo-chip">V</span> is / <span class="svo-chip">C</span> quite different / <span class="svo-chip">M</span> from that in Canada（カナダの文化とは）`,
+        reason: `「〜と異なる（違う）」は <strong><code>be different from 〜</code></strong> という決まった熟語で表します。<code>from</code> には「（基準から）離れている」という意味があるため、違いを表すときに使われます。`,
+        trap: `日本語の「〜と」に引かれて <code>with</code>（ア）を選びやすいので要注意です。また、文後半の <code>that</code> は前の名詞 <code>the culture</code> のくり返しを避ける働きをしています。`
+      },
+      {
+        id: 'q7',
+        num: 7,
+        section: 'd4',
+        category: '大問(四) 対話文の応答',
+        type: 'choice',
+        instruction: `次の質問文に対する答えとして最も適当なものを、ア〜エの中から1つ選びなさい。`,
+        stimulusHTML: `<p>How often do you go to the library after school?</p>`,
+        choices: [
+          { key: `ア`, text: `Yes, I went there yesterday.` },
+          { key: `イ`, text: `Twice a week, usually on Tuesdays and Fridays.` },
+          { key: `ウ`, text: `For about thirty minutes by bicycle.` },
+          { key: `エ`, text: `At three thirty in the afternoon.` }
+        ],
+        answer: `イ`,
+        translation: `質問：放課後、どのくらいの頻度で（何回くらい）図書館に行きますか？<br>ア：はい、昨日そこへ行きました。<br>イ：週に2回、たいてい火曜日と金曜日です。<br>ウ：自転車で約30分間です。<br>エ：午後3時30分です。`,
+        vocab: [
+          `how often：どのくらいの頻度で（何回くらい）`,
+          `library：図書館`,
+          `twice a week：週に2回`
+        ],
+        structure: `<span class="svo-chip">疑問詞</span> How often（どのくらいの頻度で） / <span class="svo-chip">S</span> you / <span class="svo-chip">V</span> go / <span class="svo-chip">M</span> to the library after school?`,
+        reason: `<code>How often 〜?</code> は「どのくらいの回数・頻度で〜しますか」とたずねる質問です。「週に2回（Twice a week）」と回数を答えている <strong>イ</strong> が正解です。`,
+        trap: `疑問詞（How / What / When など）の質問に <strong>Yes / No（ア）では答えられません</strong>。また、ウは How long（どのくらいの期間・時間）、エは What time（何時）への返答なので見分けましょう。`
+      },
+      {
+        id: 'q8',
+        num: 8,
+        section: 'd5',
+        category: '大問(五) 対話文① 空所補充',
+        type: 'choice',
+        instruction: `左（または上）の対話文を読み、文中の <span class="inline-marker">A</span> に当てはまる最も適当なものをア〜エの中から1つ選びなさい。`,
+        stimulusHTML: `<p>直前の文脈：<code>The room was quite small, so [ A ].</code></p>`,
+        choices: [
+          { key: `ア`, text: `it was easy to find an empty seat` },
+          { key: `イ`, text: `we had to wait outside for a few minutes` },
+          { key: `ウ`, text: `nobody wanted to join the workshop` },
+          { key: `エ`, text: `the teacher asked us to go home early` }
+        ],
+        answer: `イ`,
+        translation: `部屋はかなり狭かったので、私たちは数分間外で待たなければなりませんでした。<br>ア：空いている席を見つけるのが簡単だった<br>イ：私たちは数分間外で待たなければならなかった<br>ウ：だれもワークショップに参加したがらなかった<br>エ：先生は私たちに早く帰宅するよう頼んだ`,
+        vocab: [
+          `quite small：かなり狭い（小さい）`,
+          `wait outside：外で待つ`,
+          `for a few minutes：数分間`
+        ],
+        structure: `<span class="svo-chip">理由</span> The room was quite small（部屋がかなり狭かった） + <code>so</code>（だから） + <span class="svo-chip">結果</span> we had to wait outside...（外で待たなければならなかった）`,
+        reason: `直前で「他の都市や海外からも来訪者が多く、部屋がかなり狭かった」と言っています。また、直後にホワイト先生が「それほど人気があるのは良いことですね（It's good that the workshop is so popular.）」と返しているため、混んでいて少し待ったことを表す <strong>イ</strong> が自然です。`,
+        trap: `<code>so</code> は「だから（原因 → 結果）」をつなぐ言葉です。「部屋が狭いのに席がすぐ見つかった（ア）」や「人気があるのに誰も参加しない（ウ）」は文脈が逆になります。`
+      },
+      {
+        id: 'q9',
+        num: 9,
+        section: 'd5',
+        category: '大問(五) 対話文② 語句整序',
+        type: 'word_order',
+        instruction: `対話文中の <span class="inline-marker">(2)</span> が「あなたの話を読む（聞く）のを楽しみにしています！」という意味になるように、単語を順番にタップして並べ替えなさい。`,
+        stimulusHTML: `<p><strong>Ms. White:</strong> Wonderful! (　　　　　　　　　　) your story!</p>`,
+        wordTiles: [`forward`, `I'm`, `hearing`, `to`, `looking`],
+        answerOrder: [`I'm`, `looking`, `forward`, `to`, `hearing`],
+        hint: `「〜するのを楽しみにしている」は <strong><code>be looking forward to ＋ 動詞の-ing形</code></strong> という定番の会話表現を使います。まず主語＋be動詞（<code>I'm</code>）を先頭に置きましょう。`,
+        translation: `すばらしいですね！あなたの話を聞くのを楽しみにしています！`,
+        vocab: [
+          `look forward to -ing：〜するのを楽しみに待つ`,
+          `hear：〜を聞く`,
+          `story：話、体験談`
+        ],
+        structure: `<span class="svo-chip">S</span> I / <span class="svo-chip">V</span> 'm looking forward to（〜を楽しみにしている） / <span class="svo-chip">O</span> hearing your story（あなたの話を聞くこと）`,
+        reason: `主語と動詞の短縮形 <code>I'm</code> を先頭にし、熟語 <code>looking forward to</code> を続けます。この <code>to</code> は前置詞なので、後ろには原形ではなく動名詞 <strong><code>hearing</code></strong> が来ます。`,
+        trap: `<code>to</code> の後ろは必ず動詞の原形だと思い込むのが一番のひっかけです！<code>look forward to 〜ing</code> はセットで丸暗記しておきましょう。`
+      },
+      {
+        id: 'q10',
+        num: 10,
+        section: 'd5',
+        category: '大問(五) 対話文③ 和文英訳',
+        type: 'writing',
+        instruction: `対話文中の下線部 <span class="inline-marker">(1)</span>「<strong>私は特別な道具を何も買う必要はなかった。</strong>」を英語に直しなさい。（<code>tools</code> と <code>any</code> を使うこと）`,
+        stimulusHTML: `<p><strong>Ms. White:</strong> Did you have to buy special tools for it?</p><p><strong>Kenta:</strong> No. <u>私は特別な道具を何も買う必要はなかった。</u> They lent us everything we needed.</p>`,
+        hint: `「〜する必要がなかった」は過去の否定 <strong><code>didn't have to ＋ 動詞の原形</code></strong> を使います。「特別な道具を何も〜ない」は否定文で <code>any special tools</code>（複数形）と書きます。`,
+        modelAnswer: `I didn't have to buy any special tools.`,
+        altAnswers: `I did not have to buy any special tools.`,
+        translation: `私は特別な道具を何も買う必要はありませんでした。`,
+        vocab: [
+          `don't / didn't have to V：Vする必要がない／なかった`,
+          `special：特別な`,
+          `tool：道具（複数形 tools）`
+        ],
+        structure: `<span class="svo-chip">S</span> I / <span class="svo-chip">V</span> didn't have to buy（買う必要がなかった） / <span class="svo-chip">O</span> any special tools（特別な道具を何も）`,
+        reason: `直前のホワイト先生の質問 <code>Did you have to buy ...?</code>（買う必要がありましたか？）に合わせて、過去の否定 <strong><code>I didn't have to buy ...</code></strong> を組み立てます。否定文で「何も〜ない」を表すため、<code>any</code> の後ろの名詞 <code>tools</code> は複数形にします。`,
+        trap: `「〜する必要がない」を <code>must not</code>（〜してはいけない）と混同しないこと！また、過去の話なので <code>don't</code> ではなく <strong><code>didn't</code></strong> にする点と、最後の <code>tools</code> の複数形 <code>s</code> を忘れないようにしましょう。`
+      },
+      {
+        id: 'q11',
+        num: 11,
+        section: 'd6',
+        category: '大問(六) 長文読解① 空所補充',
+        type: 'choice',
+        instruction: `左（または上）のスピーチ原稿を読み、第3段落の <span class="inline-marker">B</span> に入る最も適当なものをア〜エの中から1つ選びなさい。`,
+        stimulusHTML: `<p>第3段落：At the event, I learned that small actions at home can make a big difference. <strong>[ B ]</strong>, we can check our refrigerator before going shopping...</p>`,
+        choices: [
+          { key: `ア`, text: `However` },
+          { key: `イ`, text: `For example` },
+          { key: `ウ`, text: `Therefore` },
+          { key: `エ`, text: `Because` }
+        ],
+        answer: `イ`,
+        translation: `そのイベントで、家での小さな行動が大きな変化をもたらすことができると学びました。たとえば、買い物に行く前に冷蔵庫を確認することができます。`,
+        vocab: [
+          `however：しかしながら（逆接）`,
+          `for example：たとえば（例示）`,
+          `therefore：したがって（結果）`,
+          `make a difference：変化をもたらす、役立つ`
+        ],
+        structure: `<span class="svo-chip">S</span> we / <span class="svo-chip">V</span> can check / <span class="svo-chip">O</span> our refrigerator / <span class="svo-chip">M</span> before going shopping / <span class="svo-chip">M</span> so that we do not buy things we already have`,
+        reason: `空所の前の文で「家での小さな行動（small actions at home）」と大きな枠組みを述べ、空所の直後で「買い物前に冷蔵庫を確認する」という<strong>具体的な行動の例</strong>を示しています。よって「たとえば」を表す <strong><code>For example</code>（イ）</strong> が正解です。`,
+        trap: `第2段落に <code>However</code>（しかし）が出ているため、つられてアを選ばないようにしましょう。前後の文が「反対の話」なのか「具体的な例」なのかを見極めるのがポイントです。`
+      },
+      {
+        id: 'q12',
+        num: 12,
+        section: 'd6',
+        category: '大問(六) 長文読解② 内容説明',
+        type: 'writing',
+        instruction: `スピーチの話し手が「食品ロスを減らすために、私たちが家でできる小さな行動」として挙げていることを<strong>2つ</strong>、日本語で具体的に書きなさい。`,
+        stimulusHTML: `<p>本文のヒント：第3段落（<code>At the event, I learned ...</code> で始まる段落）の2文目と3文目を読み取りましょう。</p>`,
+        hint: `第3段落にある <strong><code>we can check ...</code></strong>（買い物前に何をするか）と、<strong><code>We can also try to finish ... and save ...</code></strong>（食事のとき何をするか）の2点を探して日本語にまとめます。`,
+        modelAnswer: `① すでに家にあるものを買わないように、買い物に行く前に冷蔵庫を確認すること。\n② お皿の食べ物をすべて食べきり、食べ残しは次の食事のためにとっておくこと。`,
+        altAnswers: `① 買い物前に冷蔵庫を確認して買いすぎを防ぐこと。 ② 食べ残しをなくすか、次の食事のために保存すること。`,
+        translation: `（第3段落2〜3文目）たとえば、すでに持っているものを買わないように、買い物に行く前に冷蔵庫を確認することができます。また、お皿の上の食べ物をすべて食べきり、食べ残しは次の食事のためにとっておくこともできます。`,
+        vocab: [
+          `refrigerator：冷蔵庫`,
+          `before going shopping：買い物に行く前に`,
+          `finish all the food：食べ物をすべて食べきる`,
+          `leftovers：食べ残し（残り物）`
+        ],
+        structure: `2文目：<span class="svo-chip">S</span> we / <span class="svo-chip">V</span> can check / <span class="svo-chip">O</span> our refrigerator / <span class="svo-chip">M</span> so that we do not buy things we already have<br>3文目：<span class="svo-chip">S</span> We / <span class="svo-chip">V</span> can also try / <span class="svo-chip">O</span> to finish ... and save leftovers ...`,
+        reason: `第3段落が「家での小さな行動（small actions at home）」の説明パートです。1つ目の <code>check our refrigerator before going shopping</code>（買い物前の冷蔵庫チェック）と、2つ目の <code>finish all the food on our plates and save leftovers</code>（食べきりと食べ残しの保存）を過不足なくまとめれば正解です。`,
+        trap: `第4段落の「地元の農場と地域食堂をつなぐ（connect local farms with community kitchens）」は話し手の<strong>将来の目標</strong>なので、「家でできる小さな行動」として書かないように注意しましょう。`
+      }
+    ];
+
+    const SECTIONS = [
+      {
+        id: 'd1',
+        kicker: '大問(一) 相当・3問',
+        title: '音声・発音・文の区切り',
+        subtitle: '対話の中で最も強く読む語（プロミネンス）、つづりと発音の識別、英文の自然な区切り位置を確認します。',
+        hasPassage: false
+      },
+      {
+        id: 'd2',
+        kicker: '大問(二) 相当・2問',
+        title: '文法・同義文書き換え',
+        subtitle: '上の文と同じ意味になるように、基本文法（enough to 構文・現在完了進行形など）を使って1語で言い換えます。',
+        hasPassage: false
+      },
+      {
+        id: 'd3',
+        kicker: '大問(三) 相当・1問',
+        title: '前置詞・語法選択',
+        subtitle: '文脈や決まった熟語に当てはまる前置詞を正確に選びます。',
+        hasPassage: false
+      },
+      {
+        id: 'd4',
+        kicker: '大問(四) 相当・1問',
+        title: '対話文の応答選択',
+        subtitle: '疑問詞や質問のねらいをすばやく見抜き、最も自然な返答を選びます。',
+        hasPassage: false
+      },
+      {
+        id: 'd5',
+        kicker: '大問(五) 相当・3問',
+        title: '対話文読解・語句整序・英作文',
+        subtitle: '生徒の健太（Kenta）とALTのホワイト先生（Ms. White）の会話を読んで、空所補充・並べ替え・和文英訳に答えます。',
+        hasPassage: true,
+        passageTitle: '【対話文】伝統工芸ワークショップの体験（約185語）',
+        passageLines: [
+          { speaker: 'Ms. White:', text: `Kenta, I heard you joined a traditional craft workshop last Sunday. How was it?` },
+          { speaker: 'Kenta:', text: `It was great! I tried making a small bag with <em>Iyo-kasuri</em>, a traditional cloth from Ehime.` },
+          { speaker: 'Ms. White:', text: `That sounds wonderful. Was it difficult to make it?` },
+          { speaker: 'Kenta:', text: `A little, at first. A kind teacher showed us each step clearly, so everyone could finish their bags.` },
+          { speaker: 'Ms. White:', text: `I'd love to try it too. Did many tourists come to the workshop?` },
+          { speaker: 'Kenta:', text: `Yes, there were visitors from other cities and even from abroad. The room was quite small, so <span class="inline-marker">A</span>.` },
+          { speaker: 'Ms. White:', text: `I see. It's good that the workshop is so popular. Did you have to buy special tools for it?` },
+          { speaker: 'Kenta:', text: `No. <span class="inline-marker">(1)</span> <u>私は特別な道具を何も買う必要はなかった。</u> They lent us everything we needed.` },
+          { speaker: 'Ms. White:', text: `That's nice for beginners! You should share this experience in our English class next week.` },
+          { speaker: 'Kenta:', text: `Sure! I'll prepare some photos for my talk.` },
+          { speaker: 'Ms. White:', text: `Wonderful! <span class="inline-marker">(2)</span> ( forward / I'm / hearing / to / looking ) your story!` },
+          { speaker: 'Kenta:', text: `Thank you, Ms. White. I will do my best!` }
+        ],
+        passageNotes: `<strong>(注)</strong> traditional 伝統的な / craft 工芸 / workshop 体験教室 / cloth 布 / from abroad 海外から / lend（過去形 lent） 貸す / beginner 初心者 / prepare 準備する`,
+        passageTranslation: `
+          <p><strong>ホワイト先生：</strong>健太、先週の日曜日に伝統工芸の体験教室に参加したそうですね。どうでしたか？<br>
+          <strong>健太：</strong>とてもよかったです！愛媛の伝統的な織物である伊予絣を使って、小さなバッグを作ってみました。<br>
+          <strong>ホワイト先生：</strong>素敵ですね。作るのは難しかったですか？<br>
+          <strong>健太：</strong>最初は少しだけ。親切な先生が一つひとつの手順をわかりやすく教えてくれたので、全員がバッグを完成させることができました。<br>
+          <strong>ホワイト先生：</strong>私もやってみたいです。観光客もたくさん来ていましたか？<br>
+          <strong>健太：</strong>はい、ほかの都市や海外からの来訪者もいました。部屋がかなり狭かったので、[ A ]。<br>
+          <strong>ホワイト先生：</strong>なるほど。体験教室がそんなに人気なのはよいことですね。そのために特別な道具を買う必要はありましたか？<br>
+          <strong>健太：</strong>いいえ。(1) 私は特別な道具を何も買う必要はなかった。必要なものはすべて貸してくれました。<br>
+          <strong>ホワイト先生：</strong>初心者にはありがたいですね！来週の英語の授業でこの体験をみんなに共有するべきですよ。<br>
+          <strong>健太：</strong>もちろんです！発表のために写真をいくつか準備します。<br>
+          <strong>ホワイト先生：</strong>すばらしい！(2) あなたの話を聞くのを楽しみにしています！<br>
+          <strong>健太：</strong>ありがとうございます、ホワイト先生。ベストを尽くします！</p>
+        `
+      },
+      {
+        id: 'd6',
+        kicker: '大問(六) 相当・2問',
+        title: '長文読解・内容説明',
+        subtitle: '中学生のユイ（Yui）が書いたスピーチ原稿を読み、接続詞の補充と本文内容の説明に答えます。',
+        hasPassage: true,
+        passageTitle: '【スピーチ原稿】Small Actions for Reducing Food Waste（約215語）',
+        passageLines: [
+          { speaker: '', text: `Hello, everyone. Today I want to talk about food waste and what we can do about it. Every day, a large amount of good food is thrown away around the world, even though many people still do not have enough to eat. In Japan, too, millions of tons of food are wasted every year.` },
+          { speaker: '', text: `Why does this happen? Sometimes stores throw away food just because it does not look perfect. At home, people often buy too much food and forget to eat it before it goes bad. I used to think that one junior high school student could do nothing about such a big problem. However, after I joined a local volunteer event last summer, I realized that my idea was wrong.` },
+          { speaker: '', text: `At the event, I learned that small actions at home can make a big difference. <span class="inline-marker">B</span>, we can check our refrigerator before going shopping so that we do not buy things we already have. We can also try to finish all the food on our plates and save leftovers for the next meal.` },
+          { speaker: '', text: `Now, I have a goal for the future. I want to help connect local farms with community kitchens so that fresh vegetables are shared instead of being thrown away. Reducing food waste is not an easy goal, but we can change our community step by step. Let's start with one small action today. Thank you.` }
+        ],
+        passageNotes: `<strong>(注)</strong> reduce 〜を減らす / food waste 食品ロス / throw away 〜を捨てる / millions of 何百万もの / go bad 傷む・腐る / make a difference 変化をもたらす / refrigerator 冷蔵庫 / leftover 食べ残し / community kitchen 地域食堂 / instead of 〜の代わりに`,
+        passageTranslation: `
+          <p><strong>【第1段落】</strong>みなさん、こんにちは。今日は食品ロスと、それについて私たちが何ができるかをお話しします。多くの人がまだ十分食べるものを持っていないにもかかわらず、世界中で毎日、大量のよい食べ物が捨てられています。日本でも毎年何百万トンもの食べ物が無駄になっています。<br>
+          <strong>【第2段落】</strong>なぜこのようなことが起きるのでしょうか？お店では見た目が完璧でないというだけで食べ物を捨てることがあります。家庭では、食べ物を買いすぎて傷む前に食べるのを忘れてしまうことがよくあります。私はかつて、一人の女子中学生にはそんな大きな問題に対して何もできないと思っていました。しかし、昨年の夏に地域のボランティア行事に参加した後、自分の考えが間違っていたと気づきました。<br>
+          <strong>【第3段落】</strong>その行事で、家での小さな行動が大きな変化をもたらすことができると学びました。[ B ]、すでに持っているものを買わないように、買い物に行く前に冷蔵庫を確認することができます。また、お皿の上の食べ物をすべて食べきり、食べ残しは次の食事のためにとっておくこともできます。<br>
+          <strong>【第4段落】</strong>今、私には将来の目標があります。新鮮な野菜が捨てられる代わりに分け合われるよう、地元の農家と地域食堂をつなぐ手助けをしたいです。食品ロスを減らすことは簡単な目標ではありませんが、一歩ずつ地域を変えることができます。今日、一つの小さな行動から始めましょう。ありがとうございました。</p>
+        `
+      }
+    ];
+
+    let appState = {
+      answers: {},
+      wordOrders: {},
+      textInputs: {},
+      hintsOpen: {},
+      explanationsOpen: {},
+      reviewFlags: {},
+      filterMode: 'all'
+    };
+
+    function cloneEmptyState() {
+      return {
+        answers: {},
+        wordOrders: {},
+        textInputs: {},
+        hintsOpen: {},
+        explanationsOpen: {},
+        reviewFlags: {},
+        filterMode: 'all'
+      };
+    }
+
+    async function persistState() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === 'function') {
+        try {
+          await window.notebookAppApi.setAppState(appState);
+        } catch (err) {
+          // Safe fallback inside sandbox
+        }
+      }
+    }
+
+    function getQuestionStatus(q) {
+      const ans = appState.answers[q.id];
+      const flagged = Boolean(appState.reviewFlags[q.id]);
+      if (ans === 'correct') return { answered: true, correct: true, needsReview: flagged };
+      if (ans === 'wrong') return { answered: true, correct: false, needsReview: true };
+      return { answered: false, correct: false, needsReview: flagged };
+    }
+
+    function renderAll() {
+      const root = document.getElementById('quiz-root');
+      if (!root) return;
+
+      let html = '';
+      SECTIONS.forEach(sec => {
+        const secQuestions = QUESTIONS.filter(q => q.section === sec.id);
+        html += `<section class="exam-section" id="section-${sec.id}">`;
+        html += `
+          <div class="section-header">
+            <span class="section-kicker">${sec.kicker}</span>
+            <h2 class="section-title">${sec.title}</h2>
+            <p class="section-subtitle">${sec.subtitle}</p>
+          </div>
+        `;
+
+        if (sec.hasPassage) {
+          const linesHTML = sec.passageLines.map(line => {
+            const sp = line.speaker ? `<span class="speaker-name">${line.speaker}</span>` : '';
+            return `<p class="passage-line">${sp}${line.text}</p>`;
+          }).join('');
+
+          html += `<div class="reading-layout">`;
+          html += `
+            <aside class="passage-panel" aria-label="${sec.passageTitle}">
+              <div class="passage-header">
+                <h3 class="passage-title">${sec.passageTitle}</h3>
+                <button type="button" class="button button--secondary" onclick="togglePassageTrans('${sec.id}', this)">全訳・語句を見る</button>
+              </div>
+              <div class="passage-text">${linesHTML}</div>
+              <div class="passage-notes">${sec.passageNotes}</div>
+              <div class="passage-trans-box" id="trans-${sec.id}">
+                <strong>【復習用・全文の日本語訳】</strong>
+                ${sec.passageTranslation}
+              </div>
+            </aside>
+          `;
+          html += `<div class="questions-stack">`;
+          secQuestions.forEach(q => {
+            html += renderQuestionCard(q);
+          });
+          html += `</div></div>`;
+        } else {
+          html += `<div class="questions-stack">`;
+          secQuestions.forEach(q => {
+            html += renderQuestionCard(q);
+          });
+          html += `</div>`;
+        }
+
+        html += `</section>`;
+      });
+
+      root.innerHTML = html;
+      renderJumpButtons();
+      syncAllUIStates();
+    }
+
+    function renderQuestionCard(q) {
+      let bodyHTML = '';
+
+      if (q.type === 'choice') {
+        const btns = q.choices.map(ch => {
+          const labelContent = ch.html ? ch.html : ch.text;
+          return `
+            <button type="button" class="choice-btn" data-qid="${q.id}" data-choice="${ch.key}" onclick="selectChoice('${q.id}', '${ch.key}')">
+              <span class="choice-key">${ch.key}</span>
+              <span>${labelContent}</span>
+            </button>
+          `;
+        }).join('');
+        bodyHTML = `<div class="choices-grid">${btns}</div>`;
+      } else if (q.type === 'word_input') {
+        const savedText = escapeAttr(appState.textInputs[q.id] || '');
+        bodyHTML = `
+          <div class="input-group">
+            <label class="input-label" for="input-${q.id}">（　）に入る英単語（1語）</label>
+            <div class="input-hint-caption">半角英字の小文字で入力し、「答え合わせと解説を見る」を押してください。</div>
+            <input type="text" class="text-input" id="input-${q.id}" value="${savedText}" oninput="onWordInputChange('${q.id}', this.value)" autocomplete="off" spellcheck="false">
+          </div>
+          <div class="control-row">
+            <button type="button" class="button button--secondary" id="hint-btn-${q.id}" onclick="toggleHint('${q.id}')">ヒントを見る（使う文法・単語）</button>
+            <button type="button" class="button button--secondary" onclick="checkWordInput('${q.id}')">答え合わせと解説を見る</button>
+          </div>
+        `;
+      } else if (q.type === 'word_order') {
+        bodyHTML = `
+          <div class="input-group">
+            <span class="input-label">並べ替え解答欄（下の単語をタップして順に並べます）</span>
+            <div class="order-tray" id="tray-${q.id}" aria-live="polite"></div>
+          </div>
+          <div class="word-bank" id="bank-${q.id}"></div>
+          <div class="control-row">
+            <button type="button" class="button button--secondary" onclick="undoWordOrder('${q.id}')">1つ戻す</button>
+            <button type="button" class="button button--secondary" onclick="clearWordOrder('${q.id}')">並べ直す</button>
+            <button type="button" class="button button--secondary" id="hint-btn-${q.id}" onclick="toggleHint('${q.id}')">ヒントを見る（使う文法・単語）</button>
+            <button type="button" class="button button--secondary" onclick="checkWordOrder('${q.id}')">答え合わせと解説を見る</button>
+          </div>
+        `;
+      } else if (q.type === 'writing') {
+        const savedText = escapeHTML(appState.textInputs[q.id] || '');
+        bodyHTML = `
+          <div class="input-group">
+            <label class="input-label" for="input-${q.id}">あなたの解答メモ（入力せずに紙へ書いて確認してもOKです）</label>
+            <textarea class="text-area" id="input-${q.id}" oninput="onTextAreaChange('${q.id}', this.value)">${savedText}</textarea>
+          </div>
+          <div class="control-row">
+            <button type="button" class="button button--secondary" id="hint-btn-${q.id}" onclick="toggleHint('${q.id}')">ヒントを見る（文法・本文の箇所）</button>
+            <button type="button" class="button button--secondary" onclick="revealWritingModel('${q.id}')">解答例とポイント解説を見る</button>
+          </div>
+        `;
+      }
+
+      return `
+        <article class="q-card" id="card-${q.id}">
+          <div class="q-top-bar">
+            <div class="q-title-group">
+              <span class="step-badge">Q${q.num}</span>
+              <span class="q-category-tag">${q.category}</span>
+              <span class="q-status-tag" id="status-${q.id}">未解答</span>
+            </div>
+            <button type="button" class="review-toggle-btn" id="revbtn-${q.id}" onclick="toggleReviewFlag('${q.id}')">復習マーク</button>
+          </div>
+          <p class="q-instruction">${q.instruction}</p>
+          <div class="q-stimulus">${q.stimulusHTML}</div>
+          ${bodyHTML}
+          <div class="hint-box" id="hint-${q.id}">
+            <div class="hint-box-title">考えるヒント</div>
+            <div>${q.hint || ''}</div>
+          </div>
+          <div class="explanation-box" id="exp-${q.id}"></div>
+        </article>
+      `;
+    }
+
+    function renderJumpButtons() {
+      const container = document.getElementById('jump-buttons');
+      if (!container) return;
+      container.innerHTML = QUESTIONS.map(q => {
+        return `<button type="button" class="q-jump-btn" id="jump-${q.id}" onclick="jumpToQuestion('${q.id}')">${q.num}</button>`;
+      }).join('');
+    }
+
+    function syncAllUIStates() {
+      QUESTIONS.forEach(q => {
+        syncQuestionUI(q);
+      });
+      applyFilter();
+      updateDashboardMetrics();
+    }
+
+    function syncQuestionUI(q) {
+      const statusEl = document.getElementById(`status-${q.id}`);
+      const jumpEl = document.getElementById(`jump-${q.id}`);
+      const revBtn = document.getElementById(`revbtn-${q.id}`);
+      const hintEl = document.getElementById(`hint-${q.id}`);
+      const hintBtn = document.getElementById(`hint-btn-${q.id}`);
+      const expEl = document.getElementById(`exp-${q.id}`);
+
+      const st = getQuestionStatus(q);
+
+      if (statusEl) {
+        statusEl.className = 'q-status-tag';
+        if (st.answered && st.correct) {
+          statusEl.classList.add('is-correct');
+          statusEl.textContent = '〇 正解';
+        } else if (st.answered && !st.correct) {
+          statusEl.classList.add('is-wrong');
+          statusEl.textContent = '✕ 要復習';
+        } else {
+          statusEl.textContent = '未解答';
+        }
+      }
+
+      if (jumpEl) {
+        jumpEl.className = 'q-jump-btn';
+        if (st.needsReview) {
+          jumpEl.classList.add('is-review');
+        } else if (st.correct) {
+          jumpEl.classList.add('is-correct');
+        }
+      }
+
+      if (revBtn) {
+        if (appState.reviewFlags[q.id]) {
+          revBtn.classList.add('is-flagged');
+          revBtn.textContent = '★ 復習中';
+        } else {
+          revBtn.classList.remove('is-flagged');
+          revBtn.textContent = '復習マーク';
+        }
+      }
+
+      if (hintEl) {
+        if (appState.hintsOpen[q.id]) {
+          hintEl.classList.add('is-open');
+          if (hintBtn) hintBtn.textContent = 'ヒントを隠す';
+        } else {
+          hintEl.classList.remove('is-open');
+          if (hintBtn) hintBtn.textContent = q.type === 'writing' ? 'ヒントを見る（文法・本文の箇所）' : 'ヒントを見る（使う文法・単語）';
+        }
+      }
+
+      if (q.type === 'choice') {
+        const chosen = appState.textInputs[q.id];
+        const btns = document.querySelectorAll(`.choice-btn[data-qid="${q.id}"]`);
+        btns.forEach(btn => {
+          btn.classList.remove('is-selected-correct', 'is-selected-wrong', 'is-answer-highlight');
+          const key = btn.getAttribute('data-choice');
+          if (chosen) {
+            if (key === chosen && chosen === q.answer) {
+              btn.classList.add('is-selected-correct');
+            } else if (key === chosen && chosen !== q.answer) {
+              btn.classList.add('is-selected-wrong');
+            } else if (key === q.answer && chosen !== q.answer) {
+              btn.classList.add('is-answer-highlight');
+            }
+          }
+        });
+        if (chosen && expEl) {
+          renderExplanation(q, expEl, chosen === q.answer, chosen);
+        } else if (expEl) {
+          expEl.className = 'explanation-box';
+          expEl.innerHTML = '';
+        }
+      } else if (q.type === 'word_input') {
+        const preview = document.getElementById(`preview-${q.id}`);
+        const val = (appState.textInputs[q.id] || '').trim();
+        if (preview) {
+          preview.textContent = val ? val : '　';
+        }
+        if (appState.explanationsOpen[q.id] && expEl) {
+          const isOk = q.answers.includes(val.toLowerCase());
+          renderExplanation(q, expEl, isOk, val || '（未入力）');
+        } else if (expEl) {
+          expEl.className = 'explanation-box';
+          expEl.innerHTML = '';
+        }
+      } else if (q.type === 'word_order') {
+        renderWordOrderUI(q);
+        if (appState.explanationsOpen[q.id] && expEl) {
+          const order = appState.wordOrders[q.id] || [];
+          const isOk = order.length === q.answerOrder.length && order.every((w, idx) => w === q.answerOrder[idx]);
+          renderExplanation(q, expEl, isOk, order.join(' ') || '（未選択）');
+        } else if (expEl) {
+          expEl.className = 'explanation-box';
+          expEl.innerHTML = '';
+        }
+      } else if (q.type === 'writing') {
+        if (appState.explanationsOpen[q.id] && expEl) {
+          renderWritingExplanation(q, expEl);
+        } else if (expEl) {
+          expEl.className = 'explanation-box';
+          expEl.innerHTML = '';
+        }
+      }
+    }
+
+    function renderExplanation(q, expEl, isOk, userDisplay) {
+      let verdictHTML = '';
+      if (q.type === 'choice') {
+        verdictHTML = isOk
+          ? `<div class="verdict-banner is-correct">〇 正解です！（あなたの選択：${escapeHTML(userDisplay)}）</div>`
+          : `<div class="verdict-banner is-wrong">✕ 不正解（あなたの選択：${escapeHTML(userDisplay)} ／ 正解：${q.answer}）</div>`;
+      } else if (q.type === 'word_input') {
+        verdictHTML = isOk
+          ? `<div class="verdict-banner is-correct">〇 正解です！（${escapeHTML(q.answers[0])}）</div>`
+          : `<div class="verdict-banner is-wrong">✕ 惜しい！（あなたの入力：${escapeHTML(userDisplay)} ／ 正解：${q.answers[0]}）</div>`;
+      } else if (q.type === 'word_order') {
+        const correctStr = q.answerOrder.join(' ');
+        verdictHTML = isOk
+          ? `<div class="verdict-banner is-correct">〇 正解です！（${correctStr}）</div>`
+          : `<div class="verdict-banner is-wrong">✕ 順番を確認しよう（あなたの並び：${escapeHTML(userDisplay)} ／ 正解：${correctStr}）</div>`;
+      }
+
+      const vocabHTML = q.vocab.map(v => `<li>${v}</li>`).join('');
+
+      expEl.className = `explanation-box is-open ${isOk ? 'is-correct' : 'is-wrong'}`;
+      expEl.innerHTML = `
+        ${verdictHTML}
+        <div class="exp-grid">
+          <div class="exp-block">
+            <div class="exp-block-title">① 英文の意味と重要語句</div>
+            <p>${q.translation}</p>
+            <ul class="vocab-list">${vocabHTML}</ul>
+          </div>
+          <div class="exp-block">
+            <div class="exp-block-title">② 文の構造（S・V・Oなどの骨組み）</div>
+            <p>${q.structure}</p>
+          </div>
+          <div class="exp-block">
+            <div class="exp-block-title">③ 正解の根拠（なぜこの答えになるか）</div>
+            <p>${q.reason}</p>
+          </div>
+          <div class="exp-block">
+            <div class="exp-block-title">④ ひっかけ・注意ポイント</div>
+            <p>${q.trap}</p>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderWritingExplanation(q, expEl) {
+      const vocabHTML = q.vocab.map(v => `<li>${v}</li>`).join('');
+      const st = appState.answers[q.id];
+      const boxTone = st === 'correct' ? 'is-correct' : (st === 'wrong' ? 'is-wrong' : '');
+      const modelFormatted = escapeHTML(q.modelAnswer).replace(/\n/g, '<br>');
+      const altFormatted = q.altAnswers ? `<p><strong>別解例：</strong>${escapeHTML(q.altAnswers)}</p>` : '';
+
+      expEl.className = `explanation-box is-open ${boxTone}`;
+      expEl.innerHTML = `
+        <div class="verdict-banner is-model">【解答例】</div>
+        <div class="exp-block">
+          <p><strong>${modelFormatted}</strong></p>
+          ${altFormatted}
+        </div>
+        <div class="self-grade-row">
+          <span class="self-grade-label">自己採点して進捗に記録：</span>
+          <button type="button" class="button button--positive" onclick="setWritingResult('${q.id}', 'correct')">〇 書けた（正解）</button>
+          <button type="button" class="button button--danger-outline" onclick="setWritingResult('${q.id}', 'wrong')">✕ まだ（復習リストへ）</button>
+        </div>
+        <div class="exp-grid">
+          <div class="exp-block">
+            <div class="exp-block-title">① 英文の意味と重要語句</div>
+            <p>${q.translation}</p>
+            <ul class="vocab-list">${vocabHTML}</ul>
+          </div>
+          <div class="exp-block">
+            <div class="exp-block-title">② 文の構造（S・V・Oなどの骨組み）</div>
+            <p>${q.structure}</p>
+          </div>
+          <div class="exp-block">
+            <div class="exp-block-title">③ 正解の根拠・書き方の手順</div>
+            <p>${q.reason}</p>
+          </div>
+          <div class="exp-block">
+            <div class="exp-block-title">④ ひっかけ・注意ポイント</div>
+            <p>${q.trap}</p>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderWordOrderUI(q) {
+      const trayEl = document.getElementById(`tray-${q.id}`);
+      const bankEl = document.getElementById(`bank-${q.id}`);
+      if (!trayEl || !bankEl) return;
+
+      const selectedIndices = appState.wordOrders[`${q.id}_idx`] || [];
+      if (selectedIndices.length === 0) {
+        trayEl.innerHTML = `<span class="order-placeholder">下の単語ボタンをタップして、ここに英文を組み立ててください。</span>`;
+      } else {
+        trayEl.innerHTML = selectedIndices.map((tileIdx, pos) => {
+          const word = q.wordTiles[tileIdx];
+          return `<button type="button" class="word-tile word-tile--placed" onclick="removeOrderedWord('${q.id}', ${pos})">${word}</button>`;
+        }).join('');
+      }
+
+      bankEl.innerHTML = q.wordTiles.map((word, idx) => {
+        const used = selectedIndices.includes(idx);
+        return `<button type="button" class="word-tile ${used ? 'is-used' : ''}" ${used ? 'disabled' : ''} onclick="addOrderedWord('${q.id}', ${idx})">${word}</button>`;
+      }).join('');
+    }
+
+    function updateDashboardMetrics() {
+      const total = QUESTIONS.length;
+      let answered = 0;
+      let correct = 0;
+      let reviewCount = 0;
+
+      QUESTIONS.forEach(q => {
+        const st = getQuestionStatus(q);
+        if (st.answered) answered++;
+        if (st.correct) correct++;
+        if (st.needsReview) reviewCount++;
+      });
+
+      const progEl = document.getElementById('metric-progress');
+      const progDesc = document.getElementById('metric-progress-desc');
+      const progFill = document.getElementById('progress-fill');
+      const corrEl = document.getElementById('metric-correct');
+      const accEl = document.getElementById('metric-accuracy');
+      const revEl = document.getElementById('metric-review');
+
+      if (progEl) progEl.textContent = `${answered} / ${total} 問`;
+      if (progFill) progFill.style.width = `${Math.round((answered / total) * 100)}%`;
+      if (progDesc) {
+        if (answered === 0) {
+          progDesc.textContent = 'まだ解答が始まっていません。Q1から始めましょう。';
+        } else if (answered < total) {
+          progDesc.textContent = `残り ${total - answered} 問です。自分のペースで進めましょう。`;
+        } else {
+          progDesc.textContent = reviewCount > 0
+            ? `全12問完了！要復習の ${reviewCount} 問をもう一度確認しましょう。`
+            : '全12問完了！すべて正解・定着しています。';
+        }
+      }
+
+      if (corrEl) corrEl.textContent = `${correct} 問`;
+      if (accEl) {
+        accEl.textContent = answered > 0
+          ? `解答済み正答率：${Math.round((correct / answered) * 100)}%`
+          : '正答率：—';
+      }
+      if (revEl) revEl.textContent = `${reviewCount} 問`;
+    }
+
+    function applyFilter() {
+      const mode = appState.filterMode || 'all';
+      const banner = document.getElementById('filter-banner');
+      const btnRev = document.getElementById('btn-review-mode');
+      const btnAll = document.getElementById('btn-filter-all');
+      const btnUn = document.getElementById('btn-filter-unanswered');
+
+      if (btnRev) btnRev.classList.toggle('is-active', mode === 'review');
+      if (btnAll) btnAll.classList.toggle('is-active', mode === 'all');
+      if (btnUn) btnUn.classList.toggle('is-active', mode === 'unanswered');
+
+      let visibleCount = 0;
+
+      SECTIONS.forEach(sec => {
+        const secEl = document.getElementById(`section-${sec.id}`);
+        if (!secEl) return;
+        const secQs = QUESTIONS.filter(q => q.section === sec.id);
+        let secVisible = 0;
+
+        secQs.forEach(q => {
+          const cardEl = document.getElementById(`card-${q.id}`);
+          if (!cardEl) return;
+          const st = getQuestionStatus(q);
+          let show = true;
+          if (mode === 'review') show = st.needsReview;
+          else if (mode === 'unanswered') show = !st.answered;
+
+          cardEl.classList.toggle('is-hidden', !show);
+          if (show) {
+            secVisible++;
+            visibleCount++;
+          }
+        });
+
+        secEl.classList.toggle('is-hidden', secVisible === 0);
+      });
+
+      if (banner) {
+        if (mode === 'review' && visibleCount === 0) {
+          banner.className = 'filter-banner is-visible';
+          banner.innerHTML = `<strong>現在、復習対象の問題はありません。</strong> 間違えた問題や「復習マーク」を付けた問題がここに表示されます。「すべて表示 (12問)」を押して演習を続けましょう。`;
+        } else if (mode === 'unanswered' && visibleCount === 0) {
+          banner.className = 'filter-banner is-visible';
+          banner.innerHTML = `<strong>未解答の問題はありません（全12問解答済み）。</strong>「間違えた・要復習だけ復習する」か「すべて表示」から見直しができます。`;
+        } else if (mode === 'review') {
+          banner.className = 'filter-banner is-visible';
+          banner.innerHTML = `<strong>復習モード表示中（${visibleCount}問）：</strong> 間違えた問題・復習マーク付きの問題だけを表示しています。`;
+        } else if (mode === 'unanswered') {
+          banner.className = 'filter-banner is-visible';
+          banner.innerHTML = `<strong>未解答のみ表示中（${visibleCount}問）：</strong> まだ解いていない問題だけを表示しています。`;
+        } else {
+          banner.className = 'filter-banner';
+          banner.innerHTML = '';
+        }
+      }
+    }
+
+    /* Event Handlers (Hoisted function declarations) */
+    function selectChoice(qid, choiceKey) {
+      const q = QUESTIONS.find(item => item.id === qid);
+      if (!q) return;
+      appState.textInputs[qid] = choiceKey;
+      appState.answers[qid] = (choiceKey === q.answer) ? 'correct' : 'wrong';
+      appState.explanationsOpen[qid] = true;
+      syncQuestionUI(q);
+      updateDashboardMetrics();
+      if (appState.filterMode !== 'all') applyFilter();
+      persistState();
+    }
+
+    function onWordInputChange(qid, value) {
+      appState.textInputs[qid] = value;
+      const preview = document.getElementById(`preview-${qid}`);
+      if (preview) {
+        preview.textContent = value.trim() ? value.trim() : '　';
+      }
+      persistState();
+    }
+
+    function checkWordInput(qid) {
+      const q = QUESTIONS.find(item => item.id === qid);
+      if (!q) return;
+      const inputEl = document.getElementById(`input-${qid}`);
+      const val = inputEl ? inputEl.value.trim() : (appState.textInputs[qid] || '').trim();
+      appState.textInputs[qid] = val;
+      const isOk = q.answers.includes(val.toLowerCase());
+      appState.answers[qid] = isOk ? 'correct' : 'wrong';
+      appState.explanationsOpen[qid] = true;
+      syncQuestionUI(q);
+      updateDashboardMetrics();
+      persistState();
+    }
+
+    function addOrderedWord(qid, tileIdx) {
+      const q = QUESTIONS.find(item => item.id === qid);
+      if (!q) return;
+      const key = `${qid}_idx`;
+      const arr = appState.wordOrders[key] || [];
+      if (!arr.includes(tileIdx)) {
+        arr.push(tileIdx);
+        appState.wordOrders[key] = arr;
+        appState.wordOrders[qid] = arr.map(i => q.wordTiles[i]);
+        syncQuestionUI(q);
+        persistState();
+      }
+    }
+
+    function removeOrderedWord(qid, pos) {
+      const q = QUESTIONS.find(item => item.id === qid);
+      if (!q) return;
+      const key = `${qid}_idx`;
+      const arr = appState.wordOrders[key] || [];
+      arr.splice(pos, 1);
+      appState.wordOrders[key] = arr;
+      appState.wordOrders[qid] = arr.map(i => q.wordTiles[i]);
+      syncQuestionUI(q);
+      persistState();
+    }
+
+    function undoWordOrder(qid) {
+      const q = QUESTIONS.find(item => item.id === qid);
+      if (!q) return;
+      const key = `${qid}_idx`;
+      const arr = appState.wordOrders[key] || [];
+      if (arr.length > 0) {
+        arr.pop();
+        appState.wordOrders[key] = arr;
+        appState.wordOrders[qid] = arr.map(i => q.wordTiles[i]);
+        syncQuestionUI(q);
+        persistState();
+      }
+    }
+
+    function clearWordOrder(qid) {
+      const q = QUESTIONS.find(item => item.id === qid);
+      if (!q) return;
+      appState.wordOrders[`${qid}_idx`] = [];
+      appState.wordOrders[qid] = [];
+      appState.explanationsOpen[qid] = false;
+      delete appState.answers[qid];
+      syncQuestionUI(q);
+      updateDashboardMetrics();
+      persistState();
+    }
+
+    function checkWordOrder(qid) {
+      const q = QUESTIONS.find(item => item.id === qid);
+      if (!q) return;
+      const order = appState.wordOrders[qid] || [];
+      const isOk = order.length === q.answerOrder.length && order.every((w, idx) => w === q.answerOrder[idx]);
+      appState.answers[qid] = isOk ? 'correct' : 'wrong';
+      appState.explanationsOpen[qid] = true;
+      syncQuestionUI(q);
+      updateDashboardMetrics();
+      persistState();
+    }
+
+    function onTextAreaChange(qid, value) {
+      appState.textInputs[qid] = value;
+      persistState();
+    }
+
+    function revealWritingModel(qid) {
+      const q = QUESTIONS.find(item => item.id === qid);
+      if (!q) return;
+      appState.explanationsOpen[qid] = true;
+      syncQuestionUI(q);
+      persistState();
+    }
+
+    function setWritingResult(qid, result) {
+      const q = QUESTIONS.find(item => item.id === qid);
+      if (!q) return;
+      appState.answers[qid] = result;
+      if (result === 'correct') {
+        appState.reviewFlags[qid] = false;
+      }
+      syncQuestionUI(q);
+      updateDashboardMetrics();
+      if (appState.filterMode !== 'all') applyFilter();
+      persistState();
+    }
+
+    function toggleHint(qid) {
+      const q = QUESTIONS.find(item => item.id === qid);
+      if (!q) return;
+      appState.hintsOpen[qid] = !appState.hintsOpen[qid];
+      syncQuestionUI(q);
+      persistState();
+    }
+
+    function toggleReviewFlag(qid) {
+      const q = QUESTIONS.find(item => item.id === qid);
+      if (!q) return;
+      appState.reviewFlags[qid] = !appState.reviewFlags[qid];
+      syncQuestionUI(q);
+      updateDashboardMetrics();
+      if (appState.filterMode !== 'all') applyFilter();
+      persistState();
+    }
+
+    function togglePassageTrans(secId, btn) {
+      const box = document.getElementById(`trans-${secId}`);
+      if (!box) return;
+      const isOpen = box.classList.toggle('is-open');
+      if (btn) {
+        btn.textContent = isOpen ? '全訳・語句を閉じる' : '全訳・語句を見る';
+      }
+    }
+
+    function setFilterMode(mode) {
+      appState.filterMode = mode;
+      applyFilter();
+      persistState();
+    }
+
+    function toggleReviewFilter() {
+      appState.filterMode = (appState.filterMode === 'review') ? 'all' : 'review';
+      applyFilter();
+      persistState();
+    }
+
+    function jumpToQuestion(qid) {
+      if (appState.filterMode !== 'all') {
+        appState.filterMode = 'all';
+        applyFilter();
+        persistState();
+      }
+      const el = document.getElementById(`card-${qid}`);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    function handleResetAll(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== 'true') {
+        btn.dataset.armed = 'true';
+        btn.textContent = 'もう一度押すと全解答をリセットします';
+        setTimeout(() => {
+          if (btn.dataset.armed === 'true') {
+            btn.dataset.armed = 'false';
+            btn.textContent = '解答をすべてリセット';
+          }
+        }, 4000);
+        return;
+      }
+      btn.dataset.armed = 'false';
+      btn.textContent = '解答をすべてリセット';
+      appState = cloneEmptyState();
+      renderAll();
+      persistState();
+    }
+
+    function escapeHTML(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function escapeAttr(str) {
+      return escapeHTML(str);
+    }
+
+    async function initApp() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === 'function') {
+        try {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === 'object') {
+            appState = Object.assign(cloneEmptyState(), saved);
+          }
+        } catch (err) {
+          appState = cloneEmptyState();
+        }
+      }
+      renderAll();
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === 'function') {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', initApp);
+  </script>
+</body>
+</html>
