@@ -1,0 +1,2032 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="handbook">
+  <title>令和8年度 松山東雲高等学校 推薦入学試験 数学｜過去問演習＆つまずきチェック</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/contrib/auto-render.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (Handbook) */
+      --background: #ffffff;
+      --surface-container-low: #f3f2f1;
+      --surface-container: #e8e7e5;
+      --surface-container-high: #dbdad9;
+
+      /* Ink */
+      --on-surface: #0b0c0c;
+      --on-surface-variant: #505a5f;
+
+      /* Rules */
+      --outline: #0b0c0c;
+      --outline-variant: #b1b4b6;
+
+      /* Accents */
+      --primary: #162e51;
+      --on-primary: #ffffff;
+      --primary-container: #d2e2f1;
+      --on-primary-container: #0c2d4a;
+      --secondary: #4c2c92;
+      --tertiary: #1a569e;
+      --error: #d4351c;
+      --on-error: #ffffff;
+
+      /* Data series */
+      --data-1: #1a569e;
+      --data-2: #c75a0a;
+      --data-3: #28a197;
+      --data-4: #4c2c92;
+      --data-context: #b1b4b6;
+
+      /* Fonts */
+      --font-headline: 'Noto Sans JP', 'Public Sans', sans-serif;
+      --font-body: 'Noto Sans JP', 'Public Sans', sans-serif;
+      --font-label: 'Noto Sans JP', 'Public Sans', sans-serif;
+
+      /* Shape (square corners per Handbook) */
+      --rounded: 0;
+      --rounded-lg: 0;
+      --rounded-full: 0;
+
+      /* Style effects */
+      --top-index-rule: 6px solid var(--primary);
+      --inset-rule: 5px solid var(--tertiary);
+      --inset-rule-primary: 5px solid var(--primary);
+      --inset-rule-warning: 5px solid var(--data-2);
+      --inset-rule-positive: 5px solid var(--positive);
+      --inset-rule-error: 5px solid var(--error);
+      --button-ground: 0 2px 0 #091526;
+      --button-ground-secondary: 0 2px 0 #858686;
+      --focus-yellow: #ffdd00;
+      --focus-ring: 3px solid var(--focus-yellow);
+      --focus-bar: inset 0 0 0 2px var(--on-surface);
+      --focus-underline: 0 -2px var(--focus-yellow), 0 4px var(--on-surface);
+
+      /* Shared semantic tokens */
+      --positive: #00703c;
+      --positive-container: #e6f4ec;
+      --warning: #c75a0a;
+      --warning-container: #fdf3eb;
+      --focus: var(--primary);
+
+      /* Type scale (Focused Tool) */
+      --display-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem);
+      --headline-size: clamp(1.2rem, 1.05rem + 0.5vw, 1.5rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-lg);
+      padding: var(--space-lg);
+      max-width: 960px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Top Index Header (Handbook Treatment 1) */
+    .index-header {
+      border-top: var(--top-index-rule);
+      border-bottom: 1px solid var(--on-surface);
+      padding: var(--space-sm) 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      color: var(--on-surface);
+    }
+    .index-meta {
+      color: var(--on-surface-variant);
+      font-weight: 600;
+    }
+
+    .title-block {
+      padding-bottom: var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+    h1 {
+      font-family: var(--font-headline);
+      font-size: var(--display-size);
+      font-weight: 800;
+      line-height: 1.15;
+      margin: 0 0 var(--space-sm) 0;
+      color: var(--on-surface);
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--on-surface-variant);
+      max-width: 65ch;
+      font-size: var(--body-size);
+    }
+
+    /* Inset notice (Handbook Treatment 2) */
+    .inset {
+      border-left: var(--inset-rule);
+      background: var(--surface-container-low);
+      padding: var(--space-md) var(--space-lg);
+    }
+    .inset--warning {
+      border-left: var(--inset-rule-warning);
+      background: var(--warning-container);
+    }
+    .inset-title {
+      font-weight: 700;
+      margin: 0 0 var(--space-xs) 0;
+      color: var(--on-surface);
+    }
+    .inset p, .inset ul {
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .inset ul {
+      padding-left: var(--space-lg);
+      margin-top: var(--space-xs);
+    }
+    .inset li + li {
+      margin-top: var(--space-xs);
+    }
+
+    /* Control & Progress Workspace */
+    .workspace-panel {
+      border-top: 2px solid var(--on-surface);
+      border-bottom: 2px solid var(--on-surface);
+      padding: var(--space-md) 0;
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    /* Tab Bar */
+    .tab-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      border-bottom: 2px solid var(--outline-variant);
+      padding-bottom: var(--space-sm);
+    }
+    .tab-btn {
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-in-out);
+    }
+    .tab-btn:hover {
+      background: var(--surface-container);
+    }
+    .tab-btn[aria-selected="true"] {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+      box-shadow: var(--button-ground);
+    }
+
+    /* Stats & Progress Bar */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .stat-tile {
+      border-left: var(--inset-rule);
+      background: var(--surface-container-low);
+      padding: var(--space-sm) var(--space-md);
+    }
+    .stat-tile--check {
+      border-left-color: var(--data-2);
+    }
+    .stat-label {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      display: block;
+    }
+    .stat-value {
+      font-size: var(--headline-size);
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface);
+      line-height: 1.2;
+      margin: var(--space-xs) 0;
+    }
+    .stat-desc {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+    .progress-track {
+      width: 100%;
+      height: 12px;
+      background: var(--surface-container-high);
+      border: 1px solid var(--outline-variant);
+      margin-top: var(--space-xs);
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--primary);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+
+    /* Filter & Action Rows */
+    .control-group {
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .control-label {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+
+    /* Grounded Buttons (Handbook Treatment 3) */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--body-size);
+      line-height: 1.25;
+      border: 0;
+      border-radius: var(--rounded);
+      cursor: pointer;
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      box-shadow: var(--button-ground-secondary);
+      transition: background-color var(--dur-micro) var(--ease-in-out), transform var(--dur-micro) var(--ease-out);
+      text-align: left;
+    }
+    .btn:hover {
+      background: var(--surface-container);
+    }
+    .btn:active {
+      transform: translateY(2px);
+      box-shadow: none;
+    }
+    .btn[aria-pressed="true"] {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      outline: 2px solid var(--tertiary);
+      outline-offset: -2px;
+      box-shadow: none;
+    }
+    .btn--primary {
+      background: var(--primary);
+      color: var(--on-primary);
+      box-shadow: var(--button-ground);
+    }
+    .btn--primary:hover {
+      background: var(--on-primary-container);
+    }
+    .btn--danger-outline {
+      background: var(--background);
+      color: var(--error);
+      border: 2px solid var(--error);
+      box-shadow: none;
+    }
+    .btn--danger-outline:hover {
+      background: var(--surface-container-low);
+    }
+
+    /* Focus treatment (Handbook Treatment 4) */
+    .btn:focus-visible,
+    .tab-btn:focus-visible,
+    .step-toggle:focus-visible,
+    .check-input:focus-visible,
+    .inline-btn:focus-visible {
+      outline: var(--focus-ring);
+      outline-offset: 0;
+      box-shadow: var(--focus-bar);
+    }
+
+    /* Section Headings */
+    .daimon-section {
+      display: grid;
+      gap: var(--space-md);
+      padding-top: var(--space-md);
+    }
+    .daimon-header {
+      border-bottom: 2px solid var(--on-surface);
+      padding-bottom: var(--space-sm);
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .daimon-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .daimon-title {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 800;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .daimon-tag {
+      display: inline-block;
+      padding: var(--space-xs) var(--space-sm);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-size: var(--label-size);
+      font-weight: 700;
+    }
+    .daimon-context {
+      background: var(--surface-container-low);
+      border-left: var(--inset-rule);
+      padding: var(--space-md);
+      margin-top: var(--space-xs);
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    /* Question Cards */
+    .q-list {
+      display: grid;
+      gap: var(--space-lg);
+    }
+    .q-card {
+      border: 1px solid var(--outline-variant);
+      border-top: 3px solid var(--primary);
+      background: var(--background);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-md);
+      container-type: inline-size;
+    }
+    .q-card[data-checked="true"] {
+      border-left: 5px solid var(--data-2);
+    }
+    .q-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      border-bottom: 1px solid var(--outline-variant);
+      padding-bottom: var(--space-sm);
+    }
+    .q-id-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 34px;
+      height: 30px;
+      padding: 0 var(--space-sm);
+      background: var(--primary);
+      color: var(--on-primary);
+      font-weight: 800;
+      font-size: 0.875rem;
+    }
+    .q-topic {
+      font-weight: 700;
+      color: var(--on-surface);
+      font-size: var(--subhead-size);
+    }
+    .q-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      align-items: center;
+    }
+    .status-tag {
+      font-size: var(--label-size);
+      font-weight: 700;
+      padding: var(--space-xs) var(--space-sm);
+      background: var(--surface-container-low);
+      color: var(--on-surface-variant);
+      border: 1px solid var(--outline-variant);
+    }
+    .status-tag--done {
+      background: var(--positive-container);
+      color: var(--positive);
+      border-color: var(--positive);
+    }
+    .status-tag--review {
+      background: var(--warning-container);
+      color: var(--warning);
+      border-color: var(--warning);
+    }
+
+    .q-prompt {
+      font-size: 1.05rem;
+      line-height: 1.75;
+      color: var(--on-surface);
+    }
+    .q-prompt p {
+      margin: 0 0 var(--space-sm) 0;
+    }
+    .q-prompt p:last-child {
+      margin-bottom: 0;
+    }
+
+    .source-missing {
+      border-left: var(--inset-rule-warning);
+      background: var(--warning-container);
+      padding: var(--space-sm) var(--space-md);
+      font-size: 0.9rem;
+      color: var(--on-surface);
+    }
+    .source-missing strong {
+      color: var(--warning);
+    }
+
+    /* SVG Figure Boxes */
+    .diagram-box {
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      padding: var(--space-md);
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .diagram-caption {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+    }
+    .diagram-svg {
+      display: block;
+      width: 100%;
+      max-width: 360px;
+      height: auto;
+    }
+
+    /* 3-Stage Disclosure UI (Strict Order: 1. Hint -> 2. Detail -> 3. Answer) */
+    .stages-stack {
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .stage-block {
+      border: 1px solid var(--outline-variant);
+    }
+    .step-toggle {
+      width: 100%;
+      min-height: 46px;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      cursor: pointer;
+      font-weight: 700;
+      text-align: left;
+      transition: background-color var(--dur-micro) var(--ease-in-out);
+    }
+    .step-toggle:hover {
+      background: var(--surface-container);
+    }
+    .step-toggle[aria-expanded="true"] {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+    .step-toggle--answer[aria-expanded="true"] {
+      background: var(--positive-container);
+      color: var(--positive);
+    }
+    .step-toggle-label {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .stage-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      background: var(--on-surface);
+      color: var(--background);
+      font-size: 0.8rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .stage-num--hint { background: var(--tertiary); }
+    .stage-num--detail { background: var(--primary); }
+    .stage-num--answer { background: var(--positive); }
+    .stage-state {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      flex-shrink: 0;
+    }
+
+    .stage-body {
+      padding: var(--space-md);
+      background: var(--background);
+      border-left: var(--inset-rule);
+      line-height: 1.75;
+    }
+    .stage-body--detail {
+      border-left: var(--inset-rule-primary);
+    }
+    .stage-body--answer {
+      border-left: var(--inset-rule-positive);
+      background: var(--surface-container-low);
+    }
+    .stage-body[hidden] {
+      display: none;
+    }
+
+    .answer-final {
+      font-size: 1.125rem;
+      font-weight: 800;
+      color: var(--on-surface);
+      padding: var(--space-sm) var(--space-md);
+      background: var(--background);
+      border: 2px solid var(--positive);
+      margin-bottom: var(--space-sm);
+    }
+    .answer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+      margin-top: var(--space-sm);
+    }
+    .inline-btn {
+      min-height: 40px;
+      padding: var(--space-xs) var(--space-sm);
+      background: var(--background);
+      border: 1px solid var(--outline);
+      cursor: pointer;
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--on-surface);
+    }
+    .inline-btn:hover {
+      background: var(--surface-container);
+    }
+
+    .spoiler-notice {
+      font-size: 0.875rem;
+      color: var(--warning);
+      font-weight: 700;
+      padding: var(--space-xs) var(--space-sm);
+      background: var(--warning-container);
+      border-left: var(--inset-rule-warning);
+    }
+
+    /* Stumble Checklist */
+    .stumble-box {
+      border-top: 1px solid var(--outline-variant);
+      padding-top: var(--space-md);
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .stumble-title {
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--on-surface);
+      margin: 0 0 var(--space-xs) 0;
+    }
+    .check-list {
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-in-out);
+    }
+    .check-item:hover {
+      background: var(--surface-container);
+    }
+    .check-item[data-active="true"] {
+      background: var(--warning-container);
+      border-color: var(--warning);
+    }
+    .check-input {
+      width: 22px;
+      height: 22px;
+      margin: 0;
+      accent-color: var(--data-2);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .check-text {
+      font-size: 0.9375rem;
+      line-height: 1.45;
+      color: var(--on-surface);
+    }
+
+    /* Empty state */
+    .empty-state {
+      border-left: var(--inset-rule);
+      background: var(--surface-container-low);
+      padding: var(--space-xl) var(--space-lg);
+      display: grid;
+      gap: var(--space-md);
+    }
+    .empty-state h2 {
+      margin: 0;
+      font-size: var(--headline-size);
+    }
+    .empty-state p {
+      margin: 0;
+      color: var(--on-surface-variant);
+    }
+
+    /* KaTeX overflow safety */
+    .katex-display {
+      overflow-x: auto;
+      overflow-y: hidden;
+      padding: var(--space-xs) 0;
+      margin: var(--space-sm) 0;
+      max-width: 100%;
+    }
+
+    /* Footer source note */
+    .source-footer {
+      border-top: 2px solid var(--on-surface);
+      padding-top: var(--space-md);
+      margin-top: var(--space-xl);
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+    }
+
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md) var(--space-sm);
+        gap: var(--space-md);
+      }
+      .q-card {
+        padding: var(--space-md);
+      }
+      .tab-btn, .btn {
+        width: 100%;
+        justify-content: flex-start;
+      }
+      .btn-row--compact .btn {
+        width: auto;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-grid">
+    <div class="index-header">
+      <span>松山東雲高等学校 入試数学 過去問学習ハンドブック</span>
+      <span class="index-meta">令和8年度 推薦入学試験（50分）＋ 対策講座過去問</span>
+    </div>
+
+    <header class="title-block">
+      <h1>令和8年度 松山東雲高等学校 推薦入試【数学】演習＆つまずき対策</h1>
+      <p class="subtitle">
+        実際の過去問（大問(一)〜(五)）と対策講座資料の過去問をベースに、<strong>「1. ヒント → 2. 詳細解説 → 3. 解答」</strong>の3段階で段階的に確認できる学習ツールです。自分のミスしやすいポイントをチェックして重点復習に使えます。
+      </p>
+    </header>
+
+    <section class="inset" aria-label="出題範囲と学習の進め方">
+      <p class="inset-title">推薦入試の出題範囲・使い方の手順</p>
+      <ul>
+        <li><strong>推薦入試の除外範囲：</strong>「円の性質」「三平方の定理」「標本調査」は出題されません（中学既習の計算・関数・図形の相似・折り返し・確率・データ活用が中心）。</li>
+        <li><strong>3段階開示：</strong>最初はすべて閉じています。自力で考えたあと、<strong>①ヒント → ②詳細解説 → ③解答</strong>の順に開いて確認してください。</li>
+        <li><strong>ソース未確認箇所の扱い：</strong>画像OCRで欠損・未確認の図表や一部座標は創作で補わず、「※ソース未確認（原本で確認・追記）」と明記しています。</li>
+      </ul>
+    </section>
+
+    <section class="workspace-panel" aria-label="進捗と絞り込み操作">
+      <div class="tab-row" role="tablist" aria-label="問題セット切り替え">
+        <button type="button" class="tab-btn" role="tab" id="tab-r8" aria-selected="true" onclick="switchTab('r8')">
+          令和8年度 推薦入試（本試験・21問）
+        </button>
+        <button type="button" class="tab-btn" role="tab" id="tab-extra" aria-selected="false" onclick="switchTab('extra')">
+          追加演習（R4〜R7 推薦入試過去問・11問）
+        </button>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-tile">
+          <span class="stat-label">解答を確認済み（進捗）</span>
+          <div class="stat-value" id="stat-progress-text">0 / 21 問</div>
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-fill" id="stat-progress-bar"></div>
+          </div>
+          <div class="stat-desc" id="stat-progress-pct">完了率 0%（解答を開くとカウントされます）</div>
+        </div>
+        <div class="stat-tile stat-tile--check">
+          <span class="stat-label">つまずきチェック記録</span>
+          <div class="stat-value" id="stat-check-text">0 問（0 項目）</div>
+          <div class="stat-desc">チェックを入れた問題は「チェックした問題だけ表示」で復習できます</div>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <span class="control-label">表示フィルター</span>
+        <div class="btn-row btn-row--compact">
+          <button type="button" class="btn" id="filter-all" aria-pressed="true" onclick="setFilter('all')">すべて表示</button>
+          <button type="button" class="btn" id="filter-checked" aria-pressed="false" onclick="setFilter('checked')">チェックした問題だけ表示</button>
+          <button type="button" class="btn" id="filter-incomplete" aria-pressed="false" onclick="setFilter('incomplete')">未完了のみ表示</button>
+        </div>
+      </div>
+
+      <div class="control-group" id="daimon-filter-group">
+        <span class="control-label">大問で絞り込み（令和8年度 推薦入試）</span>
+        <div class="btn-row btn-row--compact">
+          <button type="button" class="btn" id="daimon-all" aria-pressed="true" onclick="setDaimon('all')">全大問</button>
+          <button type="button" class="btn" id="daimon-1" aria-pressed="false" onclick="setDaimon('1')">(一) 計算</button>
+          <button type="button" class="btn" id="daimon-2" aria-pressed="false" onclick="setDaimon('2')">(二) 小問集合</button>
+          <button type="button" class="btn" id="daimon-3" aria-pressed="false" onclick="setDaimon('3')">(三) データ</button>
+          <button type="button" class="btn" id="daimon-4" aria-pressed="false" onclick="setDaimon('4')">(四) 関数</button>
+          <button type="button" class="btn" id="daimon-5" aria-pressed="false" onclick="setDaimon('5')">(五) 平面図形</button>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <span class="control-label">学習操作</span>
+        <div class="btn-row">
+          <button type="button" class="btn btn--primary" onclick="closeAllPanels()">すべて閉じる（再挑戦用）</button>
+          <button type="button" class="btn btn--danger-outline" id="btn-reset-all" onclick="resetAllProgress(this)">学習記録（完了・チェック）をリセット</button>
+        </div>
+      </div>
+    </section>
+
+    <main id="questions-container" aria-live="polite"></main>
+
+    <footer class="source-footer">
+      <p>
+        <strong>出典：</strong>ノートブック「松山東雲高等学校高校入試対策室」収録資料（令和8年度 松山東雲高等学校 推薦入学試験 数学・問題および解答用紙／令和9年度 入試説明会 入試対策講座 数学資料 R4〜R7 推薦入試抜粋）。
+      </p>
+    </footer>
+  </div>
+
+  <api-shim></api-shim>
+  <script>
+    const DAIMON_META = {
+      '1': {
+        title: `大問(一) 計算問題（小問5問）`,
+        tag: `基礎レベル・必答`,
+        context: ``
+      },
+      '2': {
+        title: `大問(二) 小問集合（小問7問）`,
+        tag: `標準レベル・作図・完全記述含む`,
+        context: ``
+      },
+      '3': {
+        title: `大問(三) データの活用（箱ひげ図）`,
+        tag: `標準レベル・四分位数・正誤判定`,
+        context: `<strong>【共通問題文】</strong>下の図は、A組40人、B組39人、C組38人の生徒がそれぞれ解いた、30点満点のクイズの得点の結果を、箱ひげ図に表したものである。このとき、次の問いに答えなさい。`,
+        missingNote: `<strong>※ソース未確認（原本で確認・追記）：</strong>元のPDF画像に含まれる「箱ひげ図（A組・B組・C組）」の細かい目盛り位置はテキスト抽出（OCR）で一部未取得のため、問題用紙の原本と照らし合わせて確認してください。`
+      },
+      '4': {
+        title: `大問(四) 関数（放物線と直線の融合）`,
+        tag: `標準〜やや難・変域・等積変形`,
+        context: `<strong>【共通問題文】</strong>下の図において、放物線① $y = \\dfrac{1}{2}x^2$、直線② $y = x + \\dfrac{3}{2}$ のグラフが、2点 $\\text{A}, \\text{B}$ で交わっている。また、①について、$x$ の変域は $-3 \\leqq x \\leqq 3$ である。このとき、次の問いに答えなさい。`,
+        diagramType: `func_r8`
+      },
+      '5': {
+        title: `大問(五) 平面図形（正三角形の折り返し・相似証明・計量）`,
+        tag: `やや難・証明記述・2次方程式`,
+        context: `<strong>【共通問題文】</strong>下の図のような、1辺が $3\\text{ cm}$ の正三角形 $\\text{ABC}$ があり、$\\text{EF}$ を折り目として折り返したあとの頂点 $\\text{A}$ の位置を点 $\\text{D}$ とし、$\\text{CD} = x\\text{ cm}$ とする。このとき、次の問いに答えなさい。`,
+        missingNote: `<strong>※文言注記：</strong>原本PDFのOCRに一部文字乱れがあるため、設問条件（$\\angle\\text{BDF}=50^\\circ$、$\\text{CE}=1\\text{ cm}$、$\\text{DF}$ を $x$ で表す等）は解答用紙の数値および問題文脈と照合した表記としています。原本でもご確認ください。`,
+        diagramType: `fold_r8`
+      }
+    };
+
+    const QUESTIONS = [
+      /* ===== 大問(一) 計算問題 ===== */
+      {
+        id: `r8-1-1`,
+        tab: `r8`,
+        daimon: `1`,
+        badge: `(一) 1`,
+        topic: `正負の数の除法`,
+        prompt: `次の計算をして、答えを書きなさい。<br>$$-54 \\div (-9)$$`,
+        hint: `負の数どうし（マイナス ÷ マイナス）の割り算です。まず「答えの符号（＋か−か）」を決め、次に数字どうし（絶対値）を割り算しましょう。`,
+        detail: `同符号（マイナス $\\div$ マイナス）のわり算は、答えの符号が <strong>プラス（$+$）</strong> になります。<br>数字どうしを割ると $54 \\div 9 = 6$ です。<br>$$-54 \\div (-9) = +(54 \\div 9) = 6$$`,
+        answer: `$6$`,
+        checks: [
+          `負 ÷ 負 の符号が「＋」になる判断を誤った`,
+          `九九・割り算の暗算をミスした`
+        ]
+      },
+      {
+        id: `r8-1-2`,
+        tab: `r8`,
+        daimon: `1`,
+        badge: `(一) 2`,
+        topic: `正負の数・分数の除法`,
+        prompt: `次の計算をして、答えを書きなさい。<br>$$5 \\div \\left(-\\dfrac{2}{5}\\right)$$`,
+        hint: `分数の割り算は「逆数のかけ算」に直します。符号（＋÷−）と、分母・分子をひっくり返す向きに注意しましょう。`,
+        detail: `異符号（プラス $\\div$ マイナス）なので、答えは <strong>マイナス（$-$）</strong> になります。<br>$\\left(-\\dfrac{2}{5}\\right)$ の逆数は $\\left(-\\dfrac{5}{2}\\right)$ なので、かけ算に直して計算します。<br>$$5 \\div \\left(-\\dfrac{2}{5}\\right) = 5 \\times \\left(-\\dfrac{5}{2}\\right) = -\\dfrac{5 \\times 5}{2} = -\\dfrac{25}{2}$$<br>※ 最初の $5$ と分母の $5$ をうっかり約分して消さないよう注意！逆数にすると分子どうしのかけ算になります。`,
+        answer: `$-\\dfrac{25}{2}$`,
+        checks: [
+          `逆数に直さずそのまま約分して「-2」と答えてしまった`,
+          `負の符号（−）を付け忘れた`
+        ]
+      },
+      {
+        id: `r8-1-3`,
+        tab: `r8`,
+        daimon: `1`,
+        badge: `(一) 3`,
+        topic: `単項式の乗除`,
+        prompt: `次の計算をして、答えを書きなさい。<br>$$\\dfrac{25}{4}ab^2 \\div \\left(-\\dfrac{5}{12}ab\\right)$$`,
+        hint: `後ろの項 $-\\dfrac{5}{12}ab$ に付いている文字 $ab$ は「分子」にあります（$-\\dfrac{5ab}{12}$）。逆数にするとき、文字 $ab$ も分母に回ることに注意しましょう。`,
+        detail: `1. 符号：プラス $\\div$ マイナス なので答えは <strong>マイナス（$-$）</strong>。<br>2. 逆数：$\\dfrac{5}{12}ab = \\dfrac{5ab}{12}$ なので、逆数は $\\dfrac{12}{5ab}$ です。<br>3. かけ算に直して約分します：<br>$$\\dfrac{25}{4}ab^2 \\div \\left(-\\dfrac{5}{12}ab\\right) = -\\dfrac{25ab^2}{4} \\times \\dfrac{12}{5ab}$$<br>・数字：$25 \\div 5 = 5$、$12 \\div 4 = 3$ より、$5 \\times 3 = 15$。<br>・文字：$\\dfrac{ab^2}{ab}$ より、$a$ は約分で消え、$b^2 \\div b = b$ が残ります。<br>よって $-15b$ となります。`,
+        answer: `$-15b$`,
+        checks: [
+          `割る式の文字 ab を分子に残したまま逆数にしてしまった`,
+          `係数の約分または文字の指数（b²÷b）でミスをした`
+        ]
+      },
+      {
+        id: `r8-1-4`,
+        tab: `r8`,
+        daimon: `1`,
+        badge: `(一) 4`,
+        topic: `平方根の計算（展開＋有理化）`,
+        prompt: `次の計算をして、答えを書きなさい。<br>$$(\\sqrt{3}+1)^2 - \\dfrac{6}{\\sqrt{3}}$$`,
+        hint: `前半は乗法公式 $(a+b)^2 = a^2 + 2ab + b^2$ を使って展開し、後半は分母の $\\sqrt{3}$ を有理化してからまとめましょう。`,
+        detail: `1. <strong>前半の展開：</strong>乗法公式 $(a+b)^2 = a^2 + 2ab + b^2$ を使います。<br>$$(\\sqrt{3}+1)^2 = (\\sqrt{3})^2 + 2 \\times \\sqrt{3} \\times 1 + 1^2 = 3 + 2\\sqrt{3} + 1 = 4 + 2\\sqrt{3}$$<br>2. <strong>後半の有理化：</strong>分母と分子に $\\sqrt{3}$ を掛けます。<br>$$\\dfrac{6}{\\sqrt{3}} = \\dfrac{6\\sqrt{3}}{\\sqrt{3} \\times \\sqrt{3}} = \\dfrac{6\\sqrt{3}}{3} = 2\\sqrt{3}$$<br>3. <strong>引き算：</strong><br>$$(4 + 2\\sqrt{3}) - 2\\sqrt{3} = 4$$<br>$\\sqrt{3}$ の項がちょうど打ち消し合って整数になります。`,
+        answer: `$4$`,
+        checks: [
+          `(√3+1)² の展開で真ん中の項 2√3 を落とした（3+1=4 としてしまった）`,
+          `6/√3 の有理化や約分をミスした`
+        ]
+      },
+      {
+        id: `r8-1-5`,
+        tab: `r8`,
+        daimon: `1`,
+        badge: `(一) 5`,
+        topic: `多項式の展開と引き算`,
+        prompt: `次の計算をして、答えを書きなさい。<br>$$(x+1)(x-2) - (x+3)(x-4)$$`,
+        hint: `後半の $(x+3)(x-4)$ には全体にマイナス（$-$）がかかっています。いきなりカッコを外さず、いったんカッコをつけたまま展開しましょう。`,
+        detail: `1. 前半を展開：$(x+1)(x-2) = x^2 - x - 2$<br>2. 後半をカッコつきで展開：$-(x+3)(x-4) = -(x^2 - x - 12)$<br>3. カッコを外してすべての項の符号を反転させます：<br>$$= x^2 - x - 2 - x^2 + x + 12$$<br>4. 同類項をまとめます：$x^2 - x^2 = 0$、$-x + x = 0$、$-2 + 12 = 10$。<br>よって答えは $10$ です。`,
+        answer: `$10$`,
+        checks: [
+          `後半 -(x+3)(x-4) のカッコを外すとき符号を反転し忘れた`,
+          `展開の定数項や x の係数の足し引きをミスした`
+        ]
+      },
+
+      /* ===== 大問(二) 小問集合 ===== */
+      {
+        id: `r8-2-1`,
+        tab: `r8`,
+        daimon: `2`,
+        badge: `(二) 1`,
+        topic: `2次方程式の解法`,
+        prompt: `2次方程式 $x^2 - 2x - 15 = 0$ を解け。`,
+        hint: `右辺が $0$ に整理されているので、まず因数分解ができないか考えましょう。「足して $-2$、掛けて $-15$」になる2つの整数を探します。`,
+        detail: `掛けて $-15$、足して $-2$ になる2つの整数は <strong>$-5$ と $+3$</strong> です。<br>（確認：$(-5) \\times 3 = -15$、$-5 + 3 = -2$）<br>よって左辺を因数分解すると、<br>$$(x - 5)(x + 3) = 0$$<br>$x - 5 = 0$ または $x + 3 = 0$ より、$x = 5$ または $x = -3$。<br>小さい順に整理すると $x = -3, 5$ となります。`,
+        answer: `$x = -3, 5$`,
+        checks: [
+          `掛けて-15・足して-2の数の組み合わせを間違えた`,
+          `因数分解した後の解の符号を逆にしてしまった（x=3, -5 と答えた）`
+        ]
+      },
+      {
+        id: `r8-2-2`,
+        tab: `r8`,
+        daimon: `2`,
+        badge: `(二) 2`,
+        topic: `2次関数 y=ax² の変域`,
+        prompt: `関数 $y = -\\dfrac{1}{2}x^2$ について、$x$ の変域が $-2 \\leqq x \\leqq 3$ のときの $y$ の変域を求めよ。`,
+        hint: `$x$ の変域 $-2 \\leqq x \\leqq 3$ の中に <strong>$x = 0$</strong> が含まれていることが最大のポイントです。$a < 0$ の放物線なので、原点 $(0, 0)$ が最大値か最小値かをグラフでイメージしましょう。`,
+        detail: `比例定数が $a = -\\dfrac{1}{2} < 0$ なので、グラフは原点 $(0, 0)$ を頂点として下に開きます（原点で <strong>最大値</strong> をとります）。<br>1. <strong>最大値：</strong>$x$ の変域に $0$ を含むため、$x = 0$ のとき最大値 $y = 0$。<br>2. <strong>最小値：</strong>$x = 0$ からより遠い端点で最小値をとります。<br>・$x = -2$ のとき $y = -\\dfrac{1}{2} \\times (-2)^2 = -2$<br>・$x = 3$ のとき $y = -\\dfrac{1}{2} \\times 3^2 = -\\dfrac{9}{2}$（$=-4.5$）<br>より小さいのは $-\\dfrac{9}{2}$ なので、$y$ の変域は $-\\dfrac{9}{2} \\leqq y \\leqq 0$ です。`,
+        answer: `$-\\dfrac{9}{2} \\leqq y \\leqq 0$`,
+        checks: [
+          `x=0 のときの最大値 y=0 を見落とし、-9/2 ≦ y ≦ -2 と答えた`,
+          `端点の2乗計算（(-2)²=4 など）や分数の計算ミスをした`
+        ]
+      },
+      {
+        id: `r8-2-3`,
+        tab: `r8`,
+        daimon: `2`,
+        badge: `(二) 3`,
+        topic: `データの活用（最頻値）`,
+        prompt: `下のヒストグラムは、ある店の1月〜6月の契約件数をまとめた結果である。1月〜6月の契約件数の最頻値を求めよ。`,
+        missingNote: `<strong>※ソース未確認（原本で確認・追記）：</strong>ヒストグラム（横軸：1〜6月、縦軸：0〜9件）の棒の高さは画像OCRで未取得のため、原本のグラフを見て各月の件数を確認してください。`,
+        hint: `<strong>最頻値（モード）</strong>とは、資料の中で「度数が最も多い値（ヒストグラムで棒が一番高いところ）」を指します。問題文と解答形式から「何月が最も多かったか」を読み取ります。`,
+        detail: `ヒストグラムの中で契約件数（度数）が最も多い棒を探します。<br>令和8年度推薦入試の解答用紙では模範解答が <strong>「2月」</strong> となっています（件数ではなく最も度数が集中した月を答える設問です）。<br>※ 各月の正確な棒の高さは、お手元の問題用紙（原本）のヒストグラムで確認してください。`,
+        answer: `2月`,
+        checks: [
+          `最頻値（モード）と中央値（メジアン）・平均値の意味を混同した`,
+          `答え方（月で答えるか件数で答えるか）を取り違えた`
+        ]
+      },
+      {
+        id: `r8-2-4`,
+        tab: `r8`,
+        daimon: `2`,
+        badge: `(二) 4`,
+        topic: `確率（硬貨3回）`,
+        prompt: `硬貨を3回投げたとき、表がちょうど2回出る確率を求めよ。`,
+        hint: `1回目・2回目・3回目の「表・裏」の出方を樹形図ですべて書き出してみましょう。全部で何通りあるか、そのうち「表がちょうど2回」が何通りかを数えます。`,
+        detail: `1回につき表・裏の2通りがあるので、3回投げたときのすべての出方は $2 \\times 2 \\times 2 = 8$ 通りです。<br>すべて書き出すと次のようになります（表＝○、裏＝×）：<br>1. (○, ○, ○)　2. <strong>(○, ○, ×)</strong>　3. <strong>(○, ×, ○)</strong>　4. (○, ×, ×)<br>5. <strong>(×, ○, ○)</strong>　6. (×, ○, ×)　7. (×, ×, ○)　8. (×, ×, ×)<br>このうち「表がちょうど2回」出るのは太字の <strong>3通り</strong> です。<br>よって求める確率は $\\dfrac{3}{8}$ です。`,
+        answer: `$\\dfrac{3}{8}$`,
+        checks: [
+          `全事象（2×2×2=8通り）を数え漏らした（6通り等にしてしまった）`,
+          `「ちょうど2回」を「2回以上（4通り）」と読み違えた`
+        ]
+      },
+      {
+        id: `r8-2-5`,
+        tab: `r8`,
+        daimon: `2`,
+        badge: `(二) 5`,
+        topic: `空間図形（回転体の体積）`,
+        prompt: `下の図の長方形 $\\text{ABCD}$ を辺 $\\text{DC}$ を軸として1回転させてできる立体の体積を求めよ。（円周率は $\\pi$ を用いること。）`,
+        diagramType: `cylinder_r8`,
+        hint: `辺 $\\text{DC}$ を軸にして1回転させると <strong>円柱</strong> ができます。辺 $\\text{AD} = 2\\text{ cm}$ が「底面の半径」、辺 $\\text{DC} = 5\\text{ cm}$ が「高さ」になることを確認しましょう。`,
+        detail: `長方形 $\\text{ABCD}$ を辺 $\\text{DC}$ を軸として1回転させると、次の円柱ができます。<br>・底面の半径：$r = \\text{AD} = 2\\text{ cm}$<br>・高さ：$h = \\text{DC} = 5\\text{ cm}$<br>よって体積は「底面積 $\\times$ 高さ」より、<br>$$(\\pi \\times 2^2) \\times 5 = 4\\pi \\times 5 = 20\\pi\\ (\\text{cm}^3)$$<br>※ 円すいの体積と混同して $\\times \\dfrac{1}{3}$ をしないよう注意しましょう。`,
+        answer: `$20\\pi\\ \\text{cm}^3$`,
+        checks: [
+          `回転軸（DC）と底面の半径（AD=2cm）を取り違えた（半径5cmとしてしまった）`,
+          `円柱の体積に 1/3 を掛けてしまった、または π を付け忘れた`
+        ]
+      },
+      {
+        id: `r8-2-6`,
+        tab: `r8`,
+        daimon: `2`,
+        badge: `(二) 6`,
+        topic: `平面図形（作図）`,
+        prompt: `3点 $\\text{A}, \\text{B}, \\text{C}$ から等しい距離にある点 $\\text{P}$ を作図せよ。ただし、作図に用いた線は消さずに残しておくこと。`,
+        diagramType: `const_r8`,
+        hint: `「2点から等しい距離にある点の集まり」は <strong>垂直二等分線</strong> です。3点 $\\text{A}, \\text{B}, \\text{C}$ から2組のペア（例：$\\text{AB}$ と $\\text{BC}$）を選んで作図することを考えましょう。`,
+        detail: `1. 点 $\\text{A}$ と点 $\\text{B}$ から等しい距離にある点は、<strong>線分 $\\text{AB}$ の垂直二等分線</strong> 上にあります。<br>2. 点 $\\text{B}$ と点 $\\text{C}$ から等しい距離にある点は、<strong>線分 $\\text{BC}$ の垂直二等分線</strong> 上にあります。<br>3. したがって、線分 $\\text{AB}$ の垂直二等分線と、線分 $\\text{BC}$（または $\\text{AC}$）の垂直二等分線を引き、その交点を $\\text{P}$ とします（このとき $\\text{PA} = \\text{PB} = \\text{PC}$ となります）。<br>【作図手順】線分の両端を中心に同じ半径（線分の半分より大きく）で弧を上下（または左右）に描き、2つの交点を定規で結びます。弧の線を消さずに残し、交点に <strong>$\\text{P}$</strong> と書きます。`,
+        answer: `2本の垂直二等分線（例：線分 $\\text{AB}$ と線分 $\\text{BC}$ の垂直二等分線）を作図し、その交点を点 $\\text{P}$ とする。（作図の弧・線と記号 $\\text{P}$ を必ず残す）`,
+        checks: [
+          `垂直二等分線ではなく「角の二等分線」を引いてしまった`,
+          `作図に使ったコンパスの弧を消した、または交点に「P」を書き忘れた`
+        ]
+      },
+      {
+        id: `r8-2-7`,
+        tab: `r8`,
+        daimon: `2`,
+        badge: `(二) 7`,
+        topic: `連立方程式の利用（完全記述式）`,
+        prompt: `ある子ども会で大人と子ども合わせて20人で博物館に行くことになった。入館料は大人500円、子ども300円である。入館料の合計は7400円だった。大人と子どもの人数をそれぞれ求めよ。ただし、用いる文字が何を表すかを最初に書いてから連立方程式をつくり、答えを求める過程も書くこと。`,
+        hint: `完全記述式です。採点される4つの要素（①文字の定義 → ②連立方程式の立式 → ③計算過程 → ④解の吟味と答え）を抜けなく書く意識を持ちましょう。`,
+        detail: `1. <strong>文字の定義：</strong>求める「大人の人数」を $x$ 人、「子どもの人数」を $y$ 人とします。<br>2. <strong>連立方程式をつくる：</strong><br>・人数の合計が20人：$x + y = 20 \\quad \\cdots①$<br>・入館料の合計が7400円：$500x + 300y = 7400 \\quad \\cdots②$<br>3. <strong>計算過程：</strong>①$\\times 500 - ②$ を計算すると、<br>$$(500x + 500y) - (500x + 300y) = 10000 - 7400$$<br>$$200y = 2600 \\Rightarrow y = 13$$<br>（②を $100$ で割って $5x + 3y = 74$ とし、①$\\times 5$ から引いても同様に解けます）<br>$y = 13$ を①に代入すると $x + 13 = 20 \\Rightarrow x = 7$。<br>4. <strong>解の吟味と答え：</strong>$x=7, y=13$ は人数（正の整数）として問題に適している。よって大人 $7$ 人、子ども $13$ 人。`,
+        answer: `<strong>【模範記述（解答用紙準拠）】</strong><br>大人の人数を $x$ 人、子どもの人数を $y$ 人とする。<br>$$\\begin{cases} x + y = 20 \\quad \\cdots① \\\\ 500x + 300y = 7400 \\quad \\cdots② \\end{cases}$$<br>①$\\times 500 - ②$ を計算すると、$200y = 2600$<br>$y = 13$<br>$y = 13$ を①に入れて解くと、$x = 7$<br>これらは問題に適している。<br><strong>答　大人 $7$ 人、子ども $13$ 人</strong>`,
+        checks: [
+          `最初に「何を x, y とするか（単位含む）」を書き忘れた`,
+          `「これらは問題に適している」の適否確認や答えの単位を書き忘れた`
+        ]
+      },
+
+      /* ===== 大問(三) データの活用（箱ひげ図） ===== */
+      {
+        id: `r8-3-1`,
+        tab: `r8`,
+        daimon: `3`,
+        badge: `(三) 1`,
+        topic: `箱ひげ図（第3四分位数）`,
+        prompt: `A組の第3四分位数を求めなさい。`,
+        missingNote: `※箱ひげ図の目盛り数値は原本で確認してください（解答用紙の模範解答枠：23点）。`,
+        hint: `箱ひげ図において、第1四分位数は「箱の左（下）端」、中央値（第2四分位数）は「箱の中の縦線」、<strong>第3四分位数は「箱の右（上）端」</strong> を表します。`,
+        detail: `箱ひげ図の5つの代表値（最小値・第1四分位数・中央値・第3四分位数・最大値）のうち、第3四分位数は <strong>長方形（箱）の右端（上端）</strong> の位置です。<br>原本の図でA組の箱の上端（右端）の目盛りを読み取ると、解答用紙の答えは <strong>23点</strong> となります。`,
+        answer: `$23$ 点`,
+        checks: [
+          `第3四分位数（箱の端）と最大値（ひげの端）を取り違えた`,
+          `目盛り1つ分の値（1点刻みか2点刻みか等）を読み間違えた`
+        ]
+      },
+      {
+        id: `r8-3-2`,
+        tab: `r8`,
+        daimon: `3`,
+        badge: `(三) 2`,
+        topic: `箱ひげ図（四分位範囲と中央値）`,
+        prompt: `四分位範囲が最も大きい組の中央値を求めなさい。`,
+        missingNote: `※3組の箱ひげ図の目盛り位置は原本で確認してください（解答用紙の模範解答枠：16点）。`,
+        hint: `<strong>四分位範囲</strong>とは「第3四分位数 $-$ 第1四分位数」、つまり箱ひげ図の <strong>「箱の長さ（幅）」</strong> のことです。まず箱が一番長い組を特定し、その組の箱の中にある縦線（中央値）を読みましょう。`,
+        detail: `1. 四分位範囲 $=$ 第3四分位数 $-$ 第1四分位数 ＝「箱の幅」を比較します（※ひげを含めた「範囲」と間違えないようにします）。<br>2. 四分位範囲が最も大きい（箱が一番長い）組を選びます。<br>3. その組の箱の中に引かれた線（中央値＝第2四分位数）の目盛りを読み取ると、解答用紙の模範解答は <strong>16点</strong> となります。`,
+        answer: `$16$ 点`,
+        checks: [
+          `「四分位範囲（箱の長さ）」ではなく「範囲（ひげ全体の長さ）」が一番長い組を選んでしまった`,
+          `組は合っていたが、中央値ではなく第1・第3四分位数を読んでしまった`
+        ]
+      },
+      {
+        id: `r8-3-3a`,
+        tab: `r8`,
+        daimon: `3`,
+        badge: `(三) 3(1)`,
+        topic: `箱ひげ図の読み取り（範囲）`,
+        prompt: `箱ひげ図から読み取れることとして、次の(1)は「ア 正しい」「イ 正しくない」「ウ 図からはわからない」のどれか、1つ選び記号で答えよ。<br><strong>(1) データの範囲が大きい組は、B組である。</strong>`,
+        missingNote: `※3組の最大値・最小値の位置は原本の図で確認してください。`,
+        hint: `「データの範囲」とは「最大値 $-$ 最小値」、すなわち <strong>ひげの左端から右端までの全体の長さ</strong> のことです。これは箱ひげ図から直接読み取れるでしょうか？`,
+        detail: `箱ひげ図では最小値と最大値がそのまま両端（ひげの端）として示されているため、「最大値 $-$ 最小値」である <strong>データの範囲は図から正確に比較・判断できます</strong>。<br>原本の図ではB組のひげの端から端までの幅が最も大きいため、<strong>ア（正しい）</strong> となります。`,
+        answer: `ア（正しい）`,
+        checks: [
+          `「範囲」と「四分位範囲」を混同した`,
+          `「図からはわからない（ウ）」と迷ってしまった`
+        ]
+      },
+      {
+        id: `r8-3-3b`,
+        tab: `r8`,
+        daimon: `3`,
+        badge: `(三) 3(2)`,
+        topic: `箱ひげ図の読み取り（人数と第1四分位数）`,
+        prompt: `箱ひげ図から読み取れることとして、次の(2)は「ア 正しい」「イ 正しくない」「ウ 図からはわからない」のどれか、1つ選び記号で答えよ。<br><strong>(2) C組には、14点以下の生徒が11人以上いる。</strong>`,
+        missingNote: `※C組（38人）の箱ひげ図の具体的な目盛り位置は原本の図で確認してください。`,
+        hint: `C組の人数は <strong>38人</strong> です。38人のデータを小さい順に並べたとき、<strong>第1四分位数</strong> は小さい方から何番目の生徒の点数にあたるでしょうか？`,
+        detail: `C組の人数は <strong>38人</strong> です。<br>1. 中央値は小さい方から19番目と20番目の平均なので、下位グループは1〜19番目の <strong>19人</strong> になります。<br>2. 下位グループ19人の中央値である <strong>第1四分位数</strong> は、小さい方から <strong>10番目の生徒の点数</strong> です。<br>3. したがって、第1四分位数以下の生徒が「少なくとも10人いる」ことはわかりますが、11番目の生徒の点数までは箱ひげ図だけでは特定できない場合、14点以下の生徒が <strong>11人以上いるか（10人だけなのか）は図からは確定できません</strong>。<br>よって解答は <strong>ウ（図からはわからない）</strong> です。`,
+        answer: `ウ（図からはわからない）`,
+        checks: [
+          `38人の第1四分位数が何番目（10番目）になるか数え間違えた`,
+          `「約25%＝10人前後」という感覚だけで「ア」または「イ」と決めつけてしまった`
+        ]
+      },
+      {
+        id: `r8-3-3c`,
+        tab: `r8`,
+        daimon: `3`,
+        badge: `(三) 3(3)`,
+        topic: `箱ひげ図の読み取り（上位25%の人数）`,
+        prompt: `箱ひげ図から読み取れることとして、次の(3)は「ア 正しい」「イ 正しくない」「ウ 図からはわからない」のどれか、1つ選び記号で答えよ。<br><strong>(3) A組、B組、C組のどの組にも20点以上の生徒が10人以上いる。</strong>`,
+        missingNote: `※各組の箱ひげ図で第3四分位数が20点以上にあることを原本の図で確認してください。`,
+        hint: `A組（40人）、B組（39人）、C組（38人）のそれぞれで、<strong>第3四分位数以上の区間には少なくとも何人の生徒がいるか</strong> を順番に数えてみましょう。`,
+        detail: `各組の人数から、<strong>第3四分位数以上</strong> に該当する生徒の最低人数を確認します。<br>・<strong>A組（40人）</strong>：上位20人（21〜40番目）の中央値＝30番目と31番目の平均が第3四分位数 → 31〜40番目の <strong>10人以上</strong> が第3四分位数以上。<br>・<strong>B組（39人）</strong>：中央値（20番目）を除く上位19人（21〜39番目）の中央値＝30番目が第3四分位数 → 30〜39番目の <strong>10人以上</strong> が第3四分位数以上。<br>・<strong>C組（38人）</strong>：上位19人（20〜38番目）の中央値＝29番目が第3四分位数 → 29〜38番目の <strong>10人以上</strong> が第3四分位数以上。<br>どの組も第3四分位数が20点以上であれば、すべての組に20点以上の生徒が必ず10人以上いることになります。よって <strong>ア（正しい）</strong> です。`,
+        answer: `ア（正しい）`,
+        checks: [
+          `組ごとの人数（40・39・38人）の違いによる四分位数の順位を確認し忘れた`,
+          `39人・38人のときの「第3四分位数以上の人数」を9人と数え間違えた`
+        ]
+      },
+
+      /* ===== 大問(四) 関数 ===== */
+      {
+        id: `r8-4-1`,
+        tab: `r8`,
+        daimon: `4`,
+        badge: `(四) 1`,
+        topic: `放物線と直線の交点座標`,
+        prompt: `点 $\\text{A}$ の $x$ 座標が $3$ であるとき、点 $\\text{A}, \\text{B}$ の座標を求めよ。`,
+        hint: `点 $\\text{A}$ は $y = \\dfrac{1}{2}x^2$ に $x = 3$ を代入するだけです。点 $\\text{B}$ は放物線①と直線②のもう1つの交点なので、2つの式の右辺どうしをイコールで結んで2次方程式を解きましょう。`,
+        detail: `1. <strong>点 $\\text{A}$ の座標：</strong>放物線① $y = \\dfrac{1}{2}x^2$ に $x = 3$ を代入すると、<br>$$y = \\dfrac{1}{2} \\times 3^2 = \\dfrac{9}{2}$$<br>よって $\\text{A}\\left(3, \\dfrac{9}{2}\\right)$。（直線② $y = 3 + \\dfrac{3}{2} = \\dfrac{9}{2}$ も満たします）<br>2. <strong>点 $\\text{B}$ の座標：</strong>①と②の交点の $x$ 座標を求めるため連立します。<br>$$\\dfrac{1}{2}x^2 = x + \\dfrac{3}{2}$$<br>両辺に $2$ を掛けて分母を払うと、<br>$$x^2 = 2x + 3 \\Rightarrow x^2 - 2x - 3 = 0 \\Rightarrow (x - 3)(x + 1) = 0$$<br>$x = 3$ は点 $\\text{A}$ なので、点 $\\text{B}$ は $x = -1$。<br>これを①に代入して $y = \\dfrac{1}{2}(-1)^2 = \\dfrac{1}{2}$。よって $\\text{B}\\left(-1, \\dfrac{1}{2}\\right)$。`,
+        answer: `$\\text{A}\\left(3, \\dfrac{9}{2}\\right)$、$\\text{B}\\left(-1, \\dfrac{1}{2}\\right)$`,
+        checks: [
+          `分数の連立で両辺を2倍するときに、項の一部に掛け忘れた`,
+          `2次方程式 x²-2x-3=0 の因数分解・解の符号をミスした`
+        ]
+      },
+      {
+        id: `r8-4-2`,
+        tab: `r8`,
+        daimon: `4`,
+        badge: `(四) 2`,
+        topic: `放物線①の y の変域`,
+        prompt: `放物線①の $y$ の変域を求めよ。（$x$ の変域は $-3 \\leqq x \\leqq 3$）`,
+        hint: `$x$ の変域 $-3 \\leqq x \\leqq 3$ に $x = 0$ が含まれます。放物線① $y = \\dfrac{1}{2}x^2$ は上に開く（$a > 0$）ので、$y$ の最小値に注意しましょう。`,
+        detail: `$y = \\dfrac{1}{2}x^2$ は $a = \\dfrac{1}{2} > 0$ なので、原点 $(0, 0)$ で <strong>最小値 $0$</strong> をとります。<br>・最小値：$x$ の変域 $-3 \\leqq x \\leqq 3$ に $0$ が含まれるため、$x = 0$ のとき最小値 $y = 0$。<br>・最大値：原点から最も遠い $x = -3, 3$ のとき、$y = \\dfrac{1}{2} \\times 3^2 = \\dfrac{9}{2}$。<br>したがって、$0 \\leqq y \\leqq \\dfrac{9}{2}$ です。`,
+        answer: `$0 \\leqq y \\leqq \\dfrac{9}{2}$`,
+        checks: [
+          `x=0 の最小値 y=0 を忘れ、変域を間違えた`,
+          `端点の代入計算ミス、または不等号のイコール（≦）を書き忘れた`
+        ]
+      },
+      {
+        id: `r8-4-3a`,
+        tab: `r8`,
+        daimon: `4`,
+        badge: `(四) 3(1)`,
+        topic: `放物線上の点と三角形の面積最大`,
+        prompt: `放物線①上に点 $\\text{P}$ をとる。このとき、$\\triangle \\text{ABP}$ の面積が最大になるときの点 $\\text{P}$ の座標を求めよ。`,
+        hint: `底辺 $\\text{AB}$ は固定されています。$\\triangle \\text{ABP}$ の面積が最大になるのは、<strong>点 $\\text{P}$ から直線 $\\text{AB}$（直線②）までの距離（高さ）が最大</strong> になるときです。放物線の両端 $(-3, \\frac{9}{2})$ と下側の点を比べてみましょう。`,
+        detail: `底辺 $\\text{AB}$ の長さは一定なので、直線②（$y = x + \\dfrac{3}{2}$）から最も離れた放物線①上の点 $\\text{P}$ を探します（$x$ の変域は $-3 \\leqq x \\leqq 3$）。<br>・<strong>直線②より下側（$-1 < x < 3$）</strong>：直線②と傾き $1$ で平行な接線の接点は $x = 1$（点 $(1, \\frac{1}{2})$）。このときの直線②（$y = 1 + \\frac{3}{2} = \\frac{5}{2}$）との縦方向の差は $\\frac{5}{2} - \\frac{1}{2} = 2$ です。<br>・<strong>直線②より上側（$-3 \\leqq x < -1$）</strong>：左端 $x = -3$ の点 $\\left(-3, \\dfrac{9}{2}\\right)$ を見ると、同じ $x = -3$ における直線②の値は $y = -3 + \\dfrac{3}{2} = -\\dfrac{3}{2}$。縦方向の差は $\\dfrac{9}{2} - \\left(-\\dfrac{3}{2}\\right) = 6$ もあり、下側よりはるかに大きく離れています。<br>よって、面積が最大になる点 $\\text{P}$ の座標は $\\left(-3, \\dfrac{9}{2}\\right)$ です。`,
+        answer: `$\\left(-3, \\dfrac{9}{2}\\right)$`,
+        checks: [
+          `直線ABの下側の極値（x=1）だけで考え、上側の端点 (-3, 9/2) を見落とした`,
+          `縦の距離を比較する計算や x の変域（-3≦x≦3）の確認を誤った`
+        ]
+      },
+      {
+        id: `r8-4-3b`,
+        tab: `r8`,
+        daimon: `4`,
+        badge: `(四) 3(2)`,
+        topic: `直線上の点と等面積（等積変形）`,
+        prompt: `直線②上に点 $\\text{Q}$ をとる。$\\triangle \\text{ABP}$ の面積と $\\triangle \\text{BPQ}$ の面積が等しくなる点 $\\text{Q}$ の座標をすべて求めよ。（※点 $\\text{P}$ は(1)で求めた点とする）`,
+        missingNote: `<strong>※ソース未確認（原本で確認・追記）：</strong>解答用紙のOCRデータにおいて、点 $\\text{Q}$ の模範解答欄が「<code>(-5, -)</code>　<code>(3, 2)</code>」のように一部欠損・読み取り乱れとなっています。以下の詳細解説の数学的導出とあわせて、必ず原本の解答用紙で数値をご確認ください。`,
+        hint: `点 $\\text{A}, \\text{B}, \\text{Q}$ はすべて <strong>直線②の上</strong> に並んでいます。$\\triangle \\text{ABP}$ と $\\triangle \\text{BPQ}$ は頂点 $\\text{P}$ を共有しているため、直線②を底辺とみると「高さ」が同じです。面積が等しくなるための「底辺」の条件は何でしょう？`,
+        detail: `点 $\\text{A}, \\text{B}, \\text{Q}$ はすべて同じ直線②（$y = x + \\dfrac{3}{2}$）上にあります。<br>$\\triangle \\text{ABP}$ の底辺を $\\text{AB}$、$\\triangle \\text{BPQ}$ の底辺を $\\text{BQ}$ とみなすと、どちらも頂点 $\\text{P}$ から直線②に下ろした垂線が共通の高さになります。<br>したがって、面積が等しくなる条件は <strong>$\\text{AB} = \\text{BQ}$</strong> です。<br>・点 $\\text{B}\\left(-1, \\dfrac{1}{2}\\right)$ から点 $\\text{A}\\left(3, \\dfrac{9}{2}\\right)$ への $x$ 座標の差は $3 - (-1) = 4$。<br>・点 $\\text{B}$ の左側に同じ長さだけ進むと、$x = -1 - 4 = -5$。直線②に代入して $y = -5 + \\dfrac{3}{2} = -\\dfrac{7}{2}$ となり、$\\left(-5, -\\dfrac{7}{2}\\right)$。<br>・点 $\\text{B}$ の右側に同じ長さだけ進むと、$x = -1 + 4 = 3$ となり、点 $\\text{A}$ と同じ位置 $\\left(3, \\dfrac{9}{2}\\right)$ になります。<br>※解答用紙OCRでは <code>(-5, -)</code> <code>(3, 2)</code> と一部欠損・乱れがあるため、原本での最終確認が必要です。`,
+        answer: `【解答用紙OCR参照】<code>(-5, …)</code>、<code>(3, 2)</code> ※ソース未確認（原本で確認・追記）<br>（直線②上の条件より $x=-5$ のとき $\\left(-5, -\\dfrac{7}{2}\\right)$、$x=3$ のとき $\\left(3, \\dfrac{9}{2}\\right)$ となる点について原本の解答用紙要確認）`,
+        checks: [
+          `A, B, Q が同一直線上にあることから「底辺の長さ AB＝BQ」に気づかなかった`,
+          `点B(-1)を中心にして点A(3)の反対側（x=-5）を求める際の引き算をミスした`
+        ]
+      },
+
+      /* ===== 大問(五) 平面図形 ===== */
+      {
+        id: `r8-5-1`,
+        tab: `r8`,
+        daimon: `5`,
+        badge: `(五) 1`,
+        topic: `折り返し図形の角度計算`,
+        prompt: `$\\angle \\text{BDF} = 50^\\circ$ のとき、$\\angle \\text{DFE}$ の大きさを求めよ。`,
+        hint: `折り返した図形では <strong>重なり合う角が等しく</strong> なります（$\\angle \\text{AFE} = \\angle \\text{DFE}$）。まず $\\triangle \\text{BDF}$ の内角から $\\angle \\text{BFD}$ を求め、辺 $\\text{AB}$ が直線（$180^\\circ$）であることを使いましょう。`,
+        detail: `1. $\\triangle \\text{ABC}$ は正三角形なので、$\\angle \\text{B} = 60^\\circ$。<br>2. $\\triangle \\text{BDF}$ の内角の和は $180^\\circ$ より、<br>$$\\angle \\text{BFD} = 180^\\circ - (\\angle \\text{B} + \\angle \\text{BDF}) = 180^\\circ - (60^\\circ + 50^\\circ) = 70^\\circ$$<br>3. 線分 $\\text{EF}$ で折り返しているため、対応する角は等しく $\\angle \\text{AFE} = \\angle \\text{DFE}$ です。<br>4. 辺 $\\text{AB}$ は一直線（$180^\\circ$）なので、<br>$$\\angle \\text{AFE} + \\angle \\text{DFE} + \\angle \\text{BFD} = 180^\\circ$$<br>$$2\\angle \\text{DFE} + 70^\\circ = 180^\\circ \\Rightarrow 2\\angle \\text{DFE} = 110^\\circ \\Rightarrow \\angle \\text{DFE} = 55^\\circ$$`,
+        answer: `$55^\\circ$（$55$ 度）`,
+        checks: [
+          `折り返しによって ∠AFE＝∠DFE になることを見落とした`,
+          `△BDFの内角の和（180°）や、最後の2で割る計算をミスした`
+        ]
+      },
+      {
+        id: `r8-5-2`,
+        tab: `r8`,
+        daimon: `5`,
+        badge: `(五) 2`,
+        topic: `三角形の相似の証明`,
+        prompt: `$\\triangle \\text{BDF} \\backsim \\triangle \\text{CED}$ であることを証明せよ。`,
+        hint: `2つの三角形で「2組の角がそれぞれ等しい」ことを示します。1組目は正三角形の内角（$60^\\circ$）。2組目は点 $\\text{D}$ の位置にある <strong>$\\triangle \\text{EDC}$ の外角 $\\angle \\text{BDE}$</strong> を2通りの式で表してつなげましょう！`,
+        detail: `【証明の組み立て方】<br>1. <strong>1組目の角：</strong>$\\triangle \\text{ABC}$ は正三角形なので、$\\angle \\text{DBF} = \\angle \\text{ECD} = 60^\\circ$。<br>2. <strong>外角を使った2組目の角：</strong>折り返しにより $\\angle \\text{FDE} = \\angle \\text{FAE} = 60^\\circ$。<br>ここで、$\\angle \\text{BDE}$ は $\\triangle \\text{EDC}$ の頂点 $\\text{D}$ における外角なので「外角＝となり合わない2つの内角の和」より、<br>$$\\angle \\text{BDE} = \\angle \\text{CED} + \\angle \\text{ECD} = \\angle \\text{CED} + 60^\\circ$$<br>また図より、同じ $\\angle \\text{BDE}$（$\\angle \\text{EDB}$）は隣り合う2角の和として<br>$$\\angle \\text{EDB} = \\angle \\text{BDF} + \\angle \\text{FDE} = \\angle \\text{BDF} + 60^\\circ$$<br>どちらも同じ角なので $\\angle \\text{CED} + 60^\\circ = \\angle \\text{BDF} + 60^\\circ$、よって $\\angle \\text{CED} = \\angle \\text{BDF}$。<br>3. <strong>結論：</strong>2組の角がそれぞれ等しいので、$\\triangle \\text{BDF} \\backsim \\triangle \\text{CED}$。`,
+        answer: `<strong>【模範証明（解答用紙準拠）】</strong><br>$\\triangle \\text{BDF}$ と $\\triangle \\text{CED}$ において<br>$\\triangle \\text{ABC}$ は正三角形より<br>$\\angle \\text{DBF} = \\angle \\text{ECD} = \\angle \\text{FAE} = 60^\\circ \\quad \\cdots①$<br>$\\text{D}$ は線分 $\\text{EF}$ で頂点 $\\text{A}$ を折り返した点であることより<br>$\\angle \\text{FDE} = \\angle \\text{FAE} = 60^\\circ \\quad \\cdots②$<br>①、②より $\\angle \\text{ECD} = \\angle \\text{FDE} = 60^\\circ$<br>また、$\\angle \\text{BDE}$ は $\\triangle \\text{EDC}$ の $\\angle \\text{EDC}$ の外角より<br>$\\angle \\text{BDE} = \\angle \\text{CED} + \\angle \\text{ECD} = \\angle \\text{CED} + 60^\\circ \\quad \\cdots③$<br>同様に<br>$\\angle \\text{EDB} = \\angle \\text{BDF} + \\angle \\text{FDE} = \\angle \\text{BDF} + 60^\\circ \\quad \\cdots④$<br>③、④より<br>$\\angle \\text{CED} = \\angle \\text{BDF} \\quad \\cdots⑤$<br>①、⑤より 2組の角がそれぞれ等しいので<br>$\\triangle \\text{BDF} \\backsim \\triangle \\text{CED}$`,
+        checks: [
+          `三角形の頂点の対応順（△BDF ∽ △CED）を間違えた`,
+          `外角の性質（∠BDE＝∠CED＋60°）を使って等しい角を導く手順を書けなかった`
+        ]
+      },
+      {
+        id: `r8-5-3a`,
+        tab: `r8`,
+        daimon: `5`,
+        badge: `(五) 3(1)`,
+        topic: `相似比を使った線分長の表現`,
+        prompt: `$\\text{CE} = 1\\text{ cm}$ のとき、$\\text{DF}$ の長さを $x$ を用いて表せ。`,
+        hint: `2で証明した $\\triangle \\text{BDF} \\backsim \\triangle \\text{CED}$ を使います。1辺が $3\\text{ cm}$ であることと折り返しにより <strong>$\\text{BD}$</strong> と <strong>$\\text{ED}$（$= \\text{AE}$）</strong> の長さがわかるので、対応する辺の比を作りましょう。`,
+        detail: `1. 正三角形の1辺 $\\text{BC} = 3\\text{ cm}$、$\\text{CD} = x\\text{ cm}$ なので、$\\text{BD} = 3 - x\\ (\\text{cm})$。<br>2. $\\text{AC} = 3\\text{ cm}$、$\\text{CE} = 1\\text{ cm}$ なので、$\\text{AE} = 3 - 1 = 2\\ (\\text{cm})$。<br>折り返した辺の長さは等しいため、$\\text{ED} = \\text{AE} = 2\\ (\\text{cm})$ です。<br>3. $\\triangle \\text{BDF} \\backsim \\triangle \\text{CED}$ の対応する辺の比より、<br>$$\\text{BD} : \\text{CE} = \\text{DF} : \\text{ED}$$<br>$$(3 - x) : 1 = \\text{DF} : 2$$<br>よって、$\\text{DF} = 2(3 - x) = 6 - 2x\\ (\\text{cm})$ となります。`,
+        answer: `$6 - 2x\\ (\\text{cm})$`,
+        checks: [
+          `折り返しによって ED＝AE＝2 cm になることを見落とした`,
+          `相似比の対応する辺の順番（BD:CE ＝ DF:ED）を取り違えた`
+        ]
+      },
+      {
+        id: `r8-5-3b`,
+        tab: `r8`,
+        daimon: `5`,
+        badge: `(五) 3(2)`,
+        topic: `相似比と折り返しによる方程式の解法`,
+        prompt: `$\\text{CE} = 1\\text{ cm}$ のとき、$x$ の値を求めよ。`,
+        hint: `まだ使っていない辺 $\\text{BF}$ の長さを、相似比 $\\text{BF} : \\text{CD} = \\text{BD} : \\text{CE}$ から $x$ で表しましょう。あとは折り返しで等しい <strong>$\\text{AF} = \\text{DF}$</strong> と $\\text{AF} + \\text{BF} = 3$ を使えば $x$ の方程式ができます！`,
+        detail: `1. 折り返しにより $\\text{AF} = \\text{DF} = 6 - 2x\\ (\\text{cm})$。<br>2. $\\triangle \\text{BDF} \\backsim \\triangle \\text{CED}$ より、$\\text{BF} : \\text{CD} = \\text{BD} : \\text{CE}$ なので、<br>$$\\text{BF} : x = (3 - x) : 1 \\Rightarrow \\text{BF} = x(3 - x) = 3x - x^2\\ (\\text{cm})$$<br>3. 辺 $\\text{AB} = \\text{AF} + \\text{BF} = 3\\text{ cm}$ に代入して方程式を作ります：<br>$$(6 - 2x) + (3x - x^2) = 3$$<br>$$-x^2 + x + 6 = 3 \\Rightarrow x^2 - x - 3 = 0$$<br>4. 解の公式 $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$ に $a=1, b=-1, c=-3$ を代入すると、<br>$$x = \\dfrac{1 \\pm \\sqrt{(-1)^2 - 4 \\times 1 \\times (-3)}}{2} = \\dfrac{1 \\pm \\sqrt{13}}{2}$$<br>5. 点 $\\text{D}$ は辺 $\\text{BC}$ 上にあるため $0 < x < 3$（また $\\text{DF} = 6 - 2x > 0$ より $x < 3$）。<br>$1 - \\sqrt{13} < 0$ は不適、$\\dfrac{1 + \\sqrt{13}}{2} \\approx \\dfrac{1 + 3.61}{2} \\approx 2.30 < 3$ は条件を満たすので、$x = \\dfrac{1 + \\sqrt{13}}{2}\\ (\\text{cm})$。`,
+        answer: `$\\dfrac{1 + \\sqrt{13}}{2}\\ (\\text{cm})$`,
+        checks: [
+          `AF＝DF と AB＝3 から x の2次方程式を立てる手順に気づかなかった`,
+          `解の公式の符号ミス（-1±√13 とする等）や x の範囲の確認を忘れた`
+        ]
+      },
+
+      /* ===== 追加演習タブ：対策講座資料の過去問（R4〜R7 推薦入試） ===== */
+      {
+        id: `extra-1`,
+        tab: `extra`,
+        daimon: `extra`,
+        badge: `R7推薦`,
+        topic: `大問(二)1 因数分解`,
+        prompt: `$x^2 - 8x + 16$ を因数分解せよ。（令和7年度 推薦入試）`,
+        hint: `定数項 $16$ が $4^2$、真ん中の $-8x$ が $-2 \\times 4 \\times x$ であることから、乗法公式 $a^2 - 2ab + b^2 = (a-b)^2$ が使えないか確認しましょう。`,
+        detail: `$16 = (-4)^2$、$-8 = 2 \\times (-4)$ より、平方の公式にあてはまります。<br>$$x^2 - 8x + 16 = (x - 4)^2$$`,
+        answer: `$(x - 4)^2$`,
+        checks: [
+          `符号を間違えて (x+4)² にしてしまった`,
+          `(x-4)(x-4) のまま2乗にまとめ忘れた`
+        ]
+      },
+      {
+        id: `extra-2`,
+        tab: `extra`,
+        daimon: `extra`,
+        badge: `R6推薦`,
+        topic: `大問(二)1 2次方程式`,
+        prompt: `二次方程式 $x^2 - 6x + 9 = 0$ を解け。（令和6年度 推薦入試）`,
+        hint: `左辺を因数分解すると $(x - a)^2 = 0$ の形（重解）になります。解が1つだけになるパターンに注意しましょう。`,
+        detail: `$9 = (-3)^2$、$-6 = 2 \\times (-3)$ より左辺を因数分解すると、<br>$$(x - 3)^2 = 0$$<br>したがって $x - 3 = 0$ より $x = 3$ となります。`,
+        answer: `$x = 3$`,
+        checks: [
+          `符号を間違えて x = -3 と答えてしまった`,
+          `因数分解した式 (x-3)² で止めてしまい、x の値を出さなかった`
+        ]
+      },
+      {
+        id: `extra-3`,
+        tab: `extra`,
+        daimon: `extra`,
+        badge: `R5推薦`,
+        topic: `大問(二)1 因数分解`,
+        prompt: `$x^2 - 3x - 10$ を因数分解せよ。（令和5年度 推薦入試）`,
+        hint: `掛けて $-10$、足して $-3$ になる2つの整数を探しましょう。`,
+        detail: `積が $-10$ になる整数のペアのうち、和が $-3$ になるのは <strong>$+2$ と $-5$</strong> です。<br>$$x^2 - 3x - 10 = (x + 2)(x - 5)$$`,
+        answer: `$(x + 2)(x - 5)$`,
+        checks: [
+          `+2 と -5 の符号を逆（(x-2)(x+5)）にしてしまった`,
+          `方程式と勘違いして x = -2, 5 と答えてしまった`
+        ]
+      },
+      {
+        id: `extra-4`,
+        tab: `extra`,
+        daimon: `extra`,
+        badge: `R7推薦`,
+        topic: `大問(二)3 度数分布表・中央値・階級値`,
+        prompt: `あるクラスの生徒17人のハンドボール投げの記録を度数分布表（0m以上4m未満：1人、4〜8：2人、8〜12：4人、12〜16：5人、16〜20：2人、20〜24：2人、24〜28：1人、計17人）に整理した。中央値が含まれる階級の階級値を求めよ。（令和7年度 推薦入試）`,
+        hint: `17人のデータの <strong>中央値</strong> は、小さい方から数えて何番目の人か計算し、その人がどの階級に入るかを累積度数（上からの合計人数）で探しましょう。最後に「階級値（真ん中の値）」を計算します。`,
+        detail: `1. 17人の真ん中は $(17 + 1) \\div 2 = 9$ 番目です。<br>2. 小さい階級から人数を足し上げます：<br>・$0\\sim 4$：1人<br>・$4\\sim 8$：累計 $1 + 2 = 3$ 人<br>・$8\\sim 12$：累計 $3 + 4 = 7$ 人<br>・$12\\sim 16$：累計 $7 + 5 = 12$ 人 → <strong>9番目は $12\\text{ m}$ 以上 $16\\text{ m}$ 未満の階級</strong> に含まれます。<br>3. この階級の階級値は $\\dfrac{12 + 16}{2} = 14\\ (\\text{m})$ です。`,
+        answer: `$14\\text{ m}$`,
+        checks: [
+          `17人の真ん中を 8番目（17÷2）と数え間違えた`,
+          `「12〜16 m」という階級そのものを書いて、階級値（14m）を計算し忘れた`
+        ]
+      },
+      {
+        id: `extra-5`,
+        tab: `extra`,
+        daimon: `extra`,
+        badge: `R6推薦`,
+        topic: `大問(二)3 平均値からの逆算`,
+        prompt: `10点満点のテストを5人が受けた得点は次のとおりであり、平均値は $6.0$ 点であった。$x$ の値を求めよ。<br>$$5\\text{点},\\ 6\\text{点},\\ 7\\text{点},\\ 4\\text{点},\\ x\\text{点}$$（令和6年度 推薦入試）`,
+        hint: `「合計 $\\div$ 人数 $=$ 平均」より、<strong>「合計 $=$ 平均 $\\times$ 人数」</strong> で5人の合計点を先に出しましょう。`,
+        detail: `5人の平均値が $6.0$ 点なので、5人の得点の合計は $6.0 \\times 5 = 30$ 点です。<br>わかっている4人の合計は $5 + 6 + 7 + 4 = 22$ 点。<br>よって $22 + x = 30$ を解いて、$x = 30 - 22 = 8$ となります。`,
+        answer: `$x = 8$`,
+        checks: [
+          `平均×人数で合計点を出すときの掛け算ミス`,
+          `4人の足し算（5+6+7+4=22）をミスした`
+        ]
+      },
+      {
+        id: `extra-6`,
+        tab: `extra`,
+        daimon: `extra`,
+        badge: `R6推薦`,
+        topic: `大問(二)4 確率（2つのさいころ）`,
+        prompt: `大小2つのさいころを投げ、大きいさいころの出た目を $x$、小さいさいころの出た目を $y$ とする。$\\dfrac{x}{y}$ の値が整数になる確率をもとめよ。（令和6年度 推薦入試）`,
+        hint: `$\\dfrac{x}{y}$ が整数になるのは「$x$ が $y$ で割り切れる（$x$ が $y$ の倍数になる）」ときです。$y = 1$ から $y = 6$ まで順番に $x$ の組を書き出しましょう。`,
+        detail: `さいころ2つの全事象は $6 \\times 6 = 36$ 通りです。<br>$y$ ごとに $x$ が $y$ の倍数となる組 $(x, y)$ を数えます：<br>・$y = 1$：$x = 1, 2, 3, 4, 5, 6$（6通り）<br>・$y = 2$：$x = 2, 4, 6$（3通り）<br>・$y = 3$：$x = 3, 6$（2通り）<br>・$y = 4$：$x = 4$（1通り）<br>・$y = 5$：$x = 5$（1通り）<br>・$y = 6$：$x = 6$（1通り）<br>合計は $6 + 3 + 2 + 1 + 1 + 1 = 14$ 通り。よって確率は $\\dfrac{14}{36} = \\dfrac{7}{18}$ です。（※対策講座資料の解答編抜粋では本問の解答記載が省略されています）`,
+        answer: `$\\dfrac{7}{18}$`,
+        checks: [
+          `分子 x と分母 y の関係（xがyの倍数）を逆にしてしまった`,
+          `同じ目（y=4のときx=4など）を数え落とし、または約分を忘れた`
+        ]
+      },
+      {
+        id: `extra-7`,
+        tab: `extra`,
+        daimon: `extra`,
+        badge: `R5推薦`,
+        topic: `大問(二)4 確率（代表2人の選び方）`,
+        prompt: `男子3人、女子2人の班から2人の代表をくじで選ぶとき、男子と女子が1人ずつ選ばれる確率を求めよ。（令和5年度 推薦入試）`,
+        hint: `男子を $\\text{M}_1, \\text{M}_2, \\text{M}_3$、女子を $\\text{W}_1, \\text{W}_2$ のように区別して、2人を選ぶ組み合わせをすべて書き出してみましょう。`,
+        detail: `5人から2人を選ぶすべての組み合わせは $\\dfrac{5 \\times 4}{2} = 10$ 通りです。<br>そのうち「男子1人・女子1人」になる選び方は、男子3人のそれぞれに対して女子2人が選べるので、$3 \\times 2 = 6$ 通り。<br>よって求める確率は $\\dfrac{6}{10} = \\dfrac{3}{5}$ です。（※対策講座資料の解答編抜粋では本問の解答記載が省略されています）`,
+        answer: `$\\dfrac{3}{5}$`,
+        checks: [
+          `順番を区別してしまい、分母を 5×4=20 のまま数え間違いをした`,
+          `約分（6/10 → 3/5）をし忘れた`
+        ]
+      },
+      {
+        id: `extra-8`,
+        tab: `extra`,
+        daimon: `extra`,
+        badge: `R7推薦`,
+        topic: `大問(二)5 半球の表面積`,
+        prompt: `半径 $6\\text{ cm}$ の半球の表面積を求めよ。（円周率は $\\pi$ を用いること）（令和7年度 推薦入試）`,
+        hint: `半球の表面積は「球の表面積の半分（曲面部分）」<strong>だけではありません</strong>！切り口の <strong>「底面の円の面積」</strong> も必ず足すことを忘れないようにしましょう。`,
+        detail: `球の表面積の公式は $4\\pi r^2$ です。<br>1. <strong>半球の曲面部分：</strong>球の表面積の半分なので $\\dfrac{1}{2} \\times 4\\pi \\times 6^2 = 2\\pi \\times 36 = 72\\pi\\ (\\text{cm}^2)$。<br>2. <strong>切り口（底面の円）：</strong>半径 $6\\text{ cm}$ の円の面積は $\\pi \\times 6^2 = 36\\pi\\ (\\text{cm}^2)$。<br>3. <strong>合計：</strong>$72\\pi + 36\\pi = 108\\pi\\ (\\text{cm}^2)$。`,
+        answer: `$108\\pi\\ \\text{cm}^2$`,
+        checks: [
+          `切り口の円（36π）を足し忘れて 72π と答えた`,
+          `球の表面積公式（4πr²）と体積公式（4/3 πr³）を混同した`
+        ]
+      },
+      {
+        id: `extra-9`,
+        tab: `extra`,
+        daimon: `extra`,
+        badge: `R4推薦`,
+        topic: `大問(二)5 円すいの展開図・中心角`,
+        prompt: `底面の半径が $4\\text{ cm}$、母線の長さが $6\\text{ cm}$ の円すいがある。この円すいの展開図を作成したとき、側面のおうぎ形の中心角の大きさを求めよ。（令和4年度 推薦入試）`,
+        hint: `円すいの展開図では、<strong>「側面のおうぎ形の弧の長さ ＝ 底面の円周の長さ」</strong> という関係が必ず成り立ちます。中心角を $a^\\circ$ として方程式を立てましょう。`,
+        detail: `求める中心角を $a^\\circ$ とすると、側面のおうぎ形の弧の長さと底面の円周の長さが等しいので、<br>$$2 \\times 6 \\times \\pi \\times \\dfrac{a}{360} = 2 \\times 4 \\times \\pi$$<br>両辺を $2\\pi$ で割ると、$6 \\times \\dfrac{a}{360} = 4 \\Rightarrow \\dfrac{a}{60} = 4 \\Rightarrow a = 240$。<br>（公式「中心角 $= 360^\\circ \\times \\dfrac{\\text{底面の半径}}{\\text{母線}}$」からも $360 \\times \\dfrac{4}{6} = 240^\\circ$ となります）`,
+        answer: `$240^\\circ$`,
+        checks: [
+          `「母線」と「底面の半径」の比を逆（6/4）にしてしまった`,
+          `円周 2πr ではなく面積 πr² の式で比べてしまった`
+        ]
+      },
+      {
+        id: `extra-10`,
+        tab: `extra`,
+        daimon: `extra`,
+        badge: `R7推薦`,
+        topic: `大問(二)7 連立方程式の利用（池のまわり）`,
+        prompt: `池のまわりに1周 $1500\\text{ m}$ の道路がある。Aさん、Bさんの2人が同じ地点から反対方向に歩くと10分後にすれちがう。また、AさんはBさんがスタートしてから1分後にBさんと同じ地点から同じ方向にスタートすると、その7分後に追いつく。AさんとBさんの速さをそれぞれ求めよ。ただし、用いる文字が何を表すかを最初に書いてから連立方程式をつくり、答えを求める過程も書くこと。（令和7年度 推薦入試）`,
+        hint: `「反対方向に進んで出会う」ときは <strong>2人の進んだ距離の和 $= 1$ 周</strong>、「同じ方向に進んで追いつく」ときは <strong>速い方が進んだ距離 $=$ 遅い方が進んだ距離（時間差に注意！）</strong> です。`,
+        detail: `Aさんの速さを分速 $x\\text{ m}$、Bさんの速さを分速 $y\\text{ m}$ とします。<br>・反対方向：10分後にすれちがうので $10x + 10y = 1500 \\quad \\cdots①$<br>・同じ方向：Aさんは7分間、Bさんはその1分前から歩いて追いつかれるので $(1 + 7) = 8$ 分間進みます。追いつくときは進んだ道のりが等しいので $7x = 8y \\quad \\cdots②$。<br>②より $7x - 8y = 0 \\quad \\cdots②'$。①を10で割って $x + y = 150$ を8倍すると $8x + 8y = 1200 \\quad \\cdots①'$。<br>$①' + ②'$ より $15x = 1200 \\Rightarrow x = 80$。②へ代入すると $7 \\times 80 = 8y \\Rightarrow y = 70$。<br>これらは問題に適している。答：Aさん 分速 $80\\text{ m}$、Bさん 分速 $70\\text{ m}$。`,
+        answer: `Aさん 分速 $80\\text{ m}$、Bさん 分速 $70\\text{ m}$`,
+        checks: [
+          `Bさんの歩いた時間（1分後＋7分＝8分間）を7分間と間違えた`,
+          `文字の定義・適否確認・「分速◯m」の単位を書き漏らした`
+        ]
+      },
+      {
+        id: `extra-11`,
+        tab: `extra`,
+        daimon: `extra`,
+        badge: `R6推薦`,
+        topic: `大問(二)7 連立方程式の利用（長いすと生徒）`,
+        prompt: `生徒が長いす1脚に対して4人ずつ座っていくと、3人座ることができなかった。次に、長いす1脚に対して5人ずつ座っていくと、ちょうど5人ずつ座ることができ、誰も座らない長いすは6脚余った。生徒の人数を求めよ。ただし、用いる文字が何を表すかを最初に書いてから連立方程式をつくり、答えを求める過程も書くこと。（令和6年度 推薦入試）`,
+        hint: `長いすの数を $x$ 脚、生徒の人数を $y$ 人とおきます。5人ずつ座って「誰も座らない長いすが6脚余った」とき、実際に人が座った長いすの脚数は何脚になるでしょう？`,
+        detail: `長いすの数を $x$ 脚、生徒の数を $y$ 人とします。<br>・4人ずつ座ると3人余る：$y = 4x + 3 \\quad \\cdots①$<br>・5人ずつちょうど座ると6脚余るので、座った長いすは $(x - 6)$ 脚：$y = 5(x - 6) \\quad \\cdots②$<br>②を展開すると $y = 5x - 30$。①を代入すると $4x + 3 = 5x - 30 \\Rightarrow x = 33$。<br>①に代入すると $y = 4 \\times 33 + 3 = 135$。<br>これらは問題に適している。よって生徒の人数は $135$ 人です。`,
+        answer: `生徒の人数は $135$ 人`,
+        checks: [
+          `5(x-6) ではなく 5x-6 と式を立ててしまった`,
+          `長いすの数 x=33 を求めただけで満足し、生徒の人数 y=135 を答え忘れた`
+        ]
+      }
+    ];
+
+    /* ===== Application State ===== */
+    let appState = {
+      activeTab: `r8`,
+      activeFilter: `all`,
+      activeDaimon: `all`,
+      completedIds: [],
+      checks: {}
+    };
+
+    /* Open drawer state (always starts all closed on load for self-study) */
+    const openState = {};
+    const spoilerArmed = {};
+
+    function getStageState(qId) {
+      if (!openState[qId]) {
+        openState[qId] = { hint: false, detail: false, answer: false };
+      }
+      return openState[qId];
+    }
+
+    function isQuestionChecked(qId) {
+      const arr = appState.checks[qId];
+      return Array.isArray(arr) && arr.length > 0;
+    }
+
+    function isQuestionCompleted(qId) {
+      return appState.completedIds.includes(qId);
+    }
+
+    async function persistState() {
+      const api = window.notebookAppApi;
+      if (api && typeof api.setAppState === `function`) {
+        try {
+          await api.setAppState(appState);
+        } catch (err) {
+          /* Non-fatal if shim not active */
+        }
+      }
+    }
+
+    function buildDiagramHTML(diagramType, stage) {
+      if (diagramType === `cylinder_r8`) {
+        return `
+          <div class="diagram-box">
+            <span class="diagram-caption">問題図：長方形 ABCD（辺 DC を軸に1回転）</span>
+            <svg class="diagram-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" role="img" aria-label="長方形ABCD、AD=2cm、AB=5cm、辺DCを回転軸とする図">
+              <line x1="170" y1="12" x2="170" y2="168" stroke="var(--data-1)" stroke-width="2" stroke-dasharray="5 4" />
+              <rect x="90" y="34" width="80" height="112" fill="var(--background)" stroke="var(--on-surface)" stroke-width="2" />
+              <path d="M 150 20 C 175 14, 195 20, 185 28" fill="none" stroke="var(--data-1)" stroke-width="2" />
+              <polygon points="183,24 185,31 190,27" fill="var(--data-1)" />
+              <text x="74" y="36" font-size="14" font-weight="700" fill="var(--on-surface)">A</text>
+              <text x="74" y="152" font-size="14" font-weight="700" fill="var(--on-surface)">B</text>
+              <text x="178" y="152" font-size="14" font-weight="700" fill="var(--on-surface)">C</text>
+              <text x="178" y="36" font-size="14" font-weight="700" fill="var(--on-surface)">D</text>
+              <text x="116" y="28" font-size="13" font-weight="700" fill="var(--on-surface)">2 cm</text>
+              <text x="45" y="95" font-size="13" font-weight="700" fill="var(--on-surface)">5 cm</text>
+            </svg>
+          </div>
+        `;
+      }
+
+      if (diagramType === `const_r8`) {
+        const showConstruct = Boolean(stage && (stage.detail || stage.answer));
+        return `
+          <div class="diagram-box">
+            <span class="diagram-caption">${showConstruct ? `作図イメージ：AB・BC の垂直二等分線の交点 P` : `解答用紙の 3点 A, B, C の配置イメージ`}</span>
+            <svg class="diagram-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 190" role="img" aria-label="3点A, B, Cの配置図">
+              ${showConstruct ? `
+                <line x1="60" y1="145" x2="150" y2="42" stroke="var(--outline-variant)" stroke-width="1.5" stroke-dasharray="4 3" />
+                <line x1="60" y1="145" x2="245" y2="145" stroke="var(--outline-variant)" stroke-width="1.5" stroke-dasharray="4 3" />
+                <line x1="152.5" y1="15" x2="152.5" y2="178" stroke="var(--data-1)" stroke-width="2" />
+                <line x1="40" y1="36" x2="215" y2="175" stroke="var(--data-3)" stroke-width="2" />
+                <circle cx="152.5" cy="125.5" r="5" fill="var(--data-2)" />
+                <text x="160" y="122" font-size="14" font-weight="800" fill="var(--data-2)">P</text>
+              ` : ``}
+              <circle cx="150" cy="42" r="4" fill="var(--on-surface)" />
+              <text x="145" y="30" font-size="14" font-weight="700" fill="var(--on-surface)">A</text>
+              <circle cx="60" cy="145" r="4" fill="var(--on-surface)" />
+              <text x="42" y="150" font-size="14" font-weight="700" fill="var(--on-surface)">B</text>
+              <circle cx="245" cy="145" r="4" fill="var(--on-surface)" />
+              <text x="255" y="150" font-size="14" font-weight="700" fill="var(--on-surface)">C</text>
+            </svg>
+          </div>
+        `;
+      }
+
+      if (diagramType === `func_r8`) {
+        /* Map x in [-4.5, 4.5] -> [20, 340], y in [-2, 6] -> [230, 20] */
+        /* Scale: sx = 180 + x * 35, sy = 180 - y * 28 */
+        let pathD = ``;
+        for (let xi = -3.2; xi <= 3.21; xi += 0.2) {
+          const sx = (180 + xi * 35).toFixed(1);
+          const yi = 0.5 * xi * xi;
+          const sy = (180 - yi * 28).toFixed(1);
+          pathD += (xi === -3.2 ? `M ` : ` L `) + `${sx} ${sy}`;
+        }
+        /* Line② y = x + 1.5: x=-3.5 -> y=-2, x=3.5 -> y=5 */
+        const lx1 = 180 + (-3.5) * 35;
+        const ly1 = 180 - (-2) * 28;
+        const lx2 = 180 + 3.5 * 35;
+        const ly2 = 180 - 5 * 28;
+        /* A(3, 4.5), B(-1, 0.5), P(-3, 4.5) */
+        const ax = 180 + 3 * 35, ay = 180 - 4.5 * 28;
+        const bx = 180 + (-1) * 35, by = 180 - 0.5 * 28;
+        const px = 180 + (-3) * 35, py = 180 - 4.5 * 28;
+        return `
+          <div class="diagram-box">
+            <span class="diagram-caption">問題図：放物線① $y=\\frac{1}{2}x^2$（$-3 \\leqq x \\leqq 3$）と直線② $y=x+\\frac{3}{2}$</span>
+            <svg class="diagram-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" role="img" aria-label="放物線①と直線②の交点A, Bを示すグラフ">
+              <line x1="20" y1="180" x2="340" y2="180" stroke="var(--on-surface)" stroke-width="1.5" />
+              <line x1="180" y1="15" x2="180" y2="238" stroke="var(--on-surface)" stroke-width="1.5" />
+              <line x1="${px}" y1="${py}" x2="${px}" y2="180" stroke="var(--outline-variant)" stroke-width="1.5" stroke-dasharray="4 3" />
+              <line x1="${ax}" y1="${ay}" x2="${ax}" y2="180" stroke="var(--outline-variant)" stroke-width="1.5" stroke-dasharray="4 3" />
+              <path d="${pathD}" fill="none" stroke="var(--data-1)" stroke-width="2.5" />
+              <line x1="${lx1}" y1="${ly1}" x2="${lx2}" y2="${ly2}" stroke="var(--data-2)" stroke-width="2" />
+              <circle cx="${ax}" cy="${ay}" r="4.5" fill="var(--on-surface)" />
+              <circle cx="${bx}" cy="${by}" r="4.5" fill="var(--on-surface)" />
+              <text x="${ax + 6}" y="${ay + 4}" font-size="14" font-weight="700" fill="var(--on-surface)">A</text>
+              <text x="${bx - 16}" y="${by - 6}" font-size="14" font-weight="700" fill="var(--on-surface)">B</text>
+              <text x="${px - 10}" y="198" font-size="12" font-weight="700" fill="var(--on-surface)">-3</text>
+              <text x="${ax - 4}" y="198" font-size="12" font-weight="700" fill="var(--on-surface)">3</text>
+              <text x="166" y="196" font-size="12" font-weight="700" fill="var(--on-surface)">O</text>
+              <text x="336" y="196" font-size="12" font-weight="700" fill="var(--on-surface)">x</text>
+              <text x="186" y="24" font-size="12" font-weight="700" fill="var(--on-surface)">y</text>
+              <text x="${px + 8}" y="${py + 12}" font-size="12" font-weight="700" fill="var(--data-1)">①</text>
+              <text x="${lx2 - 18}" y="${ly2 + 18}" font-size="12" font-weight="700" fill="var(--data-2)">②</text>
+            </svg>
+          </div>
+        `;
+      }
+
+      if (diagramType === `fold_r8`) {
+        /* Equilateral triangle ABC: B(40, 210), C(280, 210), A(160, 2) */
+        /* Fold along EF: say D on BC at (140, 210) or realistic proportions */
+        /* For CE=1, AC=3 -> E is 1/3 from C to A: (280 - 120/3, 210 - 208/3) = (240, 140.7) */
+        /* For x=(1+sqrt(13))/2 ≈ 2.30 -> BD=0.70/3 -> D = (40 + 240*0.233, 210) = (96, 210) */
+        /* DF=6-2x ≈ 1.40/3 -> F is 1.40/3 from A to B: (160 - 120*0.467, 2 + 208*0.467) = (104, 99) */
+        return `
+          <div class="diagram-box">
+            <span class="diagram-caption">問題図：1辺 3 cm の正三角形 ABC の折り返し（EF が折り目、A → D、CD = x cm）</span>
+            <svg class="diagram-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 245" role="img" aria-label="正三角形ABCを線分EFで折り返して頂点Aを辺BC上の点Dに重ねた図">
+              <polygon points="104,99 240,141 160,12" fill="none" stroke="var(--outline-variant)" stroke-width="1.5" stroke-dasharray="5 4" />
+              <polyline points="104,99 40,210 280,210 240,141" fill="none" stroke="var(--on-surface)" stroke-width="2" />
+              <polygon points="104,99 96,210 240,141" fill="var(--primary-container)" fill-opacity="0.45" stroke="var(--data-1)" stroke-width="2" />
+              <text x="155" y="10" font-size="14" font-weight="700" fill="var(--on-surface-variant)">A</text>
+              <text x="24" y="218" font-size="14" font-weight="700" fill="var(--on-surface)">B</text>
+              <text x="286" y="218" font-size="14" font-weight="700" fill="var(--on-surface)">C</text>
+              <text x="90" y="228" font-size="14" font-weight="800" fill="var(--data-1)">D</text>
+              <text x="248" y="144" font-size="14" font-weight="700" fill="var(--on-surface)">E</text>
+              <text x="86" y="99" font-size="14" font-weight="700" fill="var(--on-surface)">F</text>
+              <text x="180" y="228" font-size="13" font-weight="700" fill="var(--on-surface)">x cm (CD)</text>
+            </svg>
+          </div>
+        `;
+      }
+
+      return ``;
+    }
+
+    function renderQuestionCard(q) {
+      const st = getStageState(q.id);
+      const checkedArr = appState.checks[q.id] || [];
+      const hasCheck = checkedArr.length > 0;
+      const completed = isQuestionCompleted(q.id);
+      const isArmed = Boolean(spoilerArmed[q.id]);
+
+      const checksHTML = q.checks.map((label, idx) => {
+        const active = checkedArr.includes(idx);
+        return `
+          <label class="check-item" data-active="${active}">
+            <input
+              type="checkbox"
+              class="check-input"
+              ${active ? `checked` : ``}
+              onchange="toggleStumbleCheck('${q.id}', ${idx}, this.checked)"
+            >
+            <span class="check-text">${label}</span>
+          </label>
+        `;
+      }).join(``);
+
+      const diagramHTML = q.diagramType ? buildDiagramHTML(q.diagramType, st) : ``;
+      const missingHTML = q.missingNote ? `<div class="source-missing">${q.missingNote}</div>` : ``;
+
+      let answerBtnLabel = `解答を見る`;
+      if (st.answer) {
+        answerBtnLabel = `解答を閉じる`;
+      } else if (isArmed) {
+        answerBtnLabel = `解説を見ずに解答を表示（もう一度タップ）`;
+      }
+
+      return `
+        <article class="q-card" id="card-${q.id}" data-checked="${hasCheck}">
+          <div class="q-head">
+            <div class="q-id-group">
+              <span class="step-badge">${q.badge}</span>
+              <span class="q-topic">${q.topic}</span>
+            </div>
+            <div class="q-badges">
+              ${hasCheck ? `<span class="status-tag status-tag--review">つまずきチェック ${checkedArr.length}件</span>` : ``}
+              <span class="status-tag ${completed ? `status-tag--done` : ``}">
+                ${completed ? `解答確認済み` : `未完了`}
+              </span>
+            </div>
+          </div>
+
+          <div class="q-prompt">${q.prompt}</div>
+          ${missingHTML}
+          ${diagramHTML}
+
+          <div class="stages-stack" aria-label="ヒント・詳細解説・解答の段階表示">
+            <div class="stage-block">
+              <button
+                type="button"
+                class="step-toggle"
+                aria-expanded="${st.hint}"
+                aria-controls="hint-${q.id}"
+                onclick="toggleStage('${q.id}', 'hint')"
+              >
+                <span class="step-toggle-label">
+                  <span class="stage-num stage-num--hint">1</span>
+                  <span>ヒントを見る（着眼点・最初の1手）</span>
+                </span>
+                <span class="stage-state">${st.hint ? `閉じる` : `開く`}</span>
+              </button>
+              <div id="hint-${q.id}" class="stage-body" ${st.hint ? `` : `hidden`}>
+                ${q.hint}
+              </div>
+            </div>
+
+            <div class="stage-block">
+              <button
+                type="button"
+                class="step-toggle"
+                aria-expanded="${st.detail}"
+                aria-controls="detail-${q.id}"
+                onclick="toggleStage('${q.id}', 'detail')"
+              >
+                <span class="step-toggle-label">
+                  <span class="stage-num stage-num--detail">2</span>
+                  <span>詳細解説を見る（途中式・証明の根拠）</span>
+                </span>
+                <span class="stage-state">${st.detail ? `閉じる` : `開く`}</span>
+              </button>
+              <div id="detail-${q.id}" class="stage-body stage-body--detail" ${st.detail ? `` : `hidden`}>
+                ${q.detail}
+              </div>
+            </div>
+
+            <div class="stage-block">
+              <button
+                type="button"
+                class="step-toggle step-toggle--answer"
+                aria-expanded="${st.answer}"
+                aria-controls="answer-${q.id}"
+                onclick="toggleAnswerStage('${q.id}')"
+              >
+                <span class="step-toggle-label">
+                  <span class="stage-num stage-num--answer">3</span>
+                  <span>${answerBtnLabel}</span>
+                </span>
+                <span class="stage-state">${st.answer ? `閉じる` : (isArmed ? `確認中` : `開く`)}</span>
+              </button>
+              ${isArmed && !st.answer ? `<div class="spoiler-notice">まだ「ヒント」または「詳細解説」を開いていません。誤って答えを見ないよう、表示するにはもう一度タップしてください。</div>` : ``}
+              <div id="answer-${q.id}" class="stage-body stage-body--answer" ${st.answer ? `` : `hidden`}>
+                <div class="answer-final">${q.answer}</div>
+                <div class="answer-actions">
+                  ${completed ? `<button type="button" class="inline-btn" onclick="markIncomplete('${q.id}')">未完了に戻して再挑戦する</button>` : ``}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="stumble-box">
+            <p class="stumble-title">つまずきやすい部分のチェック（ミスした項目・注意点を記録）</p>
+            <div class="check-list">
+              ${checksHTML}
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function getFilteredQuestions() {
+      return QUESTIONS.filter((q) => {
+        if (q.tab !== appState.activeTab) return false;
+        if (appState.activeTab === `r8` && appState.activeDaimon !== `all` && q.daimon !== appState.activeDaimon) {
+          return false;
+        }
+        if (appState.activeFilter === `checked` && !isQuestionChecked(q.id)) {
+          return false;
+        }
+        if (appState.activeFilter === `incomplete` && isQuestionCompleted(q.id)) {
+          return false;
+        }
+        return true;
+      });
+    }
+
+    function updateControlsAndStats() {
+      const tabR8 = document.getElementById(`tab-r8`);
+      const tabExtra = document.getElementById(`tab-extra`);
+      if (tabR8) tabR8.setAttribute(`aria-selected`, String(appState.activeTab === `r8`));
+      if (tabExtra) tabExtra.setAttribute(`aria-selected`, String(appState.activeTab === `extra`));
+
+      const filterIds = [`all`, `checked`, `incomplete`];
+      filterIds.forEach((f) => {
+        const el = document.getElementById(`filter-${f}`);
+        if (el) el.setAttribute(`aria-pressed`, String(appState.activeFilter === f));
+      });
+
+      const daimonGroup = document.getElementById(`daimon-filter-group`);
+      if (daimonGroup) {
+        daimonGroup.style.display = appState.activeTab === `r8` ? `grid` : `none`;
+      }
+
+      [`all`, `1`, `2`, `3`, `4`, `5`].forEach((d) => {
+        const el = document.getElementById(`daimon-${d}`);
+        if (el) el.setAttribute(`aria-pressed`, String(appState.activeDaimon === d));
+      });
+
+      const tabQuestions = QUESTIONS.filter((q) => q.tab === appState.activeTab);
+      const total = tabQuestions.length;
+      const doneCount = tabQuestions.filter((q) => isQuestionCompleted(q.id)).length;
+      const pct = total > 0 ? Math.round((doneCount / total) * 100) : 0;
+
+      let checkedQuestions = 0;
+      let checkedItems = 0;
+      tabQuestions.forEach((q) => {
+        const arr = appState.checks[q.id];
+        if (Array.isArray(arr) && arr.length > 0) {
+          checkedQuestions += 1;
+          checkedItems += arr.length;
+        }
+      });
+
+      const progText = document.getElementById(`stat-progress-text`);
+      const progBar = document.getElementById(`stat-progress-bar`);
+      const progPct = document.getElementById(`stat-progress-pct`);
+      const checkText = document.getElementById(`stat-check-text`);
+
+      if (progText) progText.textContent = `${doneCount} / ${total} 問`;
+      if (progBar) progBar.style.width = `${pct}%`;
+      if (progPct) progPct.textContent = `完了率 ${pct}%（解答を開くとカウントされます）`;
+      if (checkText) checkText.textContent = `${checkedQuestions} 問（${checkedItems} 項目）`;
+    }
+
+    function runMathRender(container) {
+      if (typeof renderMathInElement === `function` && container) {
+        try {
+          renderMathInElement(container, {
+            delimiters: [
+              { left: `$$`, right: `$$`, display: true },
+              { left: `$`, right: `$`, display: false }
+            ],
+            throwOnError: false
+          });
+        } catch (err) {
+          /* Fallback safely if KaTeX unavailable */
+        }
+      }
+    }
+
+    function renderApp() {
+      updateControlsAndStats();
+      const container = document.getElementById(`questions-container`);
+      if (!container) return;
+
+      const list = getFilteredQuestions();
+      if (list.length === 0) {
+        let reason = `現在の条件に該当する問題はありません。`;
+        if (appState.activeFilter === `checked`) {
+          reason = `まだ「つまずきチェック」が入っている問題がありません。問題カードのチェックボックスを1つ以上オンにすると、ここにまとめて表示されます。`;
+        } else if (appState.activeFilter === `incomplete`) {
+          reason = `表示対象の問題はすべて解答を確認済み（完了）です。お疲れさまでした！`;
+        }
+        container.innerHTML = `
+          <div class="empty-state">
+            <h2>表示できる問題がありません</h2>
+            <p>${reason}</p>
+            <div>
+              <button type="button" class="btn btn--primary" onclick="resetFilters()">すべての問題を表示する</button>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      if (appState.activeTab === `extra`) {
+        container.innerHTML = `
+          <section class="daimon-section">
+            <div class="daimon-header">
+              <div class="daimon-title-row">
+                <h2 class="daimon-title">追加演習：入試対策講座資料 過去問（R4〜R7 推薦入試）</h2>
+                <span class="daimon-tag">参考演習</span>
+              </div>
+              <div class="daimon-context">
+                <strong>【出典】</strong>「令和9年度 松山東雲高等学校 入試説明会 入試対策講座 数学」資料に収録された令和4〜7年度 推薦入試の実際の大問(二)抜粋です。R8推薦入試とあわせて演習してください。
+              </div>
+            </div>
+            <div class="q-list">
+              ${list.map(renderQuestionCard).join(``)}
+            </div>
+          </section>
+        `;
+      } else {
+        const grouped = {};
+        list.forEach((q) => {
+          if (!grouped[q.daimon]) grouped[q.daimon] = [];
+          grouped[q.daimon].push(q);
+        });
+
+        const order = [`1`, `2`, `3`, `4`, `5`].filter((d) => grouped[d]);
+        container.innerHTML = order.map((d) => {
+          const meta = DAIMON_META[d];
+          const dDiagram = meta.diagramType ? buildDiagramHTML(meta.diagramType, null) : ``;
+          const dMissing = meta.missingNote ? `<div class="source-missing">${meta.missingNote}</div>` : ``;
+          const dContext = meta.context ? `<div class="daimon-context"><div>${meta.context}</div>${dMissing}${dDiagram}</div>` : ``;
+
+          return `
+            <section class="daimon-section" id="section-daimon-${d}">
+              <div class="daimon-header">
+                <div class="daimon-title-row">
+                  <h2 class="daimon-title">${meta.title}</h2>
+                  <span class="daimon-tag">${meta.tag}</span>
+                </div>
+                ${dContext}
+              </div>
+              <div class="q-list">
+                ${grouped[d].map(renderQuestionCard).join(``)}
+              </div>
+            </section>
+          `;
+        }).join(``);
+      }
+
+      runMathRender(container);
+    }
+
+    /* ===== Event Handlers (Hoisted function declarations) ===== */
+    function switchTab(tabName) {
+      appState.activeTab = tabName;
+      appState.activeDaimon = `all`;
+      persistState();
+      renderApp();
+    }
+
+    function setFilter(filterName) {
+      appState.activeFilter = filterName;
+      persistState();
+      renderApp();
+    }
+
+    function setDaimon(daimonKey) {
+      appState.activeDaimon = daimonKey;
+      persistState();
+      renderApp();
+    }
+
+    function resetFilters() {
+      appState.activeFilter = `all`;
+      appState.activeDaimon = `all`;
+      persistState();
+      renderApp();
+    }
+
+    function toggleStage(qId, stageName) {
+      const st = getStageState(qId);
+      st[stageName] = !st[stageName];
+      if (st.hint || st.detail) {
+        spoilerArmed[qId] = false;
+      }
+      renderApp();
+    }
+
+    function toggleAnswerStage(qId) {
+      const st = getStageState(qId);
+      if (st.answer) {
+        st.answer = false;
+        spoilerArmed[qId] = false;
+        renderApp();
+        return;
+      }
+      /* Prevent accidental spoiler if neither Hint nor Detail has been opened yet */
+      if (!st.hint && !st.detail && !spoilerArmed[qId]) {
+        spoilerArmed[qId] = true;
+        renderApp();
+        return;
+      }
+      spoilerArmed[qId] = false;
+      st.answer = true;
+      if (!appState.completedIds.includes(qId)) {
+        appState.completedIds.push(qId);
+        persistState();
+      }
+      renderApp();
+    }
+
+    function markIncomplete(qId) {
+      appState.completedIds = appState.completedIds.filter((id) => id !== qId);
+      const st = getStageState(qId);
+      st.answer = false;
+      persistState();
+      renderApp();
+    }
+
+    function toggleStumbleCheck(qId, checkIdx, isChecked) {
+      if (!Array.isArray(appState.checks[qId])) {
+        appState.checks[qId] = [];
+      }
+      if (isChecked) {
+        if (!appState.checks[qId].includes(checkIdx)) {
+          appState.checks[qId].push(checkIdx);
+        }
+      } else {
+        appState.checks[qId] = appState.checks[qId].filter((i) => i !== checkIdx);
+      }
+      persistState();
+      renderApp();
+    }
+
+    function closeAllPanels() {
+      Object.keys(openState).forEach((id) => {
+        openState[id] = { hint: false, detail: false, answer: false };
+      });
+      Object.keys(spoilerArmed).forEach((id) => {
+        spoilerArmed[id] = false;
+      });
+      renderApp();
+    }
+
+    function resetAllProgress(btn) {
+      if (btn && btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `もう一度タップして学習記録を初期化`;
+        return;
+      }
+      if (btn) {
+        btn.dataset.armed = `false`;
+        btn.textContent = `学習記録（完了・チェック）をリセット`;
+      }
+      appState.completedIds = [];
+      appState.checks = {};
+      closeAllPanels();
+      persistState();
+      renderApp();
+    }
+
+    /* ===== Initialization ===== */
+    async function initApp() {
+      const api = window.notebookAppApi;
+      if (api && typeof api.getAppState === `function`) {
+        try {
+          const saved = await api.getAppState();
+          if (saved && typeof saved === `object`) {
+            if (saved.activeTab === `r8` || saved.activeTab === `extra`) {
+              appState.activeTab = saved.activeTab;
+            }
+            if ([`all`, `checked`, `incomplete`].includes(saved.activeFilter)) {
+              appState.activeFilter = saved.activeFilter;
+            }
+            if ([`all`, `1`, `2`, `3`, `4`, `5`].includes(saved.activeDaimon)) {
+              appState.activeDaimon = saved.activeDaimon;
+            }
+            if (Array.isArray(saved.completedIds)) {
+              appState.completedIds = saved.completedIds;
+            }
+            if (saved.checks && typeof saved.checks === `object`) {
+              appState.checks = saved.checks;
+            }
+          }
+        } catch (err) {
+          /* Start fresh if state load fails */
+        }
+      }
+
+      renderApp();
+
+      /* Re-run KaTeX once deferred scripts finish loading */
+      window.addEventListener(`load`, () => {
+        const container = document.getElementById(`questions-container`);
+        runMathRender(container);
+      });
+
+      if (api && typeof api.notifyAppReady === `function`) {
+        api.notifyAppReady();
+      }
+    }
+
+    document.addEventListener(`DOMContentLoaded`, initApp);
+  </script>
+</body>
+</html>
