@@ -1,0 +1,2713 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="vitals">
+  <title>松山東雲高等学校 推薦入試【英語】3段階ステップ対策ナビ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Figtree:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;600&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (Vitals) */
+      --background: #ffffff;
+      --surface-container-low: #f1f7f8;
+      --surface-container: #e3f1f3;
+      --surface-container-high: #d5e9ec;
+
+      /* Text */
+      --on-surface: #1b2b33;
+      --on-surface-variant: #46585f;
+
+      /* Rules */
+      --outline: #7b9198;
+      --outline-variant: #d5e3e5;
+
+      /* Accents */
+      --primary: #0f7c8a;
+      --on-primary: #ffffff;
+      --primary-container: #e3f1f3;
+      --on-primary-container: #0a5560;
+      --secondary: #1d5e3a;
+      --tertiary: #2e7d4f;
+      --error: #b3261e;
+      --on-error: #ffffff;
+
+      /* Data series */
+      --data-1: #0f7c8a;
+      --data-2: #2e7d4f;
+      --data-3: #b86e00;
+      --data-4: #5c5fb0;
+      --data-context: #b8c7ca;
+
+      /* Semantic */
+      --positive: #2e7d4f;
+      --positive-bg: #e6f4ec;
+      --warning: #b86e00;
+      --warning-text: #7a4800;
+      --warning-bg: #fdf4e3;
+      --error-bg: #fbeaea;
+      --focus: #0f7c8a;
+
+      /* Fonts */
+      --font-headline: 'Noto Sans JP', 'Figtree', sans-serif;
+      --font-body: 'Noto Sans JP', 'Atkinson Hyperlegible', sans-serif;
+      --font-label: 'Noto Sans JP', 'Figtree', sans-serif;
+      --font-mono: 'IBM Plex Mono', 'Noto Sans JP', monospace;
+
+      /* Type scale (Focused Tool) */
+      --display-size: clamp(1.5rem, 1.25rem + 1.2vw, 2.125rem);
+      --headline-size: clamp(1.1875rem, 1.05rem + 0.5vw, 1.4375rem);
+      --subhead-size: clamp(1.02rem, 0.98rem + 0.25vw, 1.125rem);
+      --body-size: clamp(0.9375rem, 0.91rem + 0.15vw, 1rem);
+      --label-size: 0.78rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+
+      /* Shape & effects */
+      --rounded: 0.625rem;
+      --rounded-lg: 0.875rem;
+      --rounded-full: 9999px;
+      --top-bar: 6px solid var(--primary);
+      --status-bar-width: 4px;
+      --card-border: 1px solid var(--outline-variant);
+      --card-lift: 0 1px 2px rgb(27 43 51 / 0.05), 0 6px 16px rgb(27 43 51 / 0.05);
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+    button, input, select, textarea { font-family: inherit; }
+
+    .page-shell {
+      border-top: var(--top-bar);
+      min-height: 100vh;
+    }
+
+    .page-grid {
+      display: grid;
+      gap: var(--space-lg);
+      padding: var(--space-lg);
+      max-width: 1040px;
+      margin: 0 auto;
+      overflow: visible;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Hero header */
+    .hero-block {
+      background: var(--background);
+      border: var(--card-border);
+      border-left: var(--status-bar-width) solid var(--primary);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--card-lift);
+    }
+    .hero-kicker {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-primary-container);
+      background: var(--primary-container);
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      margin-bottom: var(--space-sm);
+    }
+    .hero-title {
+      font-family: var(--font-headline);
+      font-size: var(--display-size);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.015em;
+      margin: 0 0 var(--space-sm) 0;
+      color: var(--on-surface);
+    }
+    .hero-lede {
+      color: var(--on-surface-variant);
+      margin: 0 0 var(--space-md) 0;
+      max-width: 68ch;
+    }
+
+    .exam-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+      gap: var(--space-sm);
+    }
+    .meta-tile {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+    }
+    .meta-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-surface-variant);
+      display: block;
+    }
+    .meta-value {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--subhead-size);
+      color: var(--on-surface);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Control bar (sticky tracker & filter dashboard) */
+    .control-deck {
+      position: sticky;
+      top: var(--space-sm);
+      z-index: 50;
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      box-shadow: var(--card-lift);
+      display: grid;
+      gap: var(--space-md);
+    }
+    .progress-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+    }
+    .progress-stats {
+      flex: 1 1 280px;
+    }
+    .progress-labels {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-xs);
+    }
+    .progress-title {
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--body-size);
+      color: var(--on-surface);
+    }
+    .progress-count {
+      font-family: var(--font-mono);
+      font-weight: 600;
+      font-size: var(--body-size);
+      color: var(--primary);
+      font-variant-numeric: tabular-nums;
+    }
+    .progress-track {
+      height: 10px;
+      background: var(--surface-container);
+      border-radius: var(--rounded-full);
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--tertiary);
+      border-radius: var(--rounded-full);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+    .weakness-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      background: var(--warning-bg);
+      color: var(--warning-text);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .action-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      font-family: var(--font-label);
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color var(--dur-micro) var(--ease-out),
+                  box-shadow var(--dur-micro) var(--ease-out),
+                  color var(--dur-micro) var(--ease-out),
+                  opacity var(--dur-micro) var(--ease-out);
+      text-decoration: none;
+    }
+    .btn svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: var(--on-primary-container);
+    }
+    .btn-outline {
+      background: var(--background);
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+    .btn-outline:hover:not(:disabled) {
+      background: var(--surface-container-low);
+    }
+    .btn-outline.is-active {
+      background: var(--warning-bg);
+      color: var(--warning-text);
+      border-color: var(--warning);
+    }
+    .btn-neutral {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border-color: var(--outline-variant);
+    }
+    .btn-neutral:hover:not(:disabled) {
+      background: var(--surface-container);
+    }
+    .btn-danger-ghost {
+      background: var(--background);
+      color: var(--error);
+      border-color: var(--outline-variant);
+    }
+    .btn-danger-ghost:hover:not(:disabled) {
+      background: var(--error-bg);
+    }
+
+    /* Section filter bar */
+    .filter-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      padding-top: var(--space-xs);
+      border-top: var(--card-border);
+    }
+    .filter-tab {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      border: 1px solid var(--outline-variant);
+      background: var(--background);
+      color: var(--on-surface-variant);
+      font-family: var(--font-label);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out),
+                  color var(--dur-micro) var(--ease-out);
+    }
+    .filter-tab:hover {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+    }
+    .filter-tab.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    .status-banner {
+      display: none;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    .status-banner.is-visible { display: block; }
+
+    /* Overview drawer (exam strategy & blueprint) */
+    .overview-panel {
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+    }
+    .overview-toggle {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      background: transparent;
+      border: none;
+      padding: 0;
+      min-height: 44px;
+      color: var(--on-surface);
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 700;
+      cursor: pointer;
+      text-align: left;
+    }
+    .overview-body {
+      display: none;
+      margin-top: var(--space-md);
+      padding-top: var(--space-md);
+      border-top: var(--card-border);
+    }
+    .overview-body.is-open { display: grid; gap: var(--space-md); }
+
+    .blueprint-table-wrap {
+      overflow-x: auto;
+    }
+    .blueprint-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    .blueprint-table th,
+    .blueprint-table td {
+      padding: var(--space-sm) var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+      text-align: left;
+      vertical-align: top;
+    }
+    .blueprint-table th {
+      background: var(--surface-container-low);
+      font-family: var(--font-label);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      white-space: nowrap;
+    }
+
+    /* Section block */
+    .section-group {
+      display: grid;
+      gap: var(--space-md);
+    }
+    .section-group.is-hidden { display: none; }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      padding-bottom: var(--space-sm);
+      border-bottom: 2px solid var(--primary);
+    }
+    .section-heading {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 800;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .section-note {
+      font-size: 0.9rem;
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+
+    .callout-guide {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-left: var(--status-bar-width) solid var(--primary);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      font-size: 0.92rem;
+    }
+    .callout-guide strong { color: var(--on-surface); }
+
+    /* Question card */
+    .q-card {
+      background: var(--background);
+      border: var(--card-border);
+      border-left: var(--status-bar-width) solid var(--primary);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--card-lift);
+      display: grid;
+      gap: var(--space-md);
+      transition: box-shadow var(--dur-short) var(--ease-out);
+    }
+    .q-card.is-hidden { display: none; }
+    .q-card[data-status="ok"] { border-left-color: var(--tertiary); }
+    .q-card[data-status="warn"] { border-left-color: var(--warning); }
+
+    .q-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+    .q-id-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .q-num-badge {
+      font-family: var(--font-mono);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border: var(--card-border);
+    }
+    .q-topic-tag {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .q-source-tag {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded-full);
+      background: var(--surface-container-low);
+      color: var(--on-surface-variant);
+    }
+    .q-status-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+    }
+    .chip {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      background: var(--surface-container-low);
+      color: var(--on-surface-variant);
+    }
+    .chip[data-state="ok"] {
+      background: var(--positive-bg);
+      color: var(--secondary);
+    }
+    .chip[data-state="warn"] {
+      background: var(--warning-bg);
+      color: var(--warning-text);
+    }
+
+    /* Prompt / English text box */
+    .q-prompt {
+      font-size: 1rem;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .eng-box {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      font-family: 'Atkinson Hyperlegible', 'Noto Sans JP', sans-serif;
+      font-size: 1.08rem;
+      line-height: 1.75;
+      color: var(--on-surface);
+    }
+    .eng-line {
+      margin: 0 0 var(--space-xs) 0;
+    }
+    .eng-line:last-child { margin-bottom: 0; }
+    .speaker {
+      display: inline-block;
+      min-width: 1.75rem;
+      font-family: var(--font-mono);
+      font-weight: 600;
+      color: var(--primary);
+    }
+    .u-choice {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+      font-weight: 700;
+      padding: 0 2px;
+    }
+    .choice-tag {
+      display: inline-block;
+      font-family: var(--font-label);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--on-primary-container);
+      background: var(--primary-container);
+      padding: 0 5px;
+      border-radius: 4px;
+      margin-left: 2px;
+      vertical-align: middle;
+    }
+    .choices-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr));
+      gap: var(--space-sm);
+      margin-top: var(--space-sm);
+    }
+    .choice-pill {
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      font-family: 'Atkinson Hyperlegible', 'Noto Sans JP', sans-serif;
+      font-size: 1.04rem;
+    }
+    .blank-slot {
+      display: inline-block;
+      min-width: 5.5rem;
+      border-bottom: 2px solid var(--primary);
+      text-align: center;
+      font-weight: 700;
+      color: var(--primary);
+      padding: 0 var(--space-xs);
+    }
+    .word-bank-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      margin-top: var(--space-sm);
+    }
+    .bank-chip {
+      font-family: var(--font-mono);
+      font-size: 0.92rem;
+      font-weight: 600;
+      background: var(--background);
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded);
+      padding: 2px var(--space-sm);
+    }
+
+    /* 3-Step Sequential Disclosure Controls */
+    .step-controls {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+    .step-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 46px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      font-family: var(--font-label);
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      border: 1.5px solid var(--outline);
+      background: var(--background);
+      color: var(--on-surface);
+      transition: background-color var(--dur-micro) var(--ease-out),
+                  color var(--dur-micro) var(--ease-out),
+                  opacity var(--dur-micro) var(--ease-out);
+    }
+    .step-btn svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+    .step-btn[data-step="hint"] {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+    .step-btn[data-step="hint"]:hover:not(:disabled),
+    .step-btn[data-step="hint"].is-open {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+    .step-btn[data-step="exp"] {
+      border-color: var(--data-4);
+      color: var(--data-4);
+    }
+    .step-btn[data-step="exp"]:hover:not(:disabled),
+    .step-btn[data-step="exp"].is-open {
+      background: var(--data-4);
+      color: var(--on-primary);
+    }
+    .step-btn[data-step="ans"] {
+      border-color: var(--tertiary);
+      color: var(--tertiary);
+    }
+    .step-btn[data-step="ans"]:hover:not(:disabled),
+    .step-btn[data-step="ans"].is-open {
+      background: var(--tertiary);
+      color: var(--on-primary);
+    }
+    .step-btn:disabled {
+      opacity: 0.44;
+      cursor: not-allowed;
+      border-color: var(--outline-variant);
+      color: var(--on-surface-variant);
+      background: var(--surface-container-low);
+    }
+
+    /* Step Panels */
+    .step-panels {
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .step-panel {
+      display: none;
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      border: var(--card-border);
+      animation: panelFade var(--dur-short) var(--ease-out);
+    }
+    .step-panel.is-open { display: block; }
+    @keyframes panelFade {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .panel-hint {
+      background: var(--surface-container-low);
+      border-left: var(--status-bar-width) solid var(--primary);
+    }
+    .panel-exp {
+      background: var(--background);
+      border-left: var(--status-bar-width) solid var(--data-4);
+    }
+    .panel-ans {
+      background: var(--positive-bg);
+      border-left: var(--status-bar-width) solid var(--tertiary);
+    }
+    .panel-title {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-transform: none;
+      margin: 0 0 var(--space-xs) 0;
+      display: flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+    .panel-hint .panel-title { color: var(--on-primary-container); }
+    .panel-exp .panel-title { color: var(--data-4); }
+    .panel-ans .panel-title { color: var(--secondary); }
+
+    /* Phonetics & grammar visualization */
+    .ipa-list {
+      display: grid;
+      gap: var(--space-xs);
+      margin: var(--space-xs) 0 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .ipa-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: var(--space-sm);
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+    }
+    .ipa-row.is-target {
+      background: var(--primary-container);
+      font-weight: 700;
+    }
+    .ipa-symbol {
+      font-family: var(--font-mono);
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--on-primary-container);
+      background: var(--background);
+      border: var(--card-border);
+      padding: 1px var(--space-sm);
+      border-radius: 4px;
+    }
+
+    .chunk-vis {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-xs);
+      margin: var(--space-sm) 0;
+    }
+    .chunk-box {
+      display: inline-flex;
+      flex-direction: column;
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-xs) var(--space-sm);
+    }
+    .chunk-role {
+      font-family: var(--font-label);
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--on-primary-container);
+    }
+    .chunk-words {
+      font-family: 'Atkinson Hyperlegible', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+    .chunk-slash {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: var(--error);
+      padding: 0 var(--space-xs);
+    }
+
+    .rewrite-steps {
+      display: grid;
+      gap: var(--space-xs);
+      margin: var(--space-xs) 0 0 0;
+    }
+    .rewrite-step {
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      font-size: 0.94rem;
+    }
+    .step-badge {
+      display: inline-block;
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--on-primary);
+      background: var(--data-4);
+      padding: 1px var(--space-sm);
+      border-radius: 4px;
+      margin-right: var(--space-xs);
+    }
+
+    .ans-highlight {
+      font-family: 'Atkinson Hyperlegible', 'Noto Sans JP', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--secondary);
+      margin: var(--space-xs) 0;
+    }
+    .code-word {
+      font-family: var(--font-mono);
+      font-weight: 600;
+      background: var(--background);
+      border: 1px solid var(--outline-variant);
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+
+    /* Mistake / weakness checkboxes */
+    .mistake-box {
+      border-top: 1px dashed var(--outline-variant);
+      padding-top: var(--space-md);
+    }
+    .mistake-heading {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      margin: 0 0 var(--space-sm) 0;
+      display: flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+    .mistake-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .mistake-item {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      font-size: 0.88rem;
+      cursor: pointer;
+      user-select: none;
+      transition: background-color var(--dur-micro) var(--ease-out),
+                  border-color var(--dur-micro) var(--ease-out);
+    }
+    .mistake-item:hover {
+      background: var(--surface-container);
+    }
+    .mistake-item.is-checked {
+      background: var(--warning-bg);
+      border-color: var(--warning);
+      color: var(--warning-text);
+      font-weight: 700;
+    }
+    .mistake-item input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--warning);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    /* Empty state for weakness filter */
+    .empty-state {
+      display: none;
+      background: var(--background);
+      border: var(--card-border);
+      border-left: var(--status-bar-width) solid var(--warning);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl) var(--space-lg);
+      text-align: left;
+    }
+    .empty-state.is-visible { display: block; }
+    .empty-state h3 {
+      margin: 0 0 var(--space-xs) 0;
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+    }
+    .empty-state p {
+      margin: 0 0 var(--space-md) 0;
+      color: var(--on-surface-variant);
+    }
+
+    .footer-note {
+      border-top: var(--card-border);
+      padding-top: var(--space-md);
+      font-size: 0.85rem;
+      color: var(--on-surface-variant);
+      margin-bottom: var(--space-xl);
+    }
+
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-sm);
+        gap: var(--space-md);
+      }
+      .control-deck {
+        position: static;
+        padding: var(--space-md);
+      }
+      .hero-block, .q-card {
+        padding: var(--space-md);
+      }
+      .step-controls {
+        grid-template-columns: 1fr;
+      }
+      .action-row .btn {
+        flex: 1 1 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <main class="page-grid">
+
+      <!-- 1. Hero & Exam Overview -->
+      <header class="hero-block">
+        <span class="hero-kicker">令和8年度 推薦入学試験 傾向・模範解答準拠</span>
+        <h1 class="hero-title">松山東雲高等学校 推薦入試【英語】3段階ステップ対策ナビ</h1>
+        <p class="hero-lede">
+          全6大問の出題傾向と実際の模範解答・評価ポイントを、<strong>「1. ヒントを見る → 2. 詳細解説を見る → 3. 解答を表示」</strong>の3段階で順番に確認できる演習ツールです。つまずきやすい箇所にチェックを入れて、自分だけの弱点リストを復習できます。
+        </p>
+        <div class="exam-meta-grid">
+          <div class="meta-tile">
+            <span class="meta-label">試験時間・構成</span>
+            <span class="meta-value">50分 / 全6大問</span>
+          </div>
+          <div class="meta-tile">
+            <span class="meta-label">目標語彙レベル</span>
+            <span class="meta-value">英検3級程度（約1,200〜1,500語）</span>
+          </div>
+          <div class="meta-tile">
+            <span class="meta-label">収録カード数</span>
+            <span class="meta-value" id="meta-total-count">40問</span>
+          </div>
+          <div class="meta-tile">
+            <span class="meta-label">学習モード</span>
+            <span class="meta-value">3段階開示 + 弱点チェック</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- 2. Sticky Progress & Filter Control Deck -->
+      <section class="control-deck" aria-label="学習進捗と絞り込み操作">
+        <div class="progress-row">
+          <div class="progress-stats">
+            <div class="progress-labels">
+              <span class="progress-title">学習進捗（解答を表示した問題数）</span>
+              <span class="progress-count" id="progress-text">0 / 40 問（0%）</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="40" aria-valuenow="0" id="progress-bar-aria">
+              <div class="progress-fill" id="progress-fill"></div>
+            </div>
+          </div>
+          <span class="weakness-pill" id="weakness-summary">弱点チェック：0問（0項目）</span>
+        </div>
+
+        <div class="action-row">
+          <button type="button" class="btn btn-outline" id="btn-filter-weakness" onclick="toggleWeaknessFilter()">
+            <i data-lucide="alert-triangle" aria-hidden="true"></i>
+            <span>弱点問題のみ表示</span>
+          </button>
+          <button type="button" class="btn btn-neutral" id="btn-collapse-all" onclick="collapseAllSteps()">
+            <i data-lucide="rotate-ccw" aria-hidden="true"></i>
+            <span>すべて閉じる（再挑戦用）</span>
+          </button>
+          <button type="button" class="btn btn-danger-ghost" id="btn-reset-all" onclick="resetAllProgress(this)">
+            <i data-lucide="trash-2" aria-hidden="true"></i>
+            <span>チェックも全初期化</span>
+          </button>
+        </div>
+
+        <div class="filter-strip" role="tablist" aria-label="大問別フィルター">
+          <button type="button" class="filter-tab is-active" data-section="all" onclick="setSectionFilter('all')">すべて（40）</button>
+          <button type="button" class="filter-tab" data-section="s1" onclick="setSectionFilter('s1')">大問(一) 音声・区切り（13）</button>
+          <button type="button" class="filter-tab" data-section="s2" onclick="setSectionFilter('s2')">大問(二) 書き換え（4）</button>
+          <button type="button" class="filter-tab" data-section="s3" onclick="setSectionFilter('s3')">大問(三) 前置詞（5）</button>
+          <button type="button" class="filter-tab" data-section="s4" onclick="setSectionFilter('s4')">大問(四) 対話応答（5）</button>
+          <button type="button" class="filter-tab" data-section="s5" onclick="setSectionFilter('s5')">大問(五) 会話読解（7）</button>
+          <button type="button" class="filter-tab" data-section="s6" onclick="setSectionFilter('s6')">大問(六) 長文読解（6）</button>
+        </div>
+
+        <div class="status-banner" id="status-banner" role="status" aria-live="polite"></div>
+      </section>
+
+      <!-- 3. Collapsible Exam Blueprint Overview -->
+      <section class="overview-panel">
+        <button type="button" class="overview-toggle" aria-expanded="false" aria-controls="overview-body" onclick="toggleOverview(this)">
+          <span>全6大問の出題傾向・難易度・時間配分の目安を見る</span>
+          <i data-lucide="chevron-down" aria-hidden="true"></i>
+        </button>
+        <div class="overview-body" id="overview-body">
+          <div class="blueprint-table-wrap">
+            <table class="blueprint-table">
+              <thead>
+                <tr>
+                  <th>大問</th>
+                  <th>出題分野・評価ポイント</th>
+                  <th>難易度</th>
+                  <th>時間目安</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>大問(一)</strong></td>
+                  <td>音声・発音・強勢・区切り（文強勢・th/ch/母音・文構造の切れ目）</td>
+                  <td>基礎</td>
+                  <td>5分</td>
+                </tr>
+                <tr>
+                  <td><strong>大問(二)</strong></td>
+                  <td>文法・同意文書き換え（enough to、where節、in time、現在完了進行形）</td>
+                  <td>基礎〜標準</td>
+                  <td>6分</td>
+                </tr>
+                <tr>
+                  <td><strong>大問(三)</strong></td>
+                  <td>前置詞の空所補充（by, for, from, with, of のコアイメージと熟語）</td>
+                  <td>基礎</td>
+                  <td>5分</td>
+                </tr>
+                <tr>
+                  <td><strong>大問(四)</strong></td>
+                  <td>対話文の応答選択（疑問詞・提案・日常会話の定型表現）</td>
+                  <td>基礎</td>
+                  <td>5分</td>
+                </tr>
+                <tr>
+                  <td><strong>大問(五)</strong></td>
+                  <td>対話文読解・英作文（大阪万博等、和文英訳、日本語説明、語句整序、〇✕）</td>
+                  <td>標準</td>
+                  <td>14分</td>
+                </tr>
+                <tr>
+                  <td><strong>大問(六)</strong></td>
+                  <td>長文読解・英作文（平和・夢スピーチ、空所補充、理由記述、内容一致2選）</td>
+                  <td>標準〜やや難</td>
+                  <td>15分</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout-guide">
+            <strong>会話・長文攻略の3原則（対策講座資料より）：</strong>① 発話者の役割関係（ALTと生徒、先生と生徒など）を常に追う ／ ② <code>Why don't you ...?</code> や <code>You should ...</code> の直後に記述のヒントがある ／ ③ <code>look forward to -ing</code> や <code>It is ... for 人 to V</code> のカタマリを丸ごと書けるようにしておく。
+          </div>
+        </div>
+      </section>
+
+      <!-- Empty State for Weakness Filter -->
+      <section class="empty-state" id="weakness-empty-state">
+        <h3>弱点チェックされた問題がまだありません</h3>
+        <p>各問題カード下部にある「ここでミスしやすい」のチェックボックスを1つ以上チェックすると、苦手な問題だけをここに集めて集中復習できます。</p>
+        <button type="button" class="btn btn-primary" onclick="toggleWeaknessFilter()">すべての問題を表示する</button>
+      </section>
+
+      <!-- Question Cards Container -->
+      <div id="questions-root"></div>
+
+      <footer class="footer-note">
+        出典：松山東雲高等学校 推薦入学試験（令和8年度・英語50分）解答用紙・出題記録、および同校入試対策講座（英語）整理ノートに基づく学習支援教材。一部スキャン欠損・原本参照箇所は「傾向準拠モデル文」として注記しています。
+      </footer>
+
+    </main>
+  </div>
+
+  <api-shim></api-shim>
+  <script>
+    const SECTIONS = [
+      {
+        id: 's1',
+        title: '大問(一) 音声・発音・強勢・区切り',
+        note: '難易度：基礎｜文強勢（4問）・発音識別（5問）・文の区切り（3問）＋対策講座重点（1問）',
+        guide: '1. 文強勢は「聞き手がまだ知らない新情報」と「対比される語」を強く読みます。2. 発音は th の有声/無声、ch の3音、母音・三単現の -s を見分けます。3. 文の区切りは「長い主語の後」や「不定詞句（to V）の手前」で切ります。'
+      },
+      {
+        id: 's2',
+        title: '大問(二) 文法・同意文書き換え',
+        note: '難易度：基礎〜標準｜令和8年度 模範解答（enough / time / lives / been）＋傾向モデル演習',
+        guide: '「Aの文の意味 ➔ 変化した部分の特定 ➔ 覚える公式」の順で確認し、三単現の -s や過去分詞・大文字小文字のミスを防ぎましょう。'
+      },
+      {
+        id: 's3',
+        title: '大問(三) 前置詞の空所補充',
+        note: '難易度：基礎｜令和8年度 模範解答（by / for / from / with / of）のコアイメージと熟語',
+        guide: '空欄の前後にある動詞・形容詞・時間表現に注目し、前置詞のコアイメージと定番熟語をセットで押さえます。'
+      },
+      {
+        id: 's4',
+        title: '大問(四) 対話文の応答選択',
+        note: '難易度：基礎｜令和8年度 模範解答記号（オ / エ / カ / ア / イ）＋疑問詞・定型表現',
+        guide: 'まず「疑問詞があるか（Yes/Noで答えられるか）」と「時制（現在・過去・未来）」を確認し、同じ記号を二度使わない消去法を徹底します。'
+      },
+      {
+        id: 's5',
+        title: '大問(五) 対話文読解・英作文（大阪万博テーマ）',
+        note: '難易度：標準｜令和8年度 全7問（和文英訳・日本語説明・語句整序・マスコット・〇✕）',
+        guide: '大阪万博やミャクミャク、大屋根リングを題材とした対話文。didn\'t have to V や look forward to -ing など重要表現を正確に書けるかが鍵です。'
+      },
+      {
+        id: 's6',
+        title: '大問(六) 長文読解・英作文（平和と将来の夢スピーチ）',
+        note: '難易度：標準〜やや難｜令和8年度 全6問（空所補充・要旨・理由英語記述・内容一致2選）',
+        guide: '太平洋戦争や広島原爆の日平和記念式典、国連で働く夢に関するスピーチ。全体のテーマ（平和・歴史的思考・行動）を捉えて理由記述と内容一致を解きます。'
+      }
+    ];
+
+    const QUESTIONS = [
+      // ================= 大問(一) 1. 文強勢 =================
+      {
+        id: 'q1-1',
+        section: 's1',
+        num: '大問(一) 1-(1)',
+        topic: '文強勢｜疑問詞への答え',
+        source: '令和8年度 実物過去問',
+        prompt: `次の対話文を読むとき、最も強く読む部分を下線部ア〜エの中から一つ選びなさい。`,
+        engHtml: `
+          <p class="eng-line"><span class="speaker">A:</span> What time did you get up this morning?</p>
+          <p class="eng-line"><span class="speaker">B:</span> <span class="u-choice">I</span><span class="choice-tag">ア</span> <span class="u-choice">got up</span><span class="choice-tag">イ</span> <span class="u-choice">at</span><span class="choice-tag">ウ</span> <span class="u-choice">seven</span><span class="choice-tag">エ</span>.</p>
+        `,
+        hint: `Aの質問の核は「What time（何時に）」です。Bの返答の中で、その質問に直接答えている「新しい情報」はどこでしょうか？`,
+        expHtml: `
+          <p>文強勢の基本ルールは<strong>「新情報（相手がまだ知らない内容・質問への答えの核心）を最も強く読む」</strong>ことです。</p>
+          <ul class="ipa-list">
+            <li class="ipa-row"><strong>ア I / イ got up</strong>：Aの質問（did you get up）にすでに登場している旧情報なので弱く読みます。</li>
+            <li class="ipa-row"><strong>ウ at</strong>：時刻の前の前置詞（機能語）は通常強く読みません。</li>
+            <li class="ipa-row is-target"><strong>エ seven</strong>：What time? に対する答えの中心（新情報）なので最も強く読みます。</li>
+          </ul>
+        `,
+        ans: `エ（seven）`,
+        ansDetail: `和訳：「今朝何時に起きましたか？」「7時に起きました。」`,
+        mistakes: [
+          `旧情報（すでに質問に出た動詞など）を強く選んでしまう`,
+          `前置詞や代名詞などの機能語に強勢を置いてしまう`
+        ]
+      },
+      {
+        id: 'q1-2',
+        section: 's1',
+        num: '大問(一) 1-(2)',
+        topic: '文強勢｜理由（Why?）の核心',
+        source: '令和8年度 実物過去問',
+        prompt: `次の対話文を読むとき、最も強く読む部分を下線部ア〜エの中から一つ選びなさい。`,
+        engHtml: `
+          <p class="eng-line"><span class="speaker">A:</span> You didn't come to the party yesterday. Why?</p>
+          <p class="eng-line"><span class="speaker">B:</span> I <span class="u-choice">really</span><span class="choice-tag">ア</span> <span class="u-choice">wanted</span><span class="choice-tag">イ</span> to be <span class="u-choice">there</span><span class="choice-tag">ウ</span>, but I was <span class="u-choice">sick</span><span class="choice-tag">エ</span>.</p>
+        `,
+        hint: `Aは「なぜ来なかったのか（Why?）」と理由を尋ねています。Bが本当に伝えたい「来られなかった原因」を表す1語に注目しましょう。`,
+        expHtml: `
+          <p>「本当は行きたかった（前半）」のあとに接続詞 <code>but</code> が続き、後ろに<strong>来られなかった決定的な理由</strong>が置かれています。</p>
+          <ul class="ipa-list">
+            <li class="ipa-row"><strong>ア really / イ wanted / ウ there</strong>：行きたかった気持ちの前置き・場所（パーティを指す旧情報）です。</li>
+            <li class="ipa-row is-target"><strong>エ sick</strong>：Why? に対する直接の答え「病気だった」という最重要の新情報です。</li>
+          </ul>
+        `,
+        ans: `エ（sick）`,
+        ansDetail: `和訳：「昨日パーティーに来なかったね。なぜ？」「本当はそこに行きたかったんだけど、病気だったんだ。」`,
+        mistakes: [
+          `強調の副詞 really に引かれてアを選んでしまう`,
+          `接続詞 but の後ろにある結論（新情報）を見落とす`
+        ]
+      },
+      {
+        id: 'q1-3',
+        section: 's1',
+        num: '大問(一) 1-(3)',
+        topic: '文強勢｜対比の強調',
+        source: '令和8年度 実物過去問',
+        prompt: `次の対話文を読むとき、最も強く読む部分をア〜エの中から一つ選びなさい。`,
+        engHtml: `
+          <p class="eng-line"><span class="speaker">A:</span> Would you like some coffee?</p>
+          <p class="eng-line"><span class="speaker">B:</span> I'd like to have some tea, please.</p>
+        `,
+        hint: `Aは「coffee（コーヒー）」を勧めています。それに対してBが「コーヒーではなく別の飲み物」として対比させている単語はどれでしょうか？`,
+        expHtml: `
+          <p>相手の提案（coffee）に対して別の選択肢を返すときは、<strong>対比される語（coffee ↔ tea）</strong>を最も強く読みます。</p>
+          <ul class="ipa-list">
+            <li class="ipa-row is-target"><strong>強く読む語：tea</strong>（「コーヒーではなく紅茶を」という対比の焦点）</li>
+            <li class="ipa-row"><strong>記号の注意：</strong>令和8年度解答用紙では記号「イ」（OCR読取では「I（イ）」）が正解欄に記載されています。下線部配置では <code>tea</code> の位置に対応します。</li>
+          </ul>
+        `,
+        ans: `イ（意味上の強勢語：tea）`,
+        ansDetail: `コーヒー（coffee）と対比される紅茶（tea）を強く発音します。`,
+        mistakes: [
+          `I'd や please などの決まり文句の部分を強く読んでしまう`,
+          `対比（AではなくB）の視点を見落とす`
+        ]
+      },
+      {
+        id: 'q1-4',
+        section: 's1',
+        num: '大問(一) 1-(4)',
+        topic: '文強勢｜主語・人物の訂正対比',
+        source: '令和8年度 解答＋対策傾向',
+        prompt: `Aの発言に対する返答で「人物の対比・訂正」が問われる典型パターンを確認しましょう（R8解答記号：イ）。`,
+        engHtml: `
+          <p class="eng-line"><span class="speaker">A:</span> Your brother studied in America when he was young.</p>
+          <p class="eng-line"><span class="speaker">B (傾向モデル):</span> No. <span class="u-choice">My</span><span class="choice-tag">ア</span> <span class="u-choice">father</span><span class="choice-tag">イ</span> <span class="u-choice">studied</span><span class="choice-tag">ウ</span> in <span class="u-choice">America</span><span class="choice-tag">エ</span>.</p>
+        `,
+        hint: `Aが「Your brother（お兄さん・弟）」と言ったのに対し、Bが「No.」で訂正しています。どの語を差し替えて訂正しているか考えましょう。`,
+        expHtml: `
+          <p>「No.」で相手の発言を訂正するときは、<strong>間違っている部分と差し替えた語</strong>だけを強く読み、同じ動作（studied in America）は弱く読みます。</p>
+          <ul class="ipa-list">
+            <li class="ipa-row is-target"><strong>イ father（例：your brother ↔ my father）</strong>：訂正の対比対象となる人物名詞が最も強く読まれます。</li>
+            <li class="ipa-row"><strong>注記：</strong>令和8年度入試ではAの文が <code>Your brother studied in America when he was young.</code>、解答用紙の正解記号は <strong>イ</strong> です（Bの文は原本スキャン欠損のため上記は対策講座準拠の訂正モデルです）。</li>
+          </ul>
+        `,
+        ans: `イ（R8解答用紙の確定記号：イ）`,
+        ansDetail: `対策講座でも「My cousin plays... → No. My brother plays...」の人物訂正パターンが重点出題として解説されています。`,
+        mistakes: [
+          `文末の語（America）を機械的に強く選んでしまう`,
+          `No.の後に続く「訂正ポイント」を文脈から見抜けない`
+        ]
+      },
+
+      // ================= 大問(一) 2. 発音識別 =================
+      {
+        id: 'q1-5',
+        section: 's1',
+        num: '大問(一) 2-(1)',
+        topic: '発音識別｜th（無声音・有声音）',
+        source: '令和8年度 実物過去問',
+        prompt: `下線部（th）の発音が他と異なるものを、ア〜エの中から一つ選びなさい。`,
+        engHtml: `
+          <div class="choices-grid">
+            <div class="choice-pill">ア mou<span class="u-choice">th</span></div>
+            <div class="choice-pill">イ sou<span class="u-choice">th</span></div>
+            <div class="choice-pill">ウ <span class="u-choice">th</span>ough</div>
+            <div class="choice-pill">エ <span class="u-choice">th</span>rough</div>
+          </div>
+        `,
+        hint: `英語の「th」には息だけを出す無声音 /θ/ と、のどを震わせて濁らせる有声音 /ð/ の2種類があります。声に出してのどに指を当てて確かめましょう。`,
+        expHtml: `
+          <p>語末や語頭の <code>th</code> が濁るか濁らないかを区別する定番問題です。</p>
+          <ul class="ipa-list">
+            <li class="ipa-row">ア mouth <span class="ipa-symbol">/maʊθ/</span>（口）— 無声音 /θ/</li>
+            <li class="ipa-row">イ south <span class="ipa-symbol">/saʊθ/</span>（南）— 無声音 /θ/</li>
+            <li class="ipa-row is-target">ウ though <span class="ipa-symbol">/ðoʊ/</span>（〜だけれども）— <strong>有声音 /ð/（濁る）</strong></li>
+            <li class="ipa-row">エ through <span class="ipa-symbol">/θruː/</span>（〜を通って）— 無声音 /θ/</li>
+          </ul>
+        `,
+        ans: `ウ（though）`,
+        ansDetail: `接続詞・代名詞系（this, that, though, they など）の語頭 th は有声音 /ð/ になりやすいのがコツです。`,
+        mistakes: [
+          `thの無声音 /θ/ と有声音 /ð/ の混同`,
+          `though と through のスペルが似ていて読み方を混同する`
+        ]
+      },
+      {
+        id: 'q1-6',
+        section: 's1',
+        num: '大問(一) 2-(2)',
+        topic: '発音識別｜ch の発音',
+        source: '令和8年度 実物過去問',
+        prompt: `下線部（ch）の発音が他と異なるものを、ア〜エの中から一つ選びなさい。`,
+        engHtml: `
+          <div class="choices-grid">
+            <div class="choice-pill">ア stoma<span class="u-choice">ch</span></div>
+            <div class="choice-pill">イ <span class="u-choice">ch</span>orus</div>
+            <div class="choice-pill">ウ <span class="u-choice">Ch</span>ristmas</div>
+            <div class="choice-pill">エ <span class="u-choice">ch</span>urch</div>
+          </div>
+        `,
+        hint: `「ch」には「チ /tʃ/」「ク /k/」「シュ /ʃ/」の3つの読み方があります。stomach や Christmas を日本語のカタカナでなく英語の音で確認しましょう。`,
+        expHtml: `
+          <p><code>ch</code> は多くの単語で /tʃ/（チ）と読みますが、ギリシャ語由来の単語では <strong>/k/（ク）</strong> になるのが入試超頻出です。</p>
+          <ul class="ipa-list">
+            <li class="ipa-row">ア stomach <span class="ipa-symbol">/ˈstʌmək/</span>（胃）— /k/</li>
+            <li class="ipa-row">イ chorus <span class="ipa-symbol">/ˈkɔːrəs/</span>（合唱・コーラス）— /k/</li>
+            <li class="ipa-row">ウ Christmas <span class="ipa-symbol">/ˈkrɪsməs/</span>（クリスマス）— /k/</li>
+            <li class="ipa-row is-target">エ church <span class="ipa-symbol">/tʃɜːrtʃ/</span>（教会）— <strong>/tʃ/</strong></li>
+          </ul>
+        `,
+        ans: `エ（church）`,
+        ansDetail: `ア・イ・ウはすべて /k/、エの church のみ /tʃ/ です。`,
+        mistakes: [
+          `chの /k/（stomach, chorus, school）と /tʃ/（church, chair）の見落とし`,
+          `stomach を「ストマッチ」と誤読してしまう`
+        ]
+      },
+      {
+        id: 'q1-7',
+        section: 's1',
+        num: '大問(一) 2-(3)',
+        topic: '発音識別｜つづり ea の母音',
+        source: '令和8年度 実物過去問',
+        prompt: `下線部（ea）の発音が他と異なるものを、ア〜エの中から一つ選びなさい。`,
+        engHtml: `
+          <div class="choices-grid">
+            <div class="choice-pill">ア br<span class="u-choice">ea</span>d</div>
+            <div class="choice-pill">イ s<span class="u-choice">ea</span>son</div>
+            <div class="choice-pill">ウ h<span class="u-choice">ea</span>lth</div>
+            <div class="choice-pill">エ spr<span class="u-choice">ea</span>d</div>
+          </div>
+        `,
+        hint: `「ea」は長く伸ばす「イー /iː/」と、短く読む「エ /e/」の2パターンが定番です。どれか1つだけ伸ばして読む単語が混ざっています。`,
+        expHtml: `
+          <p><code>ea</code> の発音は <strong>/iː/（イー）</strong> と <strong>/e/（エ）</strong> の識別の王道問題です。</p>
+          <ul class="ipa-list">
+            <li class="ipa-row">ア bread <span class="ipa-symbol">/bred/</span>（パン）— 短母音 /e/</li>
+            <li class="ipa-row is-target">イ season <span class="ipa-symbol">/ˈsiːzn/</span>（季節）— <strong>長母音 /iː/</strong></li>
+            <li class="ipa-row">ウ health <span class="ipa-symbol">/helθ/</span>（健康）— 短母音 /e/</li>
+            <li class="ipa-row">エ spread <span class="ipa-symbol">/spred/</span>（広げる）— 短母音 /e/</li>
+          </ul>
+        `,
+        ans: `イ（season）`,
+        ansDetail: `head / bread / breakfast / health / spread / weather などは「ea でも短く /e/」と読む重要グループです。`,
+        mistakes: [
+          `bread や spread を「ブリード」のように /iː/ で読んでしまう`,
+          `season の s が濁る音に気を取られて ea の音を見落とす`
+        ]
+      },
+      {
+        id: 'q1-8',
+        section: 's1',
+        num: '大問(一) 2-(4)',
+        topic: '発音識別｜語末 -s の発音',
+        source: '令和8年度 実物過去問',
+        prompt: `下線部（s）の発音が他と異なるものを、ア〜エの中から一つ選びなさい。`,
+        engHtml: `
+          <div class="choices-grid">
+            <div class="choice-pill">ア make<span class="u-choice">s</span></div>
+            <div class="choice-pill">イ play<span class="u-choice">s</span></div>
+            <div class="choice-pill">ウ listen<span class="u-choice">s</span></div>
+            <div class="choice-pill">エ belong<span class="u-choice">s</span></div>
+          </div>
+        `,
+        hint: `語末の「s」の直前の音に注目してください。直前の音が無声音（k, p, t, f など）のときは「ス /s/」、母音や有声音（y, n, g など）のときは「ズ /z/」になります。`,
+        expHtml: `
+          <p>三単現・複数形の <code>-s</code> の発音ルールは、<strong>直前の文字（音）が濁るか濁らないか</strong>で機械的に決まります。</p>
+          <ul class="ipa-list">
+            <li class="ipa-row is-target">ア makes <span class="ipa-symbol">/meɪks/</span>（作る）— 直前が /k/（無声音）なので <strong>/s/</strong></li>
+            <li class="ipa-row">イ plays <span class="ipa-symbol">/pleɪz/</span>（遊ぶ・演奏する）— 直前が母音なので /z/</li>
+            <li class="ipa-row">ウ listens <span class="ipa-symbol">/ˈlɪsnz/</span>（聴く）— 直前が /n/（有声音）なので /z/</li>
+            <li class="ipa-row">エ belongs <span class="ipa-symbol">/bɪˈlɔːŋz/</span>（属する）— 直前が /ŋ/（有声音）なので /z/</li>
+          </ul>
+        `,
+        ans: `ア（makes）`,
+        ansDetail: `無声音（p, t, k, f）の後ろは /s/、それ以外の母音・有声音の後ろは /z/ と覚えておくと確実です。`,
+        mistakes: [
+          `語末の -s の直前の音（無声音/有声音）を確認せずに感覚で選ぶ`,
+          `listens や belongs の語尾を /s/ と混同する`
+        ]
+      },
+      {
+        id: 'q1-9',
+        section: 's1',
+        num: '大問(一) 対策重点①',
+        topic: '発音識別｜ch 3種類（[tʃ]/[k]/[ʃ]）',
+        source: '入試対策講座 重点演習',
+        prompt: `【対策講座 重点確認】下線部（ch）の発音が他と異なるものを一つ選び、3種類の音を確認しましょう。`,
+        engHtml: `
+          <div class="choices-grid">
+            <div class="choice-pill">ア s<span class="u-choice">ch</span>ool</div>
+            <div class="choice-pill">イ s<span class="u-choice">ch</span>edule</div>
+            <div class="choice-pill">ウ ma<span class="u-choice">ch</span>ine</div>
+            <div class="choice-pill">エ <span class="u-choice">ch</span>emistry</div>
+          </div>
+        `,
+        hint: `ch の3種類（/tʃ/ チ、/k/ ク、/ʃ/ シュ）のうち、フランス語由来の「シュ /ʃ/」になる単語が1つ混ざっています。`,
+        expHtml: `
+          <p>対策講座で整理されている <code>ch</code> の3大発音パターンをすべて比較できます。</p>
+          <ul class="ipa-list">
+            <li class="ipa-row">ア school <span class="ipa-symbol">/skuːl/</span>（学校）— /k/</li>
+            <li class="ipa-row">イ schedule <span class="ipa-symbol">/ˈskedʒuːl/</span>（予定）— /k/</li>
+            <li class="ipa-row is-target">ウ machine <span class="ipa-symbol">/məˈʃiːn/</span>（機械）— <strong>/ʃ/（シュ）</strong></li>
+            <li class="ipa-row">エ chemistry <span class="ipa-symbol">/ˈkemɪstri/</span>（化学）— /k/</li>
+            <li class="ipa-row">※ 参考（第3の音）：chair <span class="ipa-symbol">/tʃer/</span>・church <span class="ipa-symbol">/tʃɜːrtʃ/</span> は <strong>/tʃ/（チ）</strong> です。</li>
+          </ul>
+        `,
+        ans: `ウ（machine）`,
+        ansDetail: `machine（マシーン）と chef（シェフ）は ch でも /ʃ/ と読む代表語です。`,
+        mistakes: [
+          `chの3番目の音 /ʃ/（machine）を /tʃ/ と勘違いする`,
+          `schedule の ch を /ʃ/ や /tʃ/ と思い込む`
+        ]
+      },
+      {
+        id: 'q1-10',
+        section: 's1',
+        num: '大問(一) 対策重点②',
+        topic: '発音識別｜母音 [ɑːr]/[ɜːr] と [oʊ]/[ɔː]',
+        source: '入試対策講座 重点演習',
+        prompt: `【対策講座 重点確認】下線部の母音の発音が他と異なるものを一つ選びなさい（[ɑːr]/[ɜːr] と [oʊ]/[ɔː] の整理）。`,
+        engHtml: `
+          <div class="choices-grid">
+            <div class="choice-pill">ア h<span class="u-choice">ear</span>t</div>
+            <div class="choice-pill">イ <span class="u-choice">ear</span>th</div>
+            <div class="choice-pill">ウ f<span class="u-choice">ir</span>st</div>
+            <div class="choice-pill">エ w<span class="u-choice">or</span>d</div>
+          </div>
+        `,
+        hint: `「あかるいアー /ɑːr/」と「くらいアー（舌を丸めて口を小さく開く）/ɜːr/」の違いです。カタカナの「ハート」につられず口の開きを確かめましょう。`,
+        expHtml: `
+          <p>対策講座で強調される<strong>「あかるい [ɑːr] と くらい [ɜːr]」</strong>の識別、および <strong>[oʊ] と [ɔː]</strong> の区別です。</p>
+          <ul class="ipa-list">
+            <li class="ipa-row is-target">ア heart <span class="ipa-symbol">/hɑːrt/</span>（心・心臓）— <strong>あかるい /ɑːr/</strong></li>
+            <li class="ipa-row">イ earth <span class="ipa-symbol">/ɜːrθ/</span>（地球）— くらい /ɜːr/</li>
+            <li class="ipa-row">ウ first <span class="ipa-symbol">/fɜːrst/</span>（最初の）— くらい /ɜːr/</li>
+            <li class="ipa-row">エ word <span class="ipa-symbol">/wɜːrd/</span>（言葉）— くらい /ɜːr/</li>
+            <li class="ipa-row">※ 対策講座のもう1つの頻出対比：<strong>[oʊ] vs [ɔː]</strong>（例：kn<u>ow</u> <span class="ipa-symbol">/noʊ/</span>・r<u>oa</u>d <span class="ipa-symbol">/roʊd/</span> ⇔ br<u>oa</u>d <span class="ipa-symbol">/brɔːd/</span>・c<u>au</u>ght <span class="ipa-symbol">/kɔːt/</span>）</li>
+          </ul>
+        `,
+        ans: `ア（heart）`,
+        ansDetail: `同じ ear のつづりでも heart は /ɑːr/、earth・learn・early は /ɜːr/ です。`,
+        mistakes: [
+          `[ɑːr]（heart）と [ɜːr]（earth, first, word）をどちらも「アー」と混同する`,
+          `[oʊ]（know, coat）と [ɔː]（broad, caught）の母音を混同する`
+        ]
+      },
+
+      // ================= 大問(一) 3. 文の区切り =================
+      {
+        id: 'q1-11',
+        section: 's1',
+        num: '大問(一) 3-(1)',
+        topic: '文の区切り｜不定詞句の手前',
+        source: '令和8年度 実物過去問',
+        prompt: `次の文を読むとき、1か所区切るとすればどこが最も適当か、ア〜エの中から一つ選びなさい。`,
+        engHtml: `
+          <p class="eng-line">I went to the station <span class="choice-tag">ア</span> / <span class="choice-tag">イ</span> early <span class="choice-tag">ウ</span> in the morning / <span class="choice-tag">エ</span> to catch the first train.</p>
+        `,
+        hint: `文の前半「私は朝早く駅へ行った」と、目的を表す長いまとまり「始発電車に乗るために（to＋動詞の原形）」の境目を探しましょう。`,
+        expHtml: `
+          <p>文構造を大きな意味のカタマリで分けると、<strong>「いつ・どこへ行ったか（基本文＋時の修飾語）」</strong>と<strong>「目的を表す不定詞句（to 〜）」</strong>の2つに分かれます。</p>
+          <div class="chunk-vis">
+            <div class="chunk-box"><span class="chunk-role">基本文 (S+V+場所)</span><span class="chunk-words">I went to the station</span></div>
+            <div class="chunk-box"><span class="chunk-role">時の副詞句</span><span class="chunk-words">early in the morning</span></div>
+            <span class="chunk-slash">/ (エ)</span>
+            <div class="chunk-box"><span class="chunk-role">不定詞句（目的）</span><span class="chunk-words">to catch the first train.</span></div>
+          </div>
+          <p><code>early</code> と <code>in the morning</code> はどちらも「朝早く」という一つの時のまとまりなので途中で切らず、不定詞句 <code>to catch ...</code> の直前で区切るのが自然です。</p>
+        `,
+        ans: `エ（in the morning と to catch の間）`,
+        ansDetail: `和訳：「私は始発電車に乗るために、朝早く駅へ行きました。」`,
+        mistakes: [
+          `不定詞句（to V）の直前で区切る視点が抜ける（不定詞前の区切り忘れ）`,
+          `early と in the morning のような同じ時の修飾語を引き離してしまう`
+        ]
+      },
+      {
+        id: 'q1-12',
+        section: 's1',
+        num: '大問(一) 3-(2)',
+        topic: '文の区切り｜長い主語の後',
+        source: '令和8年度 実物過去問',
+        prompt: `次の文を読むとき、1か所区切るとすればどこが最も適当か、ア〜エの中から一つ選びなさい。`,
+        engHtml: `
+          <p class="eng-line">The girl <span class="choice-tag">ア</span> / standing <span class="choice-tag">イ</span> / in front of <span class="choice-tag">ウ</span> / the main gate <span class="choice-tag">エ</span> / is Sakura.</p>
+        `,
+        hint: `この文の動詞（V）である「is」を探してください。その「is」の直前までがすべて1つの「主語（S）」のカタマリです！`,
+        expHtml: `
+          <p>現在分詞（<code>standing ...</code>）が前の名詞 <code>The girl</code> を後ろから修飾して長い主語を作っている文です。<strong>主語（S）と動詞（V）の境目</strong>で1か所区切ります。</p>
+          <div class="chunk-vis">
+            <div class="chunk-box"><span class="chunk-role">主語 (S)＝後置修飾つき名詞句</span><span class="chunk-words">The girl standing in front of the main gate</span></div>
+            <span class="chunk-slash">/ (エ)</span>
+            <div class="chunk-box"><span class="chunk-role">述部 (V+C)</span><span class="chunk-words">is Sakura.</span></div>
+          </div>
+          <p><code>in front of the main gate</code>（正門の前に）の途中で切ると意味が切れてしまうため、<code>is</code> の直前（エ）で区切ります。</p>
+        `,
+        ans: `エ（the main gate と is Sakura の間）`,
+        ansDetail: `和訳：「正門の前に立っている少女はサクラです。」`,
+        mistakes: [
+          `The girl の直後（後置修飾の途中）で切ってしまう`,
+          `in front of などの熟語の前置詞句の途中で切ってしまう`
+        ]
+      },
+      {
+        id: 'q1-13',
+        section: 's1',
+        num: '大問(一) 3-(3)',
+        topic: '文の区切り｜形式主語 It と不定詞',
+        source: '令和8年度 実物過去問',
+        prompt: `次の文を読むとき、1か所区切るとすればどこが最も適当か、ア〜エの中から一つ選びなさい。`,
+        engHtml: `
+          <p class="eng-line">It was very kind <span class="choice-tag">ア</span> / of you <span class="choice-tag">イ</span> / <span class="choice-tag">ウ</span> to show <span class="choice-tag">エ</span> / me the way.</p>
+        `,
+        hint: `「It is 形容詞 of 人 to 動詞の原形」の構文です。「〜するなんて（あなたは）とても親切だった」という前後2つのブロックに分ける位置を考えましょう。`,
+        expHtml: `
+          <p>形式主語 <code>It</code> を受けた評価の部分 <code>It was very kind of you</code> と、真主語となる不定詞句 <code>to show me the way</code> の境目で区切ります。</p>
+          <div class="chunk-vis">
+            <div class="chunk-box"><span class="chunk-role">形式主語＋人の性質 (It+V+C+of人)</span><span class="chunk-words">It was very kind of you</span></div>
+            <span class="chunk-slash">/ (ウ)</span>
+            <div class="chunk-box"><span class="chunk-role">真主語の不定詞句 (to V+O1+O2)</span><span class="chunk-words">to show me the way.</span></div>
+          </div>
+          <p><code>kind</code> と <code>of you</code> は切り離さず、<code>to show</code> の手前（ウ）で切るのが英語の標準的な区切り位置です。</p>
+        `,
+        ans: `ウ（of you と to show の間）`,
+        ansDetail: `和訳：「私に道を教えてくださって、あなたはとても親切でした（ご親切にありがとうございます）。」`,
+        mistakes: [
+          `kind と of you の間を切ってしまう`,
+          `不定詞句（to show me the way）の途中で区切ってしまう`
+        ]
+      },
+
+      // ================= 大問(二) 文法・同意文書き換え =================
+      {
+        id: 'q2-1',
+        section: 's2',
+        num: '大問(二) 1',
+        topic: '書き換え｜too 〜 to / enough to',
+        source: '令和8年度 解答＋傾向モデル文',
+        prompt: `下のA, B二つの文がほぼ同じ意味を表すように、（　）に適当な1語を入れなさい。（R8模範解答準拠モデル）`,
+        engHtml: `
+          <p class="eng-line"><span class="speaker">A:</span> This bag is too heavy for me to carry.</p>
+          <p class="eng-line"><span class="speaker">B:</span> This bag is not light <span class="blank-slot">(　　　)</span> for me to carry.</p>
+        `,
+        hint: `「とても重くて運べない（too heavy to）」を反対の形容詞「light（軽い）」と否定語「not」を使って言い換えます。「〜するほど十分に」を表す副詞を形容詞の後ろに置きます。`,
+        expHtml: `
+          <div class="rewrite-steps">
+            <div class="rewrite-step"><span class="step-badge">1. Aの文の意味</span>「このカバンはとても重すぎて私には運べない。」</div>
+            <div class="rewrite-step"><span class="step-badge">2. 変化した部分の特定</span><code>too heavy</code>（重すぎる）が <code>not light (　)</code>（十分軽くない）に変わり、反対の意味の形容詞で言い換えられています。</div>
+            <div class="rewrite-step"><span class="step-badge">3. 覚える公式</span><code>too 形容詞 to V</code>（〜すぎてVできない） ⇔ <code>not 反対の形容詞 enough to V</code>（Vするほど十分〜ではない）。<strong>enough は必ず形容詞・副詞の「後ろ」</strong>に置きます。</div>
+          </div>
+        `,
+        ans: `enough`,
+        ansDetail: `すべて小文字で enough と書きます（R8推薦解答用紙 1番の確定解答）。`,
+        mistakes: [
+          `enough to の語順ミス（enough light と前に置いてしまう）`,
+          `enough のスペルミス（enought や enogh）`
+        ]
+      },
+      {
+        id: 'q2-2',
+        section: 's2',
+        num: '大問(二) 2',
+        topic: '書き換え｜in time（間に合って）',
+        source: '令和8年度 解答＋傾向モデル文',
+        prompt: `下のA, B二つの文がほぼ同じ意味を表すように、（　）に適当な1語を入れなさい。（R8模範解答準拠モデル）`,
+        engHtml: `
+          <p class="eng-line"><span class="speaker">A:</span> If we walk fast, we will not be late for the train.</p>
+          <p class="eng-line"><span class="speaker">B:</span> If we walk fast, we will catch the train in <span class="blank-slot">(　　　)</span>.</p>
+        `,
+        hint: `「遅れない（not be late）」＝「間に合う」という熟語を思い出しましょう。「in ＋ 名詞」の2語で「間に合って」という意味になります。`,
+        expHtml: `
+          <div class="rewrite-steps">
+            <div class="rewrite-step"><span class="step-badge">1. Aの文の意味</span>「もし速く歩けば、私たちは電車に遅れないだろう。」</div>
+            <div class="rewrite-step"><span class="step-badge">2. 変化した部分の特定</span><code>not be late for the train</code>（電車に遅れない）が <code>catch the train in (　)</code>（電車に間に合って乗る）に言い換えられています。</div>
+            <div class="rewrite-step"><span class="step-badge">3. 覚える公式</span><code>in time (for 〜)</code>＝「（〜に）間に合って」。似た表現の <code>on time</code>（時間通りに・定刻通りに）との区別も重要です。</div>
+          </div>
+        `,
+        ans: `time`,
+        ansDetail: `すべて小文字で time と書きます（R8推薦解答用紙 2番の確定解答）。`,
+        mistakes: [
+          `in time（間に合って）と on time（時間通りに）の混同`,
+          `遅れない＝間に合うの言い換えが思いつかない`
+        ]
+      },
+      {
+        id: 'q2-3',
+        section: 's2',
+        num: '大問(二) 3',
+        topic: '書き換え｜where節 ⇔ lives',
+        source: '令和8年度 解答＋傾向モデル文',
+        prompt: `下のA, B二つの文がほぼ同じ意味を表すように、（　）に適当な1語を入れなさい。（R8模範解答準拠モデル）`,
+        engHtml: `
+          <p class="eng-line"><span class="speaker">A:</span> This is the house. My aunt is a resident of this house.</p>
+          <p class="eng-line"><span class="speaker">B:</span> This is the house where my aunt <span class="blank-slot">(　　　)</span>.</p>
+        `,
+        hint: `「私の叔母がその家の住人だ」＝「私の叔母が『住んでいる』家」という意味にします。主語が my aunt（三人称単数）で現在の習慣である点に注意！`,
+        expHtml: `
+          <div class="rewrite-steps">
+            <div class="rewrite-step"><span class="step-badge">1. Aの文の意味</span>「これは家です。私の叔母はこの家の住人です。」</div>
+            <div class="rewrite-step"><span class="step-badge">2. 変化した部分の特定</span>2文の内容を <code>where</code> を使った節（関係副詞・場所の修飾節）で1文にまとめています。<code>is a resident of ...</code>（〜の住人である）を1語の動詞で表します。</div>
+            <div class="rewrite-step"><span class="step-badge">3. 覚える公式</span>「〜に住む」は <code>live</code>。主語 <code>my aunt</code> が三人称単数なので、現在の文では必ず <strong>lives</strong> にします（また、<code>where</code> の後ろは完全な文になるため <code>in</code> は不要です）。</div>
+          </div>
+        `,
+        ans: `lives`,
+        ansDetail: `三単現の -s を忘れないよう注意（R8推薦解答用紙 3番の確定解答：lives）。`,
+        mistakes: [
+          `三単現のs・過去形の変化ミス（live と原形のまま書いてしまう）`,
+          `where節の仕組みや「住む＝live」の語形変化の見落とし`
+        ]
+      },
+      {
+        id: 'q2-4',
+        section: 's2',
+        num: '大問(二) 4',
+        topic: '書き換え｜現在完了進行形 has been -ing',
+        source: '令和8年度 解答＋傾向モデル文',
+        prompt: `下のA, B二つの文がほぼ同じ意味を表すように、（　）に適当な1語を入れなさい。（R8模範解答準拠モデル）`,
+        engHtml: `
+          <p class="eng-line"><span class="speaker">A:</span> He started to study English three years ago, and he is still studying it.</p>
+          <p class="eng-line"><span class="speaker">B:</span> He has <span class="blank-slot">(　　　)</span> studying English for three years.</p>
+        `,
+        hint: `「3年前に始めて、今もずっと〜し続けている」を表す形です。「has ＋ (　) ＋ -ing」の公式を思い出しましょう。`,
+        expHtml: `
+          <div class="rewrite-steps">
+            <div class="rewrite-step"><span class="step-badge">1. Aの文の意味</span>「彼は3年前に英語を勉強し始め、今もなお勉強している。」</div>
+            <div class="rewrite-step"><span class="step-badge">2. 変化した部分の特定</span>「過去に始めて今も動作が続いている（is still studying）」という継続を、現在完了進行形 1つのカタマリにまとめています。</div>
+            <div class="rewrite-step"><span class="step-badge">3. 覚える公式</span>現在完了進行形：<code>have / has ＋ been ＋ 動詞の-ing形</code>（ずっと〜し続けている）。be動詞の過去分詞 <strong>been</strong> を入れます。</div>
+          </div>
+        `,
+        ans: `been`,
+        ansDetail: `has の後ろは過去分詞になるため been（R8推薦解答用紙 4番の確定解答）。`,
+        mistakes: [
+          `has の後ろに be や being を入れてしまう`,
+          `since（起点）と for（期間：for three years）の使い分けを誤る`
+        ]
+      },
+
+      // ================= 大問(三) 前置詞の空所補充 =================
+      {
+        id: 'q3-1',
+        section: 's3',
+        num: '大問(三) 1',
+        topic: '前置詞｜by（期限・手段）',
+        source: '令和8年度 解答＋傾向モデル文',
+        prompt: `【語群】by / for / from / with / of から最も適当な1語を選びなさい。（R8模範解答準拠モデル）`,
+        engHtml: `
+          <p class="eng-line">Please send this report to Mr. Sato <span class="blank-slot">(　　　)</span> Friday.</p>
+          <div class="word-bank-row"><span class="bank-chip">by</span><span class="bank-chip">for</span><span class="bank-chip">from</span><span class="bank-chip">with</span><span class="bank-chip">of</span></div>
+        `,
+        hint: `「金曜日（という期限）までに」を表す前置詞です。動詞「send（送る）」という1回で終わる動作の締め切りを示します。`,
+        expHtml: `
+          <p><strong>コアイメージ：</strong><code>by</code> は「すぐそば・期限のライン」を表します。</p>
+          <ul class="ipa-list">
+            <li class="ipa-row"><strong>期限の用法：</strong><code>by ＋ 時刻・曜日</code>＝「〜までに（その期限より前のどこかで完了）」。例：<code>by Friday</code>（金曜日までに）。</li>
+            <li class="ipa-row"><strong>その他の頻出用法：</strong>手段「〜で」（<code>by bus</code>）、受動態「〜によって」（<code>written by Ken</code>）。</li>
+          </ul>
+        `,
+        ans: `by`,
+        ansDetail: `R8推薦解答用紙 大問(三)-1 の確定解答：by`,
+        mistakes: [
+          `by（〜までに）と until（〜までずっと）の区別があいまい`,
+          `曜日だからといって on を選びたくなる（文脈の「までに」を見落とす）`
+        ]
+      },
+      {
+        id: 'q3-2',
+        section: 's3',
+        num: '大問(三) 2',
+        topic: '前置詞｜for（方向・目的・期間）',
+        source: '令和8年度 解答＋傾向モデル文',
+        prompt: `【語群】by / for / from / with / of から最も適当な1語を選びなさい。（R8模範解答準拠モデル）`,
+        engHtml: `
+          <p class="eng-line">My uncle left Tokyo <span class="blank-slot">(　　　)</span> Osaka last week.</p>
+        `,
+        hint: `「東京を出発して大阪『へ向かって』旅立った」という文です。「出発する（leave）」とセットで行き先を表す前置詞を選びましょう。`,
+        expHtml: `
+          <p><strong>コアイメージ：</strong><code>for</code> は「そちらの方向へ向かって・〜のために」という矢印を表します。</p>
+          <ul class="ipa-list">
+            <li class="ipa-row"><strong>重要熟語：</strong><code>leave A for B</code>＝「Aを出発してBへ向かう」。<code>leave for B</code> で「Bへ向けて出発する」。</li>
+            <li class="ipa-row"><strong>注意：</strong>「大阪から」と勘違いして <code>from</code> にすると「大阪から東京を去った」と意味が逆転します。</li>
+          </ul>
+        `,
+        ans: `for`,
+        ansDetail: `R8推薦解答用紙 大問(三)-2 の確定解答：for`,
+        mistakes: [
+          `leave A for B を leave A from B と逆の意味で覚えてしまう`,
+          `to と for の使い分け（arrive in/at vs leave for）の混同`
+        ]
+      },
+      {
+        id: 'q3-3',
+        section: 's3',
+        num: '大問(三) 3',
+        topic: '前置詞｜from（分離・起点・相違）',
+        source: '令和8年度 解答＋傾向モデル文',
+        prompt: `【語群】by / for / from / with / of から最も適当な1語を選びなさい。（R8模範解答準拠モデル）`,
+        engHtml: `
+          <p class="eng-line">The weather in winter here is very different <span class="blank-slot">(　　　)</span> that in Okinawa.</p>
+        `,
+        hint: `空欄の直前にある形容詞「different（異なった）」に注目してください。日本語の「〜と違う」に引かれて with を選ばないよう注意！`,
+        expHtml: `
+          <p><strong>コアイメージ：</strong><code>from</code> は「ある地点から離れている（起点・分離）」を表します。</p>
+          <ul class="ipa-list">
+            <li class="ipa-row"><strong>超頻出熟語：</strong><code>be different from 〜</code>＝「〜と異なっている（〜から離れている）」。</li>
+            <li class="ipa-row"><strong>ひっかけ注意：</strong>日本語で「〜<strong>と</strong>違う」と言うため <code>with</code> を選びがちですが、英語では「Aから離れて違う」と捉えて <code>from</code> を使います。</li>
+          </ul>
+        `,
+        ans: `from`,
+        ansDetail: `R8推薦解答用紙 大問(三)-3 の確定解答：from`,
+        mistakes: [
+          `「〜と違う」の「と」につられて different with としてしまう`,
+          `比較対象の代名詞 that（＝the weather）が何を受けているか読み落とす`
+        ]
+      },
+      {
+        id: 'q3-4',
+        section: 's3',
+        num: '大問(三) 4',
+        topic: '前置詞｜with（付帯・特徴・道具）',
+        source: '令和8年度 解答＋傾向モデル文',
+        prompt: `【語群】by / for / from / with / of から最も適当な1語を選びなさい。（R8模範解答準拠モデル）`,
+        engHtml: `
+          <p class="eng-line">I know a girl <span class="blank-slot">(　　　)</span> long brown hair.</p>
+        `,
+        hint: `「長い茶色の髪『を持った』女の子」を表します。「〜と一緒に」だけでなく「身体的特徴や持ち物を備えている」ときに使う前置詞です。`,
+        expHtml: `
+          <p><strong>コアイメージ：</strong><code>with</code> は「すぐ横に一緒に伴っている（同伴・所有・道具）」を表します。</p>
+          <ul class="ipa-list">
+            <li class="ipa-row"><strong>特徴・付帯の用法：</strong><code>a girl with long brown hair</code>（長い茶色の髪をした少女）、<code>a man with glasses</code>（メガネをかけた男性）。</li>
+            <li class="ipa-row"><strong>道具の用法：</strong><code>write with a pen</code>（ペンを使って書く）。</li>
+          </ul>
+        `,
+        ans: `with`,
+        ansDetail: `R8推薦解答用紙 大問(三)-4 の確定解答：with`,
+        mistakes: [
+          `with を「〜と一緒に（人と）」だけで覚えてしまい、特徴・道具の意味を見落とす`,
+          `名詞の後ろに前置詞句を置いて修飾する構造がつかめない`
+        ]
+      },
+      {
+        id: 'q3-5',
+        section: 's3',
+        num: '大問(三) 5',
+        topic: '前置詞｜of（所属・対象・原因）',
+        source: '令和8年度 解答＋傾向モデル文',
+        prompt: `【語群】by / for / from / with / of から最も適当な1語を選びなさい。（R8模範解答準拠モデル）`,
+        engHtml: `
+          <p class="eng-line">His parents are very proud <span class="blank-slot">(　　　)</span> his success.</p>
+        `,
+        hint: `「〜を誇りに思う」を表す熟語「be proud (　) 〜」や、「〜の世話をする（take care (　) 〜）」「〜でいっぱいだ（be full (　) 〜）」に共通して入る前置詞です。`,
+        expHtml: `
+          <p><strong>コアイメージ：</strong><code>of</code> は「切り離せないつながり・所属・対象」を表します。</p>
+          <ul class="ipa-list">
+            <li class="ipa-row"><strong>よく出る熟語：</strong><code>be proud of 〜</code>（〜を誇りに思う）／ <code>take care of 〜</code>（〜の世話をする）／ <code>be full of 〜</code>（〜でいっぱいだ）／ <code>a lot of 〜</code>（たくさんの〜）。</li>
+            <li class="ipa-row"><strong>注意：</strong><code>be full of</code> と <code>be filled with</code>（前置詞が違う！）もセットで整理しておきましょう。</li>
+          </ul>
+        `,
+        ans: `of`,
+        ansDetail: `R8推薦解答用紙 大問(三)-5 の確定解答：of`,
+        mistakes: [
+          `be proud of と be interested in / be good at の前置詞がごちゃ混ぜになる`,
+          `be full of と be filled with の前置詞を取り違える`
+        ]
+      },
+
+      // ================= 大問(四) 対話文の応答選択 =================
+      {
+        id: 'q4-1',
+        section: 's4',
+        num: '大問(四) 1',
+        topic: '対話応答｜疑問詞 When / What time',
+        source: '令和8年度 解答＋傾向モデル対話',
+        prompt: `質問文に対する最も適当な返答を、選択肢ア〜カから1つ選ぶ手順を確認しましょう（R8解答記号：オ）。`,
+        engHtml: `
+          <p class="eng-line"><span class="speaker">Q (傾向モデル):</span> When does the next train leave?</p>
+          <div class="choices-grid">
+            <div class="choice-pill">ア Twice a week.</div>
+            <div class="choice-pill">イ Yes, please.</div>
+            <div class="choice-pill">エ Yes, I had a great time.</div>
+            <div class="choice-pill">オ It leaves at eight thirty.</div>
+            <div class="choice-pill">カ It's sunny and warm today.</div>
+          </div>
+        `,
+        hint: `疑問詞「When（いつ）」で尋ねられた質問には、Yes / No では答えられません。時刻・日付・曜日を含む返答を探しましょう。`,
+        expHtml: `
+          <p><strong>着眼点：</strong>質問が <code>When</code>（いつ）＋ <code>does the next train leave</code>（次の電車は出発するか）なので、主語を <code>It</code> で受けて時刻を答える文が対応します。</p>
+          <ul class="ipa-list">
+            <li class="ipa-row is-target"><strong>オ It leaves at eight thirty.</strong>（8時30分に出発します。）</li>
+            <li class="ipa-row"><strong>消去法チェック：</strong>疑問詞の疑問文に Yes / No（イ・エ）は絶対に選びません。頻度（ア）とも区別します。</li>
+          </ul>
+        `,
+        ans: `オ（R8解答用紙 1番の確定記号：オ）`,
+        ansDetail: `動詞 leave の三単現 leaves と前置詞 at（時刻）が質問と呼応しています。`,
+        mistakes: [
+          `疑問詞（When / Where）の質問に対して Yes / No の選択肢を選んでしまう`,
+          `時制（does 現在形 vs did 過去形）の不一致を見落とす`
+        ]
+      },
+      {
+        id: 'q4-2',
+        section: 's4',
+        num: '大問(四) 2',
+        topic: '対話応答｜過去の疑問文 Did you ...?',
+        source: '令和8年度 解答＋傾向モデル対話',
+        prompt: `過去の出来事について尋ねる質問への適切な応答を確認しましょう（R8解答記号：エ）。`,
+        engHtml: `
+          <p class="eng-line"><span class="speaker">Q (傾向モデル):</span> Did you enjoy the school festival yesterday?</p>
+          <div class="choices-grid">
+            <div class="choice-pill">ア Twice a week.</div>
+            <div class="choice-pill">イ Yes, please.</div>
+            <div class="choice-pill">エ Yes, I had a great time.</div>
+            <div class="choice-pill">オ It leaves at eight thirty.</div>
+            <div class="choice-pill">カ It's sunny and warm today.</div>
+          </div>
+        `,
+        hint: `「Did you 〜?」で始まるYes/No疑問文です。「Yes / No」で答えつつ、時制が「過去形（had / was など）」になっている選択肢を探します。`,
+        expHtml: `
+          <p><strong>着眼点：</strong><code>Did you enjoy 〜?</code>（楽しみましたか）に対しては、必ずしも <code>Yes, I did.</code> だけでなく、同義表現 <code>Yes, I had a great time.</code>（はい、とても楽しかったです）で返答されるのが東雲の定番です。</p>
+          <ul class="ipa-list">
+            <li class="ipa-row is-target"><strong>エ Yes, I had a great time.</strong>（過去形 had で時制が一致）</li>
+          </ul>
+        `,
+        ans: `エ（R8解答用紙 2番の確定記号：エ）`,
+        ansDetail: `enjoy ＝ have a great time の言い換えを知っていると即決できます。`,
+        mistakes: [
+          `Yes, I did. の形しか探さず、言い換え表現（had a great time）を見落とす`,
+          `Did の質問に現在形の返答を合わせてしまう`
+        ]
+      },
+      {
+        id: 'q4-3',
+        section: 's4',
+        num: '大問(四) 3',
+        topic: '対話応答｜天気・様子の質問',
+        source: '令和8年度 解答＋傾向モデル対話',
+        prompt: `天気を尋ねる定型表現への適切な応答を確認しましょう（R8解答記号：カ）。`,
+        engHtml: `
+          <p class="eng-line"><span class="speaker">Q (傾向モデル):</span> What's the weather like outside?</p>
+          <div class="choices-grid">
+            <div class="choice-pill">ア Twice a week.</div>
+            <div class="choice-pill">イ Yes, please.</div>
+            <div class="choice-pill">カ It's sunny and warm today.</div>
+          </div>
+        `,
+        hint: `「What is 〜 like?」は「〜はどのような様子ですか（どんな天気ですか）」という意味です。形容詞（sunny, rainy, warm など）で状態を表す返答を選びます。`,
+        expHtml: `
+          <p><strong>着眼点：</strong><code>What's the weather like?</code> ＝ <code>How's the weather?</code>（天気はどうですか）。天気を答えるときの主語は <strong>It</strong> を使います。</p>
+          <ul class="ipa-list">
+            <li class="ipa-row is-target"><strong>カ It's sunny and warm today.</strong>（今日は晴れて暖かいです。）</li>
+            <li class="ipa-row"><strong>注意：</strong><code>like</code> を「好き」と訳さないこと！<code>What is A like?</code> は「Aはどんな様子・性格・見た目か」を尋ねます。</li>
+          </ul>
+        `,
+        ans: `カ（R8解答用紙 3番の確定記号：カ）`,
+        ansDetail: `What's ... like? の質問に「I like 〜」と答えるひっかけに注意しましょう。`,
+        mistakes: [
+          `What's ... like? の like を動詞「好き」と誤解して I like ... を選んでしまう`,
+          `天候・時間を表す主語 It の用法を取り違える`
+        ]
+      },
+      {
+        id: 'q4-4',
+        section: 's4',
+        num: '大問(四) 4',
+        topic: '対話応答｜頻度 How often ...?',
+        source: '令和8年度 解答＋傾向モデル対話',
+        prompt: `回数を尋ねる質問への適切な応答を確認しましょう（R8解答記号：ア）。`,
+        engHtml: `
+          <p class="eng-line"><span class="speaker">Q (傾向モデル):</span> How often do you play tennis?</p>
+          <div class="choices-grid">
+            <div class="choice-pill">ア Twice a week.</div>
+            <div class="choice-pill">イ Yes, please.</div>
+            <div class="choice-pill">ウ By bus.</div>
+          </div>
+        `,
+        hint: `「How often 〜?（どのくらいの頻度で）」は回数を聞く表現です。「1日に1回（once a day）」「週に2回（twice a week）」などの表現を探しましょう。`,
+        expHtml: `
+          <p><strong>着眼点：</strong><code>How</code> で始まる疑問詞は後ろに来る単語で答え方がまったく変わります。</p>
+          <ul class="ipa-list">
+            <li class="ipa-row is-target"><strong>How often（どのくらいの頻度）</strong> → <code>Twice a week.</code>（週に2回）</li>
+            <li class="ipa-row"><strong>似た疑問詞の区別：</strong><code>How long</code>（期間：For two hours）／ <code>How many times</code>（回数：Three times）／ <code>How far</code>（距離）</li>
+          </ul>
+        `,
+        ans: `ア（R8解答用紙 4番の確定記号：ア）`,
+        ansDetail: `once（1回）, twice（2回）, three times（3回）の表現を確実に押さえましょう。`,
+        mistakes: [
+          `How often（頻度）と How long（長さ・期間）を混同する`,
+          `once / twice の意味を取り違える`
+        ]
+      },
+      {
+        id: 'q4-5',
+        section: 's4',
+        num: '大問(四) 5',
+        topic: '対話応答｜勧誘 Would you like ...?',
+        source: '令和8年度 解答＋傾向モデル対話',
+        prompt: `勧誘・提案に対する丁寧な応答を確認しましょう（R8解答記号：イ）。`,
+        engHtml: `
+          <p class="eng-line"><span class="speaker">Q (傾向モデル):</span> Would you like some more tea?</p>
+          <div class="choices-grid">
+            <div class="choice-pill">イ Yes, please.</div>
+            <div class="choice-pill">ウ Here you are.</div>
+          </div>
+        `,
+        hint: `「もう少しいかがですか（Would you like 〜?）」と勧められたときの自然な受け答えです。「はい、お願いします」か「いいえ、結構です（No, thank you.）」の型を使います。`,
+        expHtml: `
+          <p><strong>着眼点：</strong>食べ物や飲み物を勧められたときの定型応答を整理します。</p>
+          <ul class="ipa-list">
+            <li class="ipa-row is-target"><strong>承諾するとき：</strong><code>Yes, please.</code>（はい、お願いします。）</li>
+            <li class="ipa-row"><strong>断るとき：</strong><code>No, thank you.</code>（いいえ、結構です。）</li>
+            <li class="ipa-row"><strong>ひっかけ注意：</strong><code>Yes, I would.</code> や <code>Yes, I do.</code> は日常会話では不自然になり、問題でも避けられます。<code>Here you are.</code> は渡す側のセリフです。</li>
+          </ul>
+        `,
+        ans: `イ（R8解答用紙 5番の確定記号：イ）`,
+        ansDetail: `選択肢記号が重複不可の場合、最後に残った記号で必ず意味が通るか検算しましょう。`,
+        mistakes: [
+          `Would you like ...? に Yes, I do. や Yes, I like. と答えてしまう`,
+          `渡す表現（Here you are.）と受け取る表現の取り違え`
+        ]
+      },
+
+      // ================= 大問(五) 会話文読解・英作文（大阪万博） =================
+      {
+        id: 'q5-1',
+        section: 's5',
+        num: '大問(五) 1',
+        topic: '会話文｜空所補充 (A)(B)',
+        source: '令和8年度 実物過去問（大阪万博テーマ）',
+        prompt: `大阪・関西万博（Osaka-Kansai Expo）に関する対話文中の空所 (A), (B) に入る最も適当な記号を選びなさい。（R8解答用紙準拠）`,
+        engHtml: `
+          <p class="eng-line"><strong>テーマ：</strong>大阪万博への訪問体験、入場時の待ち時間、大屋根リングやマスコット「ミャクミャク」について話し合う対話文</p>
+          <p class="eng-line">設問：(A) <span class="blank-slot">(　　　)</span>　／　(B) <span class="blank-slot">(　　　)</span></p>
+        `,
+        hint: `対話文の空所補充では、空所の「直前の発話（質問・感想）」と「直後のリアクション（納得・驚き）」の両方につながる流れを確認します。`,
+        expHtml: `
+          <p><strong>会話読解の2大ルール：</strong></p>
+          <ul class="ipa-list">
+            <li class="ipa-row"><strong>役割関係の把握：</strong>誰が体験を話していて、誰が質問・相づちを打っているかを毎行確認します。</li>
+            <li class="ipa-row"><strong>指示語と時制の一致：</strong>空所の直後に <code>That sounds great!</code> や <code>Really?</code> がある場合、直前の空所は具体的な感想や事実を表す文が入ります。</li>
+          </ul>
+        `,
+        ans: `(A) イ　／　(B) ウ`,
+        ansDetail: `R8推薦解答用紙 大問(五)-1 の確定解答：(A) イ、(B) ウ（※会話本文全体は原本参照）`,
+        mistakes: [
+          `空所の直前の文だけを見てしまい、直後のリアクションとのつながりを確認しない`,
+          `発話者の切り替わり（誰のセリフか）を見失う`
+        ]
+      },
+      {
+        id: 'q5-2',
+        section: 's5',
+        num: '大問(五) 2',
+        topic: '和文英訳｜〜する必要はなかった',
+        source: '令和8年度 実物過去問（大阪万博テーマ）',
+        prompt: `対話文中の日本文「中に入るのに長く待つ必要はなかった。」を、文法に沿って正確な英文で書きなさい。`,
+        engHtml: `
+          <p class="eng-line"><strong>お題：</strong>「（私は）中に入るのに長く待つ必要はなかった。」</p>
+          <p class="eng-line"><strong>使う部品の目安：</strong>過去形の「〜する必要はなかった」＋「長い時間待つ」＋「中に入るために」</p>
+        `,
+        hint: `「〜する必要がある（have to 動詞の原形）」の過去の否定形を使います。「〜してはいけなかった（must not）」ではなく「〜しなくてもよかった（didn't have to）」です！`,
+        expHtml: `
+          <div class="rewrite-steps">
+            <div class="rewrite-step"><span class="step-badge">使うべき構文</span><code>didn't have to ＋ 動詞の原形</code>（〜する必要はなかった）</div>
+            <div class="rewrite-step"><span class="step-badge">キーワード</span>「長く待つ」＝ <code>wait for a long time</code> ／ 「中に入るために」＝ 不定詞 <code>to get inside</code></div>
+            <div class="rewrite-step"><span class="step-badge">減点防止チェック</span>① 過去形 <code>didn't have to</code> の後ろが原形 <code>wait</code> になっているか ／ ② 文頭の <code>I</code> が大文字、文末のピリオド <code>.</code> を忘れていないか ／ ③ <code>for a long time</code> の <code>for</code> や <code>a</code> が抜けていないか。</div>
+          </div>
+        `,
+        ans: `I didn't have to wait for a long time to get inside.`,
+        ansDetail: `R8推薦解答用紙 大問(五)-2 の確定模範解答。`,
+        mistakes: [
+          `didn't have to の後ろを過去形 waited にしてしまう`,
+          `for a long time の前置詞 for や冠詞 a を抜かす`,
+          `「〜する必要がない」を must not（禁止）と混同する`
+        ]
+      },
+      {
+        id: 'q5-3',
+        section: 's5',
+        num: '大問(五) 3',
+        topic: '内容説明｜日本語記述（大屋根リング）',
+        source: '令和8年度 実物過去問（大阪万博テーマ）',
+        prompt: `対話文中の指示語・下線部について、大屋根リング（Grand Ring）に関する内容を日本語で説明しなさい。`,
+        engHtml: `
+          <p class="eng-line"><strong>設問ポイント：</strong>大阪万博の象徴「大屋根リング」について、本文で述べられている特徴・記録の要点をまとめる日本語記述問題。</p>
+        `,
+        hint: `「何が」「何として（どのような特徴で）」「どうなっているのか」の3要素（主語＋比較級/最上級の特徴＋結果）を落とさず拾いましょう。`,
+        expHtml: `
+          <div class="rewrite-steps">
+            <div class="rewrite-step"><span class="step-badge">拾うべき3要素</span>① 主語：<strong>大屋根リングが</strong> ／ ② 特徴：<strong>最も大きい木造建築として</strong>（the largest wooden structure） ／ ③ 事実：<strong>ギネス記録に載っていること</strong></div>
+            <div class="rewrite-step"><span class="step-badge">減点防止チェック</span>「〜こと」など設問の問い方（「どんなことか」等）に合わせた文末表現になっているか確認しましょう。単なる「大きい建物」では最上級「最も大きい」と材質「木造建築」の点数が落ちます。</div>
+          </div>
+        `,
+        ans: `大屋根リングが最も大きい木造建築として、ギネス記録に載っていること`,
+        ansDetail: `R8推薦解答用紙 大問(五)-3 の確定模範解答。`,
+        mistakes: [
+          `「最も大きい（最上級）」や「木造建築」という限定条件を書き落とす`,
+          `指示語が指す文の主語（大屋根リング）を補わずに書いてしまう`
+        ]
+      },
+      {
+        id: 'q5-4',
+        section: 's5',
+        num: '大問(五) 4',
+        topic: '会話表現・英作文｜look forward to -ing',
+        source: '令和8年度 実物過去問（大阪万博テーマ）',
+        prompt: `対話の締めくくり・発表への抱負に関する語句整序／英作文を完成させなさい。（R8解答用紙 模範解答）`,
+        engHtml: `
+          <p class="eng-line"><strong>重要ポイント：</strong>「それ（発表や旅行など）を聞くのを楽しみにしています。」を表す会話の決まり文句。</p>
+          <p class="eng-line"><strong>関連目標文：</strong>「興味深く役に立つ良い発表をするために最善を尽くします。」</p>
+        `,
+        hint: `「〜するのを楽しみにしている」は「look forward to 〜」です。ここでの「to」は不定詞ではなく前置詞なので、後ろに来る動詞の形に超注意！`,
+        expHtml: `
+          <div class="rewrite-steps">
+            <div class="rewrite-step"><span class="step-badge">使うべき構文</span><code>be looking forward to ＋ 動名詞 (-ing)</code>（〜するのを楽しみにしている）</div>
+            <div class="rewrite-step"><span class="step-badge">関連表現</span><code>do one's best to V</code>（Vするために最善を尽くす）／ <code>make it ＋ 形容詞</code>（それを〜にする）</div>
+            <div class="rewrite-step"><span class="step-badge">減点防止チェック</span><code>to</code> の直後に動詞の原形 <code>hear</code> ではなく、必ず <strong><code>hearing</code></strong>（動名詞）を置くこと！対策講座でも最重点のひっかけポイントとして挙げられています。</div>
+          </div>
+        `,
+        ans: `I'm looking forward to hearing it.`,
+        ansDetail: `解答用紙の別枠記載文：I'll do my best to give a good presentation [to make it interesting and useful].`,
+        mistakes: [
+          `look forward to の後に原形（hear）を置いてしまう`,
+          `be動詞（am / 'm）を忘れて I looking forward to ... と書いてしまう`
+        ]
+      },
+      {
+        id: 'q5-5',
+        section: 's5',
+        num: '大問(五) 5',
+        topic: '内容把握｜マスコット（ミャクミャク）の意味',
+        source: '令和8年度 実物過去問（大阪万博テーマ）',
+        prompt: `大阪万博の公式マスコットキャラクター（ミャクミャク）の名前や姿が表す意味について、本文の内容に合う選択肢を選びなさい。`,
+        engHtml: `
+          <p class="eng-line"><strong>設問タイプ：</strong>本文中の説明（赤い細胞や青い水、いのちの輝き・継承などの英語表現）を読み取り、正しい意味をア〜エから選択。</p>
+        `,
+        hint: `固有名詞や文化背景に関する英語説明は、注釈（注）の単語と本文の言い換え（例：water / cells / future / pass down など）を照合して消去法で絞ります。`,
+        expHtml: `
+          <p><strong>長文内の文化・固有名詞説明の読み方：</strong></p>
+          <ul class="ipa-list">
+            <li class="ipa-row">知らない固有名詞が出ても焦らず、直後の <code>means 〜</code>（〜を意味する）や <code>stands for 〜</code>（〜を表す）の定義文を精読します。</li>
+            <li class="ipa-row">日本語の選択肢4つから、本文に書かれていない勝手な要素が混ざっていないものを残します。</li>
+          </ul>
+        `,
+        ans: `エ`,
+        ansDetail: `R8推薦解答用紙 大問(五)-5 の確定解答：エ`,
+        mistakes: [
+          `自分の事前知識だけで選択肢を選び、本文中の表現と照らし合わせない`,
+          `means / stands for の後ろの定義文を読み飛ばす`
+        ]
+      },
+      {
+        id: 'q5-6',
+        section: 's5',
+        num: '大問(五) 6',
+        topic: '文脈・語法選択｜(1)〜(3)',
+        source: '令和8年度 実物過去問（大阪万博テーマ）',
+        prompt: `対話文中の文脈・文法に合う選択肢をそれぞれ選びなさい。（R8解答用紙 6-(1)〜(3)）`,
+        engHtml: `
+          <p class="eng-line">設問：(1) <span class="blank-slot">(　)</span>　／　(2) <span class="blank-slot">(　)</span>　／　(3) <span class="blank-slot">(　)</span></p>
+        `,
+        hint: `対話の流れに沿って、①時制（過去・現在完了・未来）、②代名詞の単数・複数（it / them）、③接続詞の論理（but / because / so）の3点を1問ずつ確認しましょう。`,
+        expHtml: `
+          <p><strong>会話文中の小問3連発を確実に取るチェックリスト：</strong></p>
+          <ul class="ipa-list">
+            <li class="ipa-row"><strong>(1) イ：</strong>直前の名詞や発話者の視点（I / we / you）と整合する語句を選択。</li>
+            <li class="ipa-row"><strong>(2) ウ：</strong>直後の文脈（例：アドバイス表現 <code>Why don't you ...?</code> や理由節）につながる内容を選択。</li>
+            <li class="ipa-row"><strong>(3) イ：</strong>会話全体の結論・まとめと矛盾しない表現を選択。</li>
+          </ul>
+        `,
+        ans: `(1) イ　／　(2) ウ　／　(3) イ`,
+        ansDetail: `R8推薦解答用紙 大問(五)-6 の確定解答：(1) イ、(2) ウ、(3) イ`,
+        mistakes: [
+          `会話の前後1文しか読まず、話のつながりを誤る`,
+          `単数・複数の受け直し（it / one / them）を確認し忘れる`
+        ]
+      },
+      {
+        id: 'q5-7',
+        section: 's5',
+        num: '大問(五) 7',
+        topic: '内容一致｜正誤判定（〇✕）',
+        source: '令和8年度 実物過去問（大阪万博テーマ）',
+        prompt: `次の(1)〜(3)の英文（または日本文）について、対話の内容と合っていれば〇、違っていれば✕を選びなさい。`,
+        engHtml: `
+          <p class="eng-line">設問：(1) <span class="blank-slot">(　)</span>　／　(2) <span class="blank-slot">(　)</span>　／　(3) <span class="blank-slot">(　)</span></p>
+        `,
+        hint: `〇✕問題では「本文に書いてある事実と完全に同じか」だけでなく、「時間・人数・否定語（not / never）・比較（more / less）」がすり替えられていないかチェックします。`,
+        expHtml: `
+          <p><strong>〇✕問題のひっかけ定番パターン：</strong></p>
+          <ul class="ipa-list">
+            <li class="ipa-row"><strong>(1) 〇：</strong>本文の内容と正確に一致。</li>
+            <li class="ipa-row"><strong>(2) ×：</strong>一部（場所・時期・主語・肯定/否定）が本文の記述と食い違っているため誤り。</li>
+            <li class="ipa-row"><strong>(3) 原本要確認：</strong>解答用紙のスキャンOCRでは (1)〇 (2)✕ のみが判別でき、(3)の欄が途切れているため、手元の原本で確認・補完してください。</li>
+          </ul>
+        `,
+        ans: `(1) 〇　／　(2) ×　／　(3) ※原本スキャン確認対象`,
+        ansDetail: `R8推薦解答用紙 大問(五)-7 の確定データ（(1)〇、(2)×）。`,
+        mistakes: [
+          `主語のすり替え（例：Aさんの体験をBさんの体験と混ぜる）を見落とす`,
+          `本文に書かれていない推測を「たぶん合っている」と〇にしてしまう`
+        ]
+      },
+
+      // ================= 大問(六) 長文読解・英作文（平和・将来の夢スピーチ） =================
+      {
+        id: 'q6-1',
+        section: 's6',
+        num: '大問(六) 1',
+        topic: '長文読解｜背景知識・空所補充',
+        source: '令和8年度 実物過去問（平和スピーチ）',
+        prompt: `太平洋戦争や広島原爆の日平和記念式典、国連で働く夢を語るスピーチ長文中の空所（1）に入る最も適当な記号を選びなさい。`,
+        engHtml: `
+          <p class="eng-line"><strong>長文テーマ：</strong>歴史と平和について考え、将来「国連（UN）」で働くという夢と行動の重要性を語るスピーチ原稿。</p>
+          <p class="eng-line">設問 1：国に関する知識・文脈に合う語句を選択（ア〜エ）</p>
+        `,
+        hint: `第1段落の導入部分です。スピーチの話し手がどの国のどの出来事（あるいは国際機関・国名）に触れているか、文脈の固有名詞を手がかりにしましょう。`,
+        expHtml: `
+          <p><strong>スピーチ長文の導入を読むコツ：</strong></p>
+          <ul class="ipa-list">
+            <li class="ipa-row">第1段落は「聞き手への呼びかけ」と「今日話すテーマの提示」です。</li>
+            <li class="ipa-row">歴史や国に関する基礎単語（war, peace, country, ceremony など）の意味を取り違えないことが得点につながります。</li>
+          </ul>
+        `,
+        ans: `ウ`,
+        ansDetail: `R8推薦解答用紙 大問(六)-1 の確定解答：ウ`,
+        mistakes: [
+          `固有名詞や国名に関する英語表記を取り違える`,
+          `スピーチの導入で「誰が」「どこで」話しているかの前提を読み飛ばす`
+        ]
+      },
+      {
+        id: 'q6-2',
+        section: 's6',
+        num: '大問(六) 2',
+        topic: '長文読解｜接続詞・文脈補充',
+        source: '令和8年度 実物過去問（平和スピーチ）',
+        prompt: `スピーチ本文中の空所（2）に入る最も適当な接続詞・語句を選びなさい。`,
+        engHtml: `
+          <p class="eng-line">設問 2：前後の文の論理関係（逆接・理由・順接・具体例）に合った語句を選択（ア〜エ）</p>
+        `,
+        hint: `空所の「前の文」がプラスの内容かマイナスの内容か、そして「後ろの文」がそれと同じ向き（順接）か反対向き（逆接）かを符号（＋ / −）でメモしてみましょう。`,
+        expHtml: `
+          <p><strong>接続詞・論理問題の解き方：</strong></p>
+          <ul class="ipa-list">
+            <li class="ipa-row"><strong>逆接：</strong><code>However,</code> / <code>but</code>（前の流れをひっくり返す）</li>
+            <li class="ipa-row"><strong>順接・結果：</strong><code>Therefore,</code> / <code>so</code>（前が原因で後ろが結果）</li>
+            <li class="ipa-row"><strong>理由：</strong><code>because</code>（後ろに原因が来る）</li>
+            <li class="ipa-row"><strong>追加：</strong><code>Also,</code> / <code>In addition,</code>（同じ向きの情報を足す）</li>
+          </ul>
+        `,
+        ans: `エ`,
+        ansDetail: `R8推薦解答用紙 大問(六)-2 の確定解答：エ`,
+        mistakes: [
+          `前後の文の「＋ / −」の向きを確かめずに雰囲気で接続詞を選ぶ`,
+          `because（後ろが原因）と so（後ろが結果）を逆にする`
+        ]
+      },
+      {
+        id: 'q6-3',
+        section: 's6',
+        num: '大問(六) 3',
+        topic: '長文読解｜段落展開・構成',
+        source: '令和8年度 実物過去問（平和スピーチ）',
+        prompt: `スピーチ本文中の設問（3）について、話の流れに最も合うものを選びなさい。`,
+        engHtml: `
+          <p class="eng-line">設問 3：太平洋戦争や広島の平和記念式典から、現在の私たちの考えへとつなぐ箇所の読解（ア〜エ）</p>
+        `,
+        hint: `過去の歴史（太平洋戦争・原爆の日）の話から、「だから今、私たちがどう考えるべきか」へと視点が移るつなぎ目に注目しましょう。`,
+        expHtml: `
+          <p><strong>論説・スピーチ長文の時間軸整理：</strong></p>
+          <ul class="ipa-list">
+            <li class="ipa-row">「過去の事実（過去形）」→「現在の課題・気づき（現在形）」→「未来の目標・行動（will / want to / should）」という3つの時間軸で段落を整理すると、設問3の根拠となる文がすぐ見つかります。</li>
+          </ul>
+        `,
+        ans: `ア`,
+        ansDetail: `R8推薦解答用紙 大問(六)-3 の確定解答：ア`,
+        mistakes: [
+          `過去（歴史の出来事）と現在・未来（筆者の主張）の時制の切り替わりを見落とす`,
+          `段落の1文目（トピックセンテンス）を確認せずに細部に迷う`
+        ]
+      },
+      {
+        id: 'q6-4',
+        section: 's6',
+        num: '大問(六) 4',
+        topic: '長文読解｜要旨・主題の選択',
+        source: '令和8年度 実物過去問（平和スピーチ）',
+        prompt: `このスピーチ全体を通して、話し手が最も伝えたいこと（要旨）として適切なものをア〜エから選びなさい。`,
+        engHtml: `
+          <p class="eng-line">設問 4：平和・歴史的思考力・行動の重要性・国連での夢を踏まえた要旨選択（ア〜エ）</p>
+        `,
+        hint: `要旨（タイトル・一番伝えたいこと）のヒントは、必ず「最終段落」と「第1段落」に書かれています。細部の具体例だけでなく全体をつつむメッセージを探しましょう。`,
+        expHtml: `
+          <p><strong>要旨選択で外さない3つの基準：</strong></p>
+          <ul class="ipa-list">
+            <li class="ipa-row">① スピーチの一部のエピソード（例：式典の日時だけ）に偏った選択肢は消す（狭すぎる）。</li>
+            <li class="ipa-row">② 本文全体で繰り返されるキーワード（<strong>peace / history / dream / action</strong>）が含まれているものを優先する。</li>
+            <li class="ipa-row">③ 最終段落の <code>should / important / want to</code> などの主張表現と一致する選択肢 <strong>イ</strong> を選ぶ。</li>
+          </ul>
+        `,
+        ans: `イ`,
+        ansDetail: `R8推薦解答用紙 大問(六)-4 の確定解答：イ`,
+        mistakes: [
+          `本文の一部だけに書かれた具体例を「全体の要旨」として選んでしまう`,
+          `最終段落の筆者のまとめ（結論）を読み落とす`
+        ]
+      },
+      {
+        id: 'q6-5',
+        section: 's6',
+        num: '大問(六) 5',
+        topic: '長文読解｜理由の英語穴埋め記述',
+        source: '令和8年度 実物過去問（平和スピーチ）',
+        prompt: `スピーチの内容を踏まえ、理由や主張を表す英文の空所 (a), (b) に当てはまる英単語をそれぞれ1語ずつ書きなさい。`,
+        engHtml: `
+          <p class="eng-line">設問 5：話し手が「行動を起こすこと」や「平和」の重要性を述べる理由文の空所補充</p>
+          <p class="eng-line">(a) <span class="blank-slot">(　　　)</span>　／　(b) <span class="blank-slot">(　　　)</span></p>
+        `,
+        hint: `「考えるだけでなく『行動（action）』に移すことが大切だ」「世界の『平和（peace）』のために」というスピーチの核心を表す名詞2語を本文から正確に見つけましょう。`,
+        expHtml: `
+          <div class="rewrite-steps">
+            <div class="rewrite-step"><span class="step-badge">キーワード</span>(a) <strong>action</strong>（行動・実践）／ (b) <strong>peace</strong>（平和）</div>
+            <div class="rewrite-step"><span class="step-badge">使う構文の確認</span><code>take action</code>（行動を起こす）、<code>for world peace</code> / <code>build peace</code>（平和のために・平和を築く）などの形で使われやすい重要名詞です。</div>
+            <div class="rewrite-step"><span class="step-badge">減点防止チェック</span>① 名詞 <code>action</code> と動詞 <code>act</code> を品詞で間違えないこと ／ ② <code>peace</code>（平和）と <code>piece</code>（かけら）の同音異義語スペルミスに注意！</div>
+          </div>
+        `,
+        ans: `(a) action　／　(b) peace`,
+        ansDetail: `R8推薦解答用紙 大問(六)-5 の確定模範解答：(a) action、(b) peace`,
+        mistakes: [
+          `peace（平和）を piece（かけら）とスペルミスする`,
+          `品詞の判断ミス（名詞 action が入るべき所に動詞 act を入れてしまう）`
+        ]
+      },
+      {
+        id: 'q6-6',
+        section: 's6',
+        num: '大問(六) 6',
+        topic: '長文読解｜内容一致（2つ選択）',
+        source: '令和8年度 実物過去問（平和スピーチ）',
+        prompt: `このスピーチの内容と一致するものを、選択肢ア〜カの中から「二つ」選び、記号で答えなさい。`,
+        engHtml: `
+          <p class="eng-line">設問 6：内容一致選択（6択の中から正しいものを2つ選ぶ形式）</p>
+        `,
+        hint: `「2つ選ぶ」問題は消去法が最強です。選択肢の中の「always（いつも）・only（だけ）・never（決して〜ない）・all（すべて）」といった極端な言葉が本文とズレていないか疑いましょう。`,
+        expHtml: `
+          <p><strong>内容一致（2つ選択）の鉄則：</strong></p>
+          <ul class="ipa-list">
+            <li class="ipa-row"><strong>本文の言い換え（パラフレーズ）を見抜く：</strong>まったく同じ英単語が使われていなくても、意味が同じ表現（例：want to work for the UN ⇔ hope to get a job at an international organization）が正解になります。</li>
+            <li class="ipa-row"><strong>1つ確定したあとの安心に注意：</strong>2つ目を選ぶときも必ず「本文の何段落目の何行目に根拠があるか」を線引きして確認します。</li>
+          </ul>
+        `,
+        ans: `イ, カ`,
+        ansDetail: `R8推薦解答用紙 大問(六)-6 の確定解答：イ、カ`,
+        mistakes: [
+          `1つだけ見つけて満足し、2つ目を感覚で選んでしまう`,
+          `極端な限定語（always / never / only）や否定語のすり替えに気づかない`
+        ]
+      }
+    ];
+
+    // Application state (persisted via notebookAppApi)
+    let appState = {
+      steps: {},          // { [qId]: { hint: bool, exp: bool, ans: bool } }
+      mistakes: {},       // { [qId]: [index, ...] }
+      activeSection: 'all',
+      weaknessOnly: false,
+      overviewOpen: false
+    };
+
+    function getQuestionStep(qId) {
+      if (!appState.steps[qId]) {
+        appState.steps[qId] = { hint: false, exp: false, ans: false };
+      }
+      return appState.steps[qId];
+    }
+
+    function getQuestionMistakes(qId) {
+      if (!Array.isArray(appState.mistakes[qId])) {
+        appState.mistakes[qId] = [];
+      }
+      return appState.mistakes[qId];
+    }
+
+    function renderQuestions() {
+      const root = document.getElementById('questions-root');
+      if (!root) return;
+
+      const totalCountEl = document.getElementById('meta-total-count');
+      if (totalCountEl) totalCountEl.textContent = `${QUESTIONS.length}問`;
+
+      let html = '';
+      SECTIONS.forEach(sec => {
+        const secQuestions = QUESTIONS.filter(q => q.section === sec.id);
+        html += `
+          <section class="section-group" id="section-${sec.id}" data-section="${sec.id}">
+            <div class="section-header">
+              <h2 class="section-heading">${sec.title}</h2>
+              <p class="section-note">${sec.note}</p>
+            </div>
+            <div class="callout-guide">${sec.guide}</div>
+        `;
+
+        secQuestions.forEach(q => {
+          html += `
+            <article class="q-card" id="card-${q.id}" data-qid="${q.id}" data-section="${q.section}" data-status="default">
+              <div class="q-top">
+                <div class="q-id-group">
+                  <span class="q-num-badge">${q.num}</span>
+                  <span class="q-topic-tag">${q.topic}</span>
+                  <span class="q-source-tag">${q.source}</span>
+                </div>
+                <div class="q-status-chips">
+                  <span class="chip" id="chip-ans-${q.id}" data-state="idle">未確認</span>
+                  <span class="chip" id="chip-weak-${q.id}" data-state="warn" style="display:none;">要復習</span>
+                </div>
+              </div>
+
+              <p class="q-prompt">${q.prompt}</p>
+              <div class="eng-box">${q.engHtml}</div>
+
+              <div class="step-controls">
+                <button type="button" class="step-btn" id="btn-hint-${q.id}" data-step="hint" onclick="handleStepClick('${q.id}', 'hint')">
+                  <i data-lucide="lightbulb" aria-hidden="true"></i>
+                  <span>1. ヒントを見る</span>
+                </button>
+                <button type="button" class="step-btn" id="btn-exp-${q.id}" data-step="exp" disabled onclick="handleStepClick('${q.id}', 'exp')">
+                  <i data-lucide="book-open" aria-hidden="true"></i>
+                  <span>2. 詳細解説を見る</span>
+                </button>
+                <button type="button" class="step-btn" id="btn-ans-${q.id}" data-step="ans" disabled onclick="handleStepClick('${q.id}', 'ans')">
+                  <i data-lucide="check-circle-2" aria-hidden="true"></i>
+                  <span>3. 解答を表示</span>
+                </button>
+              </div>
+
+              <div class="step-panels">
+                <div class="step-panel panel-hint" id="panel-hint-${q.id}">
+                  <p class="panel-title">
+                    <i data-lucide="lightbulb" aria-hidden="true" style="width:16px;height:16px;"></i>
+                    <span>ステップ1：着眼点ヒント</span>
+                  </p>
+                  <p style="margin:0;">${q.hint}</p>
+                </div>
+
+                <div class="step-panel panel-exp" id="panel-exp-${q.id}">
+                  <p class="panel-title">
+                    <i data-lucide="book-open" aria-hidden="true" style="width:16px;height:16px;"></i>
+                    <span>ステップ2：詳細解説</span>
+                  </p>
+                  <div>${q.expHtml}</div>
+                </div>
+
+                <div class="step-panel panel-ans" id="panel-ans-${q.id}">
+                  <p class="panel-title">
+                    <i data-lucide="check-circle-2" aria-hidden="true" style="width:16px;height:16px;"></i>
+                    <span>ステップ3：模範解答</span>
+                  </p>
+                  <div class="ans-highlight">${q.ans}</div>
+                  <p style="margin:0; font-size:0.9rem; color:var(--on-surface-variant);">${q.ansDetail}</p>
+                </div>
+              </div>
+
+              <div class="mistake-box">
+                <p class="mistake-heading">
+                  <i data-lucide="flag" aria-hidden="true" style="width:15px;height:15px;"></i>
+                  <span>ここでミスしやすい（チェックすると弱点フィルター対象になります）</span>
+                </p>
+                <div class="mistake-list">
+          `;
+
+          q.mistakes.forEach((mText, idx) => {
+            const cbId = `cb-${q.id}-${idx}`;
+            html += `
+                  <label class="mistake-item" id="label-${cbId}" for="${cbId}">
+                    <input type="checkbox" id="${cbId}" onchange="toggleMistake('${q.id}', ${idx}, this.checked)">
+                    <span>${mText}</span>
+                  </label>
+            `;
+          });
+
+          html += `
+                </div>
+              </div>
+            </article>
+          `;
+        });
+
+        html += `</section>`;
+      });
+
+      root.innerHTML = html;
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    function syncCardUI(qId) {
+      const step = getQuestionStep(qId);
+      const checkedList = getQuestionMistakes(qId);
+
+      const btnHint = document.getElementById(`btn-hint-${qId}`);
+      const btnExp = document.getElementById(`btn-exp-${qId}`);
+      const btnAns = document.getElementById(`btn-ans-${qId}`);
+
+      const panelHint = document.getElementById(`panel-hint-${qId}`);
+      const panelExp = document.getElementById(`panel-exp-${qId}`);
+      const panelAns = document.getElementById(`panel-ans-${qId}`);
+
+      if (btnHint && panelHint) {
+        btnHint.classList.toggle('is-open', !!step.hint);
+        panelHint.classList.toggle('is-open', !!step.hint);
+      }
+      if (btnExp && panelExp) {
+        btnExp.disabled = !step.hint;
+        btnExp.classList.toggle('is-open', !!step.exp);
+        panelExp.classList.toggle('is-open', !!step.exp);
+      }
+      if (btnAns && panelAns) {
+        btnAns.disabled = !step.exp;
+        btnAns.classList.toggle('is-open', !!step.ans);
+        panelAns.classList.toggle('is-open', !!step.ans);
+      }
+
+      const card = document.getElementById(`card-${qId}`);
+      const chipAns = document.getElementById(`chip-ans-${qId}`);
+      const chipWeak = document.getElementById(`chip-weak-${qId}`);
+
+      const hasWeak = checkedList.length > 0;
+      if (chipWeak) {
+        chipWeak.style.display = hasWeak ? 'inline-block' : 'none';
+        chipWeak.textContent = `弱点 ${checkedList.length}件`;
+      }
+      if (chipAns) {
+        if (step.ans) {
+          chipAns.setAttribute('data-state', 'ok');
+          chipAns.textContent = '解答確認済';
+        } else if (step.exp) {
+          chipAns.setAttribute('data-state', 'idle');
+          chipAns.textContent = '解説確認中';
+        } else if (step.hint) {
+          chipAns.setAttribute('data-state', 'idle');
+          chipAns.textContent = 'ヒント確認中';
+        } else {
+          chipAns.setAttribute('data-state', 'idle');
+          chipAns.textContent = '未確認';
+        }
+      }
+      if (card) {
+        if (step.ans) {
+          card.setAttribute('data-status', 'ok');
+        } else if (hasWeak) {
+          card.setAttribute('data-status', 'warn');
+        } else {
+          card.setAttribute('data-status', 'default');
+        }
+      }
+
+      const qObj = QUESTIONS.find(item => item.id === qId);
+      if (qObj) {
+        qObj.mistakes.forEach((_, idx) => {
+          const cb = document.getElementById(`cb-${qId}-${idx}`);
+          const lbl = document.getElementById(`label-cb-${qId}-${idx}`);
+          const isChecked = checkedList.includes(idx);
+          if (cb) cb.checked = isChecked;
+          if (lbl) lbl.classList.toggle('is-checked', isChecked);
+        });
+      }
+    }
+
+    function syncAllCardsAndSummary() {
+      let ansCount = 0;
+      let weakQuestionsCount = 0;
+      let weakItemsCount = 0;
+
+      QUESTIONS.forEach(q => {
+        syncCardUI(q.id);
+        const st = getQuestionStep(q.id);
+        const mk = getQuestionMistakes(q.id);
+        if (st.ans) ansCount += 1;
+        if (mk.length > 0) {
+          weakQuestionsCount += 1;
+          weakItemsCount += mk.length;
+        }
+      });
+
+      const total = QUESTIONS.length;
+      const pct = total > 0 ? Math.round((ansCount / total) * 100) : 0;
+
+      const progressText = document.getElementById('progress-text');
+      const progressFill = document.getElementById('progress-fill');
+      const progressAria = document.getElementById('progress-bar-aria');
+      const weakSummary = document.getElementById('weakness-summary');
+
+      if (progressText) progressText.textContent = `${ansCount} / ${total} 問（${pct}%）`;
+      if (progressFill) progressFill.style.width = `${pct}%`;
+      if (progressAria) progressAria.setAttribute('aria-valuenow', String(ansCount));
+      if (weakSummary) weakSummary.textContent = `弱点チェック：${weakQuestionsCount}問（${weakItemsCount}項目）`;
+
+      applyFilters();
+    }
+
+    function applyFilters() {
+      let visibleTotal = 0;
+
+      SECTIONS.forEach(sec => {
+        const secEl = document.getElementById(`section-${sec.id}`);
+        if (!secEl) return;
+
+        const secMatchesFilter = (appState.activeSection === 'all' || appState.activeSection === sec.id);
+        let visibleInSec = 0;
+
+        QUESTIONS.filter(q => q.section === sec.id).forEach(q => {
+          const card = document.getElementById(`card-${q.id}`);
+          if (!card) return;
+          const mk = getQuestionMistakes(q.id);
+          const weakMatches = (!appState.weaknessOnly || mk.length > 0);
+          const showCard = secMatchesFilter && weakMatches;
+          card.classList.toggle('is-hidden', !showCard);
+          if (showCard) {
+            visibleInSec += 1;
+            visibleTotal += 1;
+          }
+        });
+
+        secEl.classList.toggle('is-hidden', !secMatchesFilter || visibleInSec === 0);
+      });
+
+      const emptyState = document.getElementById('weakness-empty-state');
+      if (emptyState) {
+        emptyState.classList.toggle('is-visible', appState.weaknessOnly && visibleTotal === 0);
+      }
+
+      const btnWeak = document.getElementById('btn-filter-weakness');
+      if (btnWeak) {
+        btnWeak.classList.toggle('is-active', !!appState.weaknessOnly);
+        const span = btnWeak.querySelector('span');
+        if (span) {
+          span.textContent = appState.weaknessOnly ? '弱点問題のみ表示中（解除）' : '弱点問題のみ表示';
+        }
+      }
+
+      document.querySelectorAll('.filter-tab').forEach(tab => {
+        tab.classList.toggle('is-active', tab.dataset.section === appState.activeSection);
+      });
+    }
+
+    function showBanner(msg) {
+      const banner = document.getElementById('status-banner');
+      if (!banner) return;
+      banner.textContent = msg;
+      banner.classList.add('is-visible');
+      window.setTimeout(() => {
+        banner.classList.remove('is-visible');
+      }, 3200);
+    }
+
+    async function persistState() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === 'function') {
+        try {
+          await window.notebookAppApi.setAppState(appState);
+        } catch (err) {
+          // Ignore transient host persistence errors
+        }
+      }
+    }
+
+    function handleStepClick(qId, stepType) {
+      const st = getQuestionStep(qId);
+
+      if (stepType === 'hint') {
+        if (st.hint) {
+          st.hint = false;
+          st.exp = false;
+          st.ans = false;
+        } else {
+          st.hint = true;
+        }
+      } else if (stepType === 'exp') {
+        if (!st.hint) return;
+        if (st.exp) {
+          st.exp = false;
+          st.ans = false;
+        } else {
+          st.exp = true;
+        }
+      } else if (stepType === 'ans') {
+        if (!st.exp) return;
+        st.ans = !st.ans;
+      }
+
+      syncAllCardsAndSummary();
+      persistState();
+    }
+
+    function toggleMistake(qId, idx, isChecked) {
+      const list = getQuestionMistakes(qId);
+      const pos = list.indexOf(idx);
+      if (isChecked && pos === -1) {
+        list.push(idx);
+      } else if (!isChecked && pos !== -1) {
+        list.splice(pos, 1);
+      }
+      syncAllCardsAndSummary();
+      persistState();
+    }
+
+    function setSectionFilter(sectionId) {
+      appState.activeSection = sectionId;
+      applyFilters();
+      persistState();
+    }
+
+    function toggleWeaknessFilter() {
+      appState.weaknessOnly = !appState.weaknessOnly;
+      applyFilters();
+      persistState();
+    }
+
+    function collapseAllSteps() {
+      QUESTIONS.forEach(q => {
+        appState.steps[q.id] = { hint: false, exp: false, ans: false };
+      });
+      syncAllCardsAndSummary();
+      persistState();
+      showBanner(`すべてのヒント・解説・解答を閉じました（弱点チェックはそのまま残っています）。`);
+    }
+
+    function resetAllProgress(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== 'true') {
+        btn.dataset.armed = 'true';
+        const span = btn.querySelector('span');
+        if (span) span.textContent = 'もう一度押すと全初期化';
+        window.setTimeout(() => {
+          if (btn.dataset.armed === 'true') {
+            btn.dataset.armed = 'false';
+            const s = btn.querySelector('span');
+            if (s) s.textContent = 'チェックも全初期化';
+          }
+        }, 4000);
+        return;
+      }
+
+      btn.dataset.armed = 'false';
+      const span = btn.querySelector('span');
+      if (span) span.textContent = 'チェックも全初期化';
+
+      appState = {
+        steps: {},
+        mistakes: {},
+        activeSection: 'all',
+        weaknessOnly: false,
+        overviewOpen: appState.overviewOpen
+      };
+      syncAllCardsAndSummary();
+      persistState();
+      showBanner(`進捗と弱点チェックをすべて初期状態に戻しました。`);
+    }
+
+    function toggleOverview(btn) {
+      const body = document.getElementById('overview-body');
+      if (!body || !btn) return;
+      const isOpen = body.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      appState.overviewOpen = isOpen;
+      persistState();
+    }
+
+    async function initApp() {
+      renderQuestions();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === 'function') {
+        try {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === 'object') {
+            appState.steps = saved.steps && typeof saved.steps === 'object' ? saved.steps : {};
+            appState.mistakes = saved.mistakes && typeof saved.mistakes === 'object' ? saved.mistakes : {};
+            appState.activeSection = typeof saved.activeSection === 'string' ? saved.activeSection : 'all';
+            appState.weaknessOnly = Boolean(saved.weaknessOnly);
+            appState.overviewOpen = Boolean(saved.overviewOpen);
+          }
+        } catch (err) {
+          // Proceed with clean defaults if state retrieval fails
+        }
+      }
+
+      if (appState.overviewOpen) {
+        const body = document.getElementById('overview-body');
+        const toggleBtn = document.querySelector('.overview-toggle');
+        if (body) body.classList.add('is-open');
+        if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'true');
+      }
+
+      syncAllCardsAndSummary();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === 'function') {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', initApp);
+  </script>
+</body>
+</html>
