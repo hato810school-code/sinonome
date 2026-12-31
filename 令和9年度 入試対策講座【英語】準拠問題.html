@@ -1,0 +1,2538 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="handbook">
+  <title>英語 入試対策ドリル｜音声・書き換え・前置詞・対話応答</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&family=Public+Sans:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (Handbook) */
+      --background: #ffffff;
+      --surface-container-low: #f3f2f1;
+      --surface-container: #e8e7e5;
+      --surface-container-high: #dbdad9;
+
+      /* Ink */
+      --on-surface: #0b0c0c;
+      --on-surface-variant: #505a5f;
+
+      /* Rules */
+      --outline: #0b0c0c;
+      --outline-variant: #b1b4b6;
+
+      /* Accents */
+      --primary: #162e51;
+      --on-primary: #ffffff;
+      --primary-container: #d2e2f1;
+      --on-primary-container: #0c2d4a;
+      --secondary: #4c2c92;
+      --tertiary: #1a569e;
+      --error: #d4351c;
+      --on-error: #ffffff;
+      --error-container: #fbe8e5;
+      --on-error-container: #8a1f0e;
+
+      /* Data series */
+      --data-1: #1a569e;
+      --data-2: #c75a0a;
+      --data-3: #28a197;
+      --data-4: #4c2c92;
+      --data-context: #b1b4b6;
+
+      /* Fonts (Noto Sans JP first for Japanese + Public Sans for English) */
+      --font-headline: 'Noto Sans JP', 'Public Sans', sans-serif;
+      --font-body: 'Noto Sans JP', 'Public Sans', sans-serif;
+      --font-label: 'Noto Sans JP', 'Public Sans', sans-serif;
+
+      /* Shape (Handbook square) */
+      --rounded: 0;
+      --rounded-lg: 0;
+      --rounded-full: 0;
+
+      /* Style effects */
+      --top-index-rule: 6px solid var(--primary);
+      --inset-rule: 5px solid var(--tertiary);
+      --inset-rule-positive: 5px solid var(--positive);
+      --inset-rule-error: 5px solid var(--error);
+      --inset-rule-warning: 5px solid var(--warning);
+      --button-ground: 0 2px 0 #091526;
+      --button-ground-secondary: 0 2px 0 #858686;
+      --button-ground-positive: 0 2px 0 #004424;
+      --focus-yellow: #ffdd00;
+      --focus-ring: 3px solid var(--focus-yellow);
+      --focus-bar: inset 0 0 0 2px var(--on-surface);
+      --focus-underline: 0 -2px var(--focus-yellow), 0 4px var(--on-surface);
+
+      /* Semantic tokens */
+      --positive: #00703c;
+      --on-positive: #ffffff;
+      --positive-container: #e6f4ec;
+      --on-positive-container: #004d29;
+      --warning: #945200;
+      --warning-container: #fff4e0;
+      --on-warning-container: #5c3200;
+      --focus: var(--primary);
+
+      /* Type scale (Focused Tool) */
+      --display-size: clamp(1.5rem, 1.25rem + 1.2vw, 2.125rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.9375rem, 0.92rem + 0.15vw, 1.0625rem);
+      --label-size: 0.75rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-lg);
+      padding: var(--space-md) var(--space-md) var(--space-2xl);
+      max-width: 860px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Focus treatment (Handbook yellow focus) */
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    summary:focus-visible {
+      outline: var(--focus-ring);
+      outline-offset: 0;
+      box-shadow: var(--focus-bar);
+    }
+
+    /* Top index rule & header */
+    .doc-header {
+      border-top: var(--top-index-rule);
+      padding-top: var(--space-sm);
+    }
+    .index-header {
+      border-bottom: 1px solid var(--on-surface);
+      padding-bottom: var(--space-sm);
+      margin-bottom: var(--space-md);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: var(--label-size);
+      color: var(--on-surface);
+    }
+    .index-kicker {
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .index-meta {
+      color: var(--on-surface-variant);
+      font-weight: 500;
+    }
+    .page-title {
+      font-family: var(--font-headline);
+      font-size: var(--display-size);
+      font-weight: 800;
+      line-height: 1.15;
+      margin: 0 0 var(--space-sm);
+      color: var(--on-surface);
+    }
+    .page-lede {
+      margin: 0;
+      color: var(--on-surface-variant);
+      max-width: 65ch;
+      line-height: 1.6;
+    }
+
+    /* Progress & control dashboard */
+    .progress-panel {
+      background: var(--surface-container-low);
+      border-left: var(--inset-rule);
+      padding: var(--space-md);
+      display: grid;
+      gap: var(--space-md);
+    }
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+    .stat-tile {
+      background: var(--background);
+      border: 1px solid var(--outline-variant);
+      padding: var(--space-sm) var(--space-md);
+    }
+    .stat-label {
+      display: block;
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      margin-bottom: var(--space-xs);
+    }
+    .stat-value {
+      display: block;
+      font-size: var(--headline-size);
+      font-weight: 800;
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface);
+    }
+    .stat-value--positive { color: var(--positive); }
+    .stat-sub {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      font-weight: 500;
+    }
+
+    .progress-track-wrap {
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .progress-track-label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface);
+    }
+    .progress-track {
+      width: 100%;
+      height: 12px;
+      background: var(--surface-container);
+      border: 1px solid var(--outline-variant);
+      display: flex;
+      overflow: hidden;
+    }
+    .progress-fill-correct {
+      height: 100%;
+      background: var(--positive);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+    .progress-fill-wrong {
+      height: 100%;
+      background: var(--error);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+
+    /* Filter & reset row */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+    .filter-btn {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border: 2px solid var(--outline);
+      border-radius: var(--rounded);
+      background: var(--background);
+      color: var(--on-surface);
+      font-weight: 700;
+      font-size: 0.875rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .filter-btn:hover {
+      background: var(--surface-container-low);
+    }
+    .filter-btn.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .filter-count {
+      font-variant-numeric: tabular-nums;
+      font-size: var(--label-size);
+      padding: 1px 5px;
+      background: var(--surface-container);
+      color: var(--on-surface);
+    }
+    .filter-btn.is-active .filter-count {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+
+    /* Grounded action buttons (Handbook treatment 3) */
+    .button {
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: 0.9375rem;
+      line-height: 1.25;
+      min-height: 44px;
+      background: var(--primary);
+      color: var(--on-primary);
+      border: 0;
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      box-shadow: var(--button-ground);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      text-align: left;
+      transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+    }
+    .button:hover {
+      background: var(--tertiary);
+    }
+    .button:active {
+      transform: translateY(2px);
+      box-shadow: none;
+    }
+    .button--secondary {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border: 1px solid var(--outline-variant);
+      box-shadow: var(--button-ground-secondary);
+    }
+    .button--secondary:hover {
+      background: var(--surface-container);
+    }
+    .button--warning-armed {
+      background: var(--error);
+      color: var(--on-error);
+      border-color: var(--error);
+      box-shadow: none;
+    }
+    .button--warning-armed:hover {
+      background: var(--error);
+    }
+
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      border-top: 1px solid var(--outline-variant);
+      padding-top: var(--space-sm);
+    }
+    .toolbar-status {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+
+    /* Sections */
+    .exam-section {
+      border-top: 2px solid var(--on-surface);
+      padding-top: var(--space-lg);
+      display: grid;
+      gap: var(--space-lg);
+    }
+    .exam-section[hidden] {
+      display: none;
+    }
+    .section-head {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-md);
+    }
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 34px;
+      height: 34px;
+      background: var(--primary);
+      color: var(--on-primary);
+      font-weight: 800;
+      font-size: 1rem;
+      margin-top: 2px;
+    }
+    .section-title {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 800;
+      line-height: 1.2;
+      margin: 0 0 var(--space-xs);
+      color: var(--on-surface);
+    }
+    .section-desc {
+      margin: 0;
+      color: var(--on-surface-variant);
+      font-size: 0.9375rem;
+    }
+
+    /* Collapsible Strategy Point Box (Handbook inset rule) */
+    .point-details {
+      border-left: var(--inset-rule);
+      background: var(--surface-container-low);
+      padding: var(--space-sm) var(--space-md);
+    }
+    .point-summary {
+      font-weight: 700;
+      color: var(--on-surface);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-xs) 0;
+    }
+    .point-summary::-webkit-details-marker { display: none; }
+    .point-summary-label {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .point-toggle-hint {
+      font-size: var(--label-size);
+      color: var(--tertiary);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .point-body {
+      padding-top: var(--space-sm);
+      border-top: 1px solid var(--outline-variant);
+      margin-top: var(--space-xs);
+      display: grid;
+      gap: var(--space-sm);
+      font-size: 0.9375rem;
+    }
+    .point-list {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .point-list li {
+      line-height: 1.55;
+    }
+    .point-examples {
+      display: grid;
+      gap: var(--space-xs);
+      background: var(--background);
+      border: 1px solid var(--outline-variant);
+      padding: var(--space-sm) var(--space-md);
+    }
+    .point-ex-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: baseline;
+      border-bottom: 1px solid var(--outline-variant);
+      padding-bottom: var(--space-xs);
+    }
+    .point-ex-row:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+    .point-ex-key {
+      font-weight: 700;
+      color: var(--primary);
+      min-width: 110px;
+    }
+
+    /* Subsection heading */
+    .sub-group-title {
+      font-size: var(--subhead-size);
+      font-weight: 800;
+      margin: var(--space-sm) 0 0;
+      padding-bottom: var(--space-xs);
+      border-bottom: 1px solid var(--outline-variant);
+      color: var(--on-surface);
+    }
+
+    /* Shared Dialogue Choices Board for Section 4 */
+    .choices-board {
+      border: 2px solid var(--outline);
+      background: var(--background);
+      padding: var(--space-md);
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .choices-board-title {
+      font-weight: 800;
+      font-size: 0.9375rem;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .choices-board-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-xs) var(--space-md);
+    }
+    .board-item {
+      display: flex;
+      align-items: baseline;
+      gap: var(--space-sm);
+      padding: var(--space-xs) 0;
+      border-bottom: 1px solid var(--outline-variant);
+      font-size: 0.9375rem;
+    }
+    .board-item.is-used {
+      color: var(--on-surface-variant);
+    }
+    .board-sym {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+      background: var(--surface-container);
+      color: var(--on-surface);
+      font-weight: 800;
+      font-size: 0.8125rem;
+    }
+    .board-item.is-used .board-sym {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .board-used-tag {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-primary-container);
+      background: var(--primary-container);
+      padding: 0 4px;
+      margin-left: auto;
+      flex-shrink: 0;
+    }
+
+    /* Question Cards */
+    .question-list {
+      display: grid;
+      gap: var(--space-lg);
+    }
+    .q-card {
+      border-top: 1px solid var(--outline-variant);
+      border-bottom: 1px solid var(--outline-variant);
+      padding: var(--space-md) 0 var(--space-lg);
+      display: grid;
+      gap: var(--space-md);
+    }
+    .q-card[hidden] {
+      display: none;
+    }
+    .q-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .q-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 52px;
+      height: 28px;
+      padding: 0 var(--space-sm);
+      background: var(--primary);
+      color: var(--on-primary);
+      font-weight: 800;
+      font-size: 0.8125rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .q-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px var(--space-sm);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-size: var(--label-size);
+      font-weight: 700;
+    }
+    .q-status {
+      margin-left: auto;
+      font-size: var(--label-size);
+      font-weight: 700;
+      padding: 2px var(--space-sm);
+      border: 1px solid var(--outline-variant);
+      color: var(--on-surface-variant);
+      background: var(--background);
+    }
+    .q-status--correct {
+      background: var(--positive-container);
+      color: var(--on-positive-container);
+      border-color: var(--positive);
+    }
+    .q-status--wrong {
+      background: var(--background);
+      color: var(--error);
+      border-color: var(--error);
+    }
+
+    /* Prompt content */
+    .q-prompt {
+      display: grid;
+      gap: var(--space-sm);
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      color: var(--on-surface);
+    }
+    .q-dialogue-line {
+      display: grid;
+      grid-template-columns: 28px minmax(0, 1fr);
+      gap: var(--space-xs);
+      align-items: baseline;
+    }
+    .q-speaker {
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .q-sentence {
+      font-weight: 500;
+      word-break: break-word;
+    }
+    .seg {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+      text-decoration-color: var(--tertiary);
+      font-weight: 700;
+    }
+    .seg-lbl {
+      display: inline-block;
+      margin-left: 2px;
+      margin-right: 4px;
+      padding: 0 4px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      color: var(--on-surface);
+      vertical-align: middle;
+    }
+    .slash-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      margin: 0 4px;
+      padding: 1px 5px;
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-size: 0.8125rem;
+      font-weight: 800;
+    }
+    .ul-sound {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 3px;
+      font-weight: 800;
+    }
+    .blank-slot {
+      display: inline-block;
+      min-width: 78px;
+      padding: 0 var(--space-sm);
+      margin: 0 2px;
+      border-bottom: 2px solid var(--outline);
+      background: var(--surface-container-low);
+      text-align: center;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .blank-slot.is-correct {
+      background: var(--positive-container);
+      color: var(--on-positive-container);
+      border-bottom-color: var(--positive);
+    }
+    .blank-slot.is-wrong {
+      background: var(--error-container);
+      color: var(--on-error-container);
+      border-bottom-color: var(--error);
+    }
+
+    /* Hint control & panel */
+    .hint-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .hint-btn {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border: 1px solid var(--outline);
+      box-shadow: var(--button-ground-secondary);
+      border-radius: var(--rounded);
+      font-weight: 700;
+      font-size: 0.875rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .hint-btn:hover {
+      background: var(--surface-container);
+    }
+    .hint-btn:active {
+      transform: translateY(2px);
+      box-shadow: none;
+    }
+    .hint-btn[aria-expanded="true"] {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: var(--tertiary);
+    }
+    .hint-box {
+      border-left: var(--inset-rule);
+      background: var(--surface-container-low);
+      padding: var(--space-sm) var(--space-md);
+      font-size: 0.9375rem;
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .hint-box[hidden] { display: none; }
+    .hint-box-title {
+      font-weight: 800;
+      color: var(--tertiary);
+      font-size: 0.875rem;
+    }
+
+    /* Option buttons (touch-first 48px+ targets) */
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+    .options-grid--single {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .options-grid--chips {
+      grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
+    }
+    .opt-btn {
+      min-height: 48px;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--background);
+      color: var(--on-surface);
+      border: 2px solid var(--outline);
+      border-radius: var(--rounded);
+      box-shadow: var(--button-ground-secondary);
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      text-align: left;
+      transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+    }
+    .opt-btn:hover {
+      background: var(--surface-container-low);
+    }
+    .opt-btn:active {
+      transform: translateY(2px);
+      box-shadow: none;
+    }
+    .opt-btn--chip {
+      justify-content: center;
+      text-align: center;
+      font-weight: 800;
+    }
+    .opt-sym {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      flex-shrink: 0;
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      font-weight: 800;
+      font-size: 0.875rem;
+    }
+    .opt-text {
+      line-height: 1.35;
+      word-break: break-word;
+    }
+    .opt-used-badge {
+      margin-left: auto;
+      font-size: 0.7rem;
+      padding: 1px 4px;
+      background: var(--surface-container);
+      color: var(--on-surface-variant);
+      flex-shrink: 0;
+    }
+    .opt-btn.is-selected {
+      background: var(--primary-container);
+      border-color: var(--primary);
+      color: var(--on-primary-container);
+    }
+    .opt-btn.is-correct-choice {
+      background: var(--positive-container);
+      border-color: var(--positive);
+      color: var(--on-positive-container);
+      box-shadow: var(--button-ground-positive);
+    }
+    .opt-btn.is-correct-choice .opt-sym {
+      background: var(--positive);
+      color: var(--on-positive);
+      border-color: var(--positive);
+    }
+    .opt-btn.is-wrong-choice {
+      background: var(--error-container);
+      border-color: var(--error);
+      color: var(--on-error-container);
+    }
+    .opt-btn.is-wrong-choice .opt-sym {
+      background: var(--error);
+      color: var(--on-error);
+      border-color: var(--error);
+    }
+
+    /* Text input form for Section 2 */
+    .input-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: end;
+      gap: var(--space-sm);
+    }
+    .field-group {
+      display: grid;
+      gap: var(--space-xs);
+      flex: 1 1 220px;
+    }
+    .field-label {
+      font-weight: 700;
+      font-size: 0.875rem;
+      color: var(--on-surface);
+    }
+    .text-input {
+      width: 100%;
+      min-height: 46px;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--background);
+      color: var(--on-surface);
+      border: 2px solid var(--outline);
+      border-radius: var(--rounded);
+      font-size: 1rem;
+      font-weight: 700;
+    }
+    .text-input.has-error {
+      border-color: var(--error);
+    }
+    .field-error-msg {
+      color: var(--error);
+      font-size: 0.875rem;
+      font-weight: 700;
+      margin: 0;
+    }
+    .field-error-msg[hidden] { display: none; }
+
+    /* Immediate explanation panel */
+    .feedback-panel {
+      background: var(--background);
+      border: 1px solid var(--outline-variant);
+      border-left: var(--inset-rule);
+      padding: var(--space-md);
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .feedback-panel[hidden] { display: none; }
+    .feedback-panel--correct {
+      border-left: var(--inset-rule-positive);
+    }
+    .feedback-panel--wrong {
+      border-left: var(--inset-rule-error);
+    }
+    .feedback-verdict {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+      font-weight: 800;
+      font-size: 1.0625rem;
+    }
+    .feedback-verdict--correct {
+      color: var(--positive);
+    }
+    .feedback-verdict--wrong {
+      color: var(--error);
+    }
+    .feedback-warn-note {
+      background: var(--warning-container);
+      color: var(--on-warning-container);
+      border-left: var(--inset-rule-warning);
+      padding: var(--space-xs) var(--space-sm);
+      font-size: 0.875rem;
+      font-weight: 700;
+    }
+    .feedback-block {
+      display: grid;
+      gap: 2px;
+      font-size: 0.9375rem;
+    }
+    .feedback-block-label {
+      font-weight: 800;
+      font-size: 0.8125rem;
+      color: var(--primary);
+    }
+    .feedback-point {
+      background: var(--surface-container-low);
+      padding: var(--space-xs) var(--space-sm);
+      font-weight: 700;
+      color: var(--on-surface);
+      font-size: 0.875rem;
+    }
+
+    /* Empty state for review filter */
+    .empty-state {
+      border-left: var(--inset-rule);
+      background: var(--surface-container-low);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .empty-state[hidden] { display: none; }
+    .empty-state-title {
+      margin: 0;
+      font-weight: 800;
+      font-size: var(--subhead-size);
+    }
+    .empty-state-desc {
+      margin: 0;
+      color: var(--on-surface-variant);
+    }
+
+    /* Footer */
+    .doc-footer {
+      border-top: 1px solid var(--outline-variant);
+      padding-top: var(--space-md);
+      color: var(--on-surface-variant);
+      font-size: 0.8125rem;
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* Mobile breakpoint */
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-sm) var(--space-sm) var(--space-xl);
+        gap: var(--space-md);
+      }
+      .stats-row {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: var(--space-xs);
+      }
+      .stat-tile {
+        padding: var(--space-xs) var(--space-sm);
+      }
+      .stat-value {
+        font-size: 1.1875rem;
+      }
+      .options-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .options-grid--chips {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .filter-bar {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-xs);
+      }
+      .filter-btn {
+        justify-content: space-between;
+        padding: var(--space-xs) var(--space-sm);
+        font-size: 0.8125rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-grid">
+    <header class="doc-header">
+      <div class="index-header">
+        <span class="index-kicker">ENGLISH ENTRANCE EXAM DRILL</span>
+        <span class="index-meta">令和9年度 入試対策講座【英語】準拠</span>
+      </div>
+      <h1 class="page-title">英語 入試対策ドリル：音声・書き換え・前置詞・対話応答</h1>
+      <p class="page-lede">
+        入試対策講座の出題問題と「解き方のPoint」をもとにした39問の演習ガイドです。各問題の「解き方のヒント」を確認しながら、タップや入力で1問ずつ即時採点・解説チェックができます。
+      </p>
+    </header>
+
+    <section class="progress-panel" aria-label="学習の進捗と絞り込み">
+      <div class="stats-row">
+        <div class="stat-tile">
+          <span class="stat-label">解答済み</span>
+          <span class="stat-value" id="stat-answered">0 <span class="stat-sub">/ 39</span></span>
+        </div>
+        <div class="stat-tile">
+          <span class="stat-label">正解数</span>
+          <span class="stat-value stat-value--positive" id="stat-correct">0 <span class="stat-sub">問</span></span>
+        </div>
+        <div class="stat-tile">
+          <span class="stat-label">正答率</span>
+          <span class="stat-value" id="stat-rate">— <span class="stat-sub">%</span></span>
+        </div>
+      </div>
+
+      <div class="progress-track-wrap">
+        <div class="progress-track-label">
+          <span>全体の達成状況</span>
+          <span id="progress-summary-text">未解答 39問</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="39" aria-valuenow="0" id="progress-bar">
+          <div class="progress-fill-correct" id="bar-correct" style="width: 0%;"></div>
+          <div class="progress-fill-wrong" id="bar-wrong" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="大問の絞り込み">
+        <button type="button" class="filter-btn is-active" id="filter-all" onclick="setFilter('all')">
+          <span>すべて</span><span class="filter-count" id="cnt-all">39</span>
+        </button>
+        <button type="button" class="filter-btn" id="filter-s1" onclick="setFilter('s1')">
+          <span>大問(一) 音声</span><span class="filter-count" id="cnt-s1">11</span>
+        </button>
+        <button type="button" class="filter-btn" id="filter-s2" onclick="setFilter('s2')">
+          <span>大問(二) 書き換え</span><span class="filter-count" id="cnt-s2">4</span>
+        </button>
+        <button type="button" class="filter-btn" id="filter-s3" onclick="setFilter('s3')">
+          <span>大問(三) 前置詞</span><span class="filter-count" id="cnt-s3">19</span>
+        </button>
+        <button type="button" class="filter-btn" id="filter-s4" onclick="setFilter('s4')">
+          <span>大問(四) 対話</span><span class="filter-count" id="cnt-s4">5</span>
+        </button>
+        <button type="button" class="filter-btn" id="filter-wrong" onclick="setFilter('wrong')">
+          <span>要復習（不正解）</span><span class="filter-count" id="cnt-wrong">0</span>
+        </button>
+      </div>
+
+      <div class="toolbar-actions">
+        <p class="toolbar-status" id="save-status">解答状況は自動で保存されます。</p>
+        <button type="button" class="button button--secondary" id="reset-all-btn" onclick="resetAllAnswers(this)">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true">
+            <path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path>
+            <path d="M3 3v5h5"></path>
+          </svg>
+          <span>すべてリセット</span>
+        </button>
+      </div>
+    </section>
+
+    <div class="empty-state" id="wrong-empty-state" hidden>
+      <h2 class="empty-state-title">不正解の問題はありません</h2>
+      <p class="empty-state-desc">現在、間違えた問題（要復習）は0問です。すべての問題を表示して演習を続けましょう。</p>
+      <div>
+        <button type="button" class="button" onclick="setFilter('all')">すべての問題を表示する</button>
+      </div>
+    </div>
+
+    <!-- 大問(一) -->
+    <section class="exam-section" id="section-s1" aria-labelledby="heading-s1">
+      <div class="section-head">
+        <span class="step-badge" aria-hidden="true">一</span>
+        <div>
+          <h2 class="section-title" id="heading-s1">大問(一)：音声・強勢・発音・文の区切り</h2>
+          <p class="section-desc">1. 文強勢（4問）／ 2. 発音（4問）／ 3. 文の区切り（3問）</p>
+        </div>
+      </div>
+
+      <details class="point-details">
+        <summary class="point-summary">
+          <span class="point-summary-label">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+            <span>大問(一) 解き方のPointまとめを見る</span>
+          </span>
+          <span class="point-toggle-hint">タップで開閉</span>
+        </summary>
+        <div class="point-body">
+          <ul class="point-list">
+            <li><strong>文強勢：</strong>質問の答えの中心（<strong>新情報</strong>）や、前と比べられている語（<strong>対比</strong>：机の上→机の下など）を最も強く読む。</li>
+            <li><strong>発音① [oʊ]と[ɔː]：</strong>road の「オウ」と abroad・ball・cost の「オー」を区別する。</li>
+            <li><strong>発音② くらい[アー]と例外：</strong>earth, learn, first, bird, word, thirty, thirteen, world, Thursday は「くらい [ɜːr]」。<strong>heart</strong> だけ例外で「あかるい [ɑːr]」！</li>
+            <li><strong>発音③ chの3音：</strong>[tʃ]（child, church）／ [k]（school, stomach）／ [ʃ]（machine, chef）。</li>
+            <li><strong>発音④ thの2音：</strong>無声音[θ]（thought, fifth, 語尾の south）と、有声音[ð]（that, southern）。</li>
+            <li><strong>文の区切り：</strong>①<strong>副詞句（時や場所を表すかたまり）の前</strong>（前置詞の前）、②<strong>主語が長い場合は主語の後</strong>、③接続詞の前で区切る。</li>
+          </ul>
+        </div>
+      </details>
+
+      <h3 class="sub-group-title">1. 文強勢（最も強く読む部分をア〜エから1つ選ぶ）</h3>
+      <div class="question-list" id="list-s1-stress"></div>
+
+      <h3 class="sub-group-title">2. 発音（下線部の発音が他と異なるものを1つ選ぶ）</h3>
+      <div class="question-list" id="list-s1-pron"></div>
+
+      <h3 class="sub-group-title">3. 文の区切り（1か所区切るとすれば最も適当な位置を選ぶ）</h3>
+      <div class="question-list" id="list-s1-pause"></div>
+    </section>
+
+    <!-- 大問(二) -->
+    <section class="exam-section" id="section-s2" aria-labelledby="heading-s2">
+      <div class="section-head">
+        <span class="step-badge" aria-hidden="true">二</span>
+        <div>
+          <h2 class="section-title" id="heading-s2">大問(二)：二文を同じ意味にする問題</h2>
+          <p class="section-desc">AとBがほぼ同じ意味になるように、( ) に適当な1語を入力して英文を完成させよう。</p>
+        </div>
+      </div>
+
+      <details class="point-details">
+        <summary class="point-summary">
+          <span class="point-summary-label">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+            <span>大問(二) 解き方のPointまとめを見る</span>
+          </span>
+          <span class="point-toggle-hint">タップで開閉</span>
+        </summary>
+        <div class="point-body">
+          <div class="point-examples">
+            <div class="point-ex-row"><span class="point-ex-key">文を名詞1語に</span><span>「いつ生まれた（when S was born）」→「誕生日（birthday）」／「いくらか（how much 〜 is）」→「値段（price）」</span></div>
+            <div class="point-ex-row"><span class="point-ex-key">存在表現</span><span>「A has 〜」 ⇔ 「There is / are 〜 in A」</span></div>
+            <div class="point-ex-row"><span class="point-ex-key">後ろからの修飾</span><span>「関係代名詞で説明」 ⇔ 「to不定詞の形容詞的用法（to＋動詞の原形）で説明」</span></div>
+            <div class="point-ex-row"><span class="point-ex-key">関連重要文法</span><span>比較表現・to不定詞の構文（enough to 等）・現在完了・受動態も大文字／小文字まで正確に。</span></div>
+          </div>
+        </div>
+      </details>
+
+      <div class="question-list" id="list-s2"></div>
+    </section>
+
+    <!-- 大問(三) -->
+    <section class="exam-section" id="section-s3" aria-labelledby="heading-s3">
+      <div class="section-head">
+        <span class="step-badge" aria-hidden="true">三</span>
+        <div>
+          <h2 class="section-title" id="heading-s3">大問(三)：適語選択・前置詞トレーニング</h2>
+          <p class="section-desc">空所に最も適当な語を語群ボタンからタップして英文を完成させよう。</p>
+        </div>
+      </div>
+
+      <details class="point-details">
+        <summary class="point-summary">
+          <span class="point-summary-label">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+            <span>大問(三) 前置詞4分類と熟語のPointまとめを見る</span>
+          </span>
+          <span class="point-toggle-hint">タップで開閉</span>
+        </summary>
+        <div class="point-body">
+          <div class="point-examples">
+            <div class="point-ex-row"><span class="point-ex-key">①「時」の前置詞</span><span><strong>at</strong>（時刻：at six o'clock）／ <strong>on</strong>（曜日・日付：on Wednesdays, on Jan. 2nd）／ <strong>in</strong>（月・年・季節・午前午後：in 2006, in winter, in the morning）／ <strong>by</strong>（期限「〜までに」：by tomorrow）</span></div>
+            <div class="point-ex-row"><span class="point-ex-key">②「場所・方向」</span><span>in, on, at, near, by, under, between, among, for, to</span></div>
+            <div class="point-ex-row"><span class="point-ex-key">③「手段・道具・言語」</span><span><strong>by</strong>（交通手段：by bus）／ <strong>on</strong>（徒歩：on foot）／ <strong>with</strong>（道具・手足：with this pen）／ <strong>without</strong>（〜なしで：without a coat）／ <strong>in</strong>（言語：in English）</span></div>
+            <div class="point-ex-row"><span class="point-ex-key">④「熟語・連語」</span><span><strong>in front of</strong>（〜の前に）／ <strong>look for</strong>（〜を探す）／ <strong>listen to</strong>（〜を聞く）／ <strong>at once</strong>（すぐに）／ of course / for example / get to</span></div>
+          </div>
+        </div>
+      </details>
+
+      <h3 class="sub-group-title">Part A：入試本番形式（語群から1語ずつ選択・5問）</h3>
+      <div class="question-list" id="list-s3-exam"></div>
+
+      <h3 class="sub-group-title">Part B：「時」の前置詞ドリル（at / on / in / by・8問）</h3>
+      <div class="question-list" id="list-s3-time"></div>
+
+      <h3 class="sub-group-title">Part C：「手段・道具・言語」の前置詞ドリル（by / in / with / on / without・6問）</h3>
+      <div class="question-list" id="list-s3-means"></div>
+    </section>
+
+    <!-- 大問(四) -->
+    <section class="exam-section" id="section-s4" aria-labelledby="heading-s4">
+      <div class="section-head">
+        <span class="step-badge" aria-hidden="true">四</span>
+        <div>
+          <h2 class="section-title" id="heading-s4">大問(四)：対話文の質問応答</h2>
+          <p class="section-desc">1〜5の各文の答えとして最も適当なものをア〜カから1つずつ選ぼう（同じ記号は一度しか使えません）。</p>
+        </div>
+      </div>
+
+      <details class="point-details">
+        <summary class="point-summary">
+          <span class="point-summary-label">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+            <span>大問(四) 解き方のPointまとめを見る</span>
+          </span>
+          <span class="point-toggle-hint">タップで開閉</span>
+        </summary>
+        <div class="point-body">
+          <ul class="point-list">
+            <li><strong>問いの文の核を確認する：</strong>疑問詞（Which / Where など）で始まる疑問文か、Yes/Noや決まり文句（Would you like 〜? / Will you 〜?）で答える文か、現在完了（経験）かを見分ける。</li>
+            <li><strong>定番フレーズをセットで押さえる：</strong>「どうぞ」＝ Here you are.／「もうおなかいっぱいです」＝ No, thank you. I'm full.／「一度も〜ない」＝ Never.</li>
+            <li><strong>記号は一度だけ：</strong>確定したものから消去して、残りの選択肢とのつじつまを最後に必ず確認する。</li>
+          </ul>
+        </div>
+      </details>
+
+      <div class="choices-board" aria-label="大問四 選択肢一覧">
+        <p class="choices-board-title">共通選択肢（ア〜カ）— 使用状況がリアルタイムで表示されます</p>
+        <div class="choices-board-grid" id="s4-board-grid"></div>
+      </div>
+
+      <div class="question-list" id="list-s4"></div>
+    </section>
+
+    <footer class="doc-footer">
+      <div>出典：令和9年度入試対策講座【英語】配布資料・確認演習問題に基づくインタラクティブ学習教材</div>
+      <div>操作ヒント：各問題の「💡 解き方のヒントを見る」を開いて着眼点を確かめてから解答すると、入試本番の思考手順が定着します。</div>
+    </footer>
+  </div>
+
+  <api-shim></api-shim>
+  <script>
+    const S4_CHOICES = [
+      { sym: `ア`, text: `Never. But I'd love to go.` },
+      { sym: `イ`, text: `Here you are.` },
+      { sym: `ウ`, text: `Oh, we've already finished it.` },
+      { sym: `エ`, text: `Take the train on Track 3.` },
+      { sym: `オ`, text: `Let's get together at the gate of the library.` },
+      { sym: `カ`, text: `No, thank you. I'm full.` }
+    ];
+
+    const QUESTIONS = [
+      // --- 大問(一) 1. 文強勢 ---
+      {
+        id: `q1-1`,
+        section: `s1`,
+        container: `list-s1-stress`,
+        num: `1-(1)`,
+        tag: `文強勢`,
+        type: `choice`,
+        dialogue: [
+          { sp: `A:`, html: `What are you going to do this weekend?` },
+          { sp: `B:`, html: `I'm <span class="seg">going to</span><span class="seg-lbl">ア</span> <span class="seg">see a movie</span><span class="seg-lbl">イ</span> <span class="seg">with my friend</span><span class="seg-lbl">ウ</span> <span class="seg">on Saturday</span><span class="seg-lbl">エ</span>.` }
+        ],
+        options: [
+          { val: `ア`, label: `going to` },
+          { val: `イ`, label: `see a movie` },
+          { val: `ウ`, label: `with my friend` },
+          { val: `エ`, label: `on Saturday` }
+        ],
+        answer: `イ`,
+        hint: `Aの質問「What are you going to do this weekend?（今週末は何をする予定？）」に対する、直接の答え（新しい行動の内容）になっている部分を探そう。`,
+        translation: `A: 今週末は何をする予定ですか？ ／ B: 土曜日に友だちと映画を観に行く予定です。`,
+        explanation: `Aが尋ねているのは「何をする予定か（What ... do）」です。going to は質問文と同じ表現で、this weekend も既出の話題なので、新しい情報の中心である see a movie（イ）を最も強く読みます。`,
+        point: `疑問詞の質問に対する「答えの中心（新情報）」を強く読む！`
+      },
+      {
+        id: `q1-2`,
+        section: `s1`,
+        container: `list-s1-stress`,
+        num: `1-(2)`,
+        tag: `文強勢`,
+        type: `choice`,
+        dialogue: [
+          { sp: `A:`, html: `How was the weather in Matsuyama yesterday?` },
+          { sp: `B:`, html: `It was <span class="seg">really</span><span class="seg-lbl">ア</span> <span class="seg">rainy</span><span class="seg-lbl">イ</span> yesterday, but it is hot and <span class="seg">sunny</span><span class="seg-lbl">ウ</span> <span class="seg">today</span><span class="seg-lbl">エ</span>.` }
+        ],
+        options: [
+          { val: `ア`, label: `really` },
+          { val: `イ`, label: `rainy` },
+          { val: `ウ`, label: `sunny` },
+          { val: `エ`, label: `today` }
+        ],
+        answer: `イ`,
+        hint: `Aは「昨日の松山の天気はどうだった？（How was the weather ... yesterday?）」と聞いているよ。Bの返答の中で質問の核心に答えている語はどれかな？`,
+        translation: `A: 昨日の松山の天気はどうでしたか？ ／ B: 昨日はとても雨でしたが、今日は暑くて晴れです。`,
+        explanation: `Aの質問は「昨日の天気（How was the weather ... yesterday?）」です。したがって、質問への直接の答えにあたる「rainy（イ）」を最も強く読みます。後半の sunny today は付け足しの情報です。`,
+        point: `質問文が「いつの・何について」尋ねているかを先にチェックしよう！`
+      },
+      {
+        id: `q1-3`,
+        section: `s1`,
+        container: `list-s1-stress`,
+        num: `1-(3)`,
+        tag: `文強勢`,
+        type: `choice`,
+        dialogue: [
+          { sp: `A:`, html: `What do you want to be in the future?` },
+          { sp: `B:`, html: `I <span class="seg">like</span><span class="seg-lbl">ア</span> <span class="seg">traveling</span><span class="seg-lbl">イ</span> very much, so I <span class="seg">want to be</span><span class="seg-lbl">ウ</span> <span class="seg">a tour guide</span><span class="seg-lbl">エ</span>.` }
+        ],
+        options: [
+          { val: `ア`, label: `like` },
+          { val: `イ`, label: `traveling` },
+          { val: `ウ`, label: `want to be` },
+          { val: `エ`, label: `a tour guide` }
+        ],
+        answer: `エ`,
+        hint: `「旅行が好きだから（理由）」の後ろに続く、Aの質問「将来何になりたいか（What do you want to be）」の答えの本体に注目しよう。`,
+        translation: `A: 将来は何になりたいですか？ ／ B: 旅行がとても好きなので、ツアーガイドになりたいです。`,
+        explanation: `問いの答えの中心は「将来なりたいもの」である a tour guide（エ）です。want to be は質問文にすでに含まれている言葉なので、新しい情報となる職業名・名詞を強く読みます。`,
+        point: `問いの答えの中心（将来なりたいもの＝a tour guide）を最も強く読む！`
+      },
+      {
+        id: `q1-4`,
+        section: `s1`,
+        container: `list-s1-stress`,
+        num: `1-(4)`,
+        tag: `文強勢`,
+        type: `choice`,
+        dialogue: [
+          { sp: `A:`, html: `Did you find the box on the desk?` },
+          { sp: `B:`, html: `<span class="seg">No</span><span class="seg-lbl">ア</span>. I <span class="seg">found</span><span class="seg-lbl">イ</span> it <span class="seg">under</span><span class="seg-lbl">ウ</span> the <span class="seg">desk</span><span class="seg-lbl">エ</span>.` }
+        ],
+        options: [
+          { val: `ア`, label: `No` },
+          { val: `イ`, label: `found` },
+          { val: `ウ`, label: `under` },
+          { val: `エ`, label: `desk` }
+        ],
+        answer: `ウ`,
+        hint: `Aは「机の上（on the desk）で見つけた？」と尋ねたけれど、Bは「机の下（under the desk）で見つけた」と訂正しているよ。比べられている（対比されている）のはどの1語かな？`,
+        translation: `A: 机の上の箱は見つかりましたか？ ／ B: いいえ。机の下で見つけました。`,
+        explanation: `Aの「on the desk（机の上）」に対して、Bは「under the desk（机の下）」と場所を訂正しています。desk はすでに話に出ている語なので、on と対比される新情報「under（ウ）」を最も強く読みます。`,
+        point: `「机の上 → 机の下」のように対比・訂正されている語（under）を強調する！`
+      },
+
+      // --- 大問(一) 2. 発音 ---
+      {
+        id: `q1-5`,
+        section: `s1`,
+        container: `list-s1-pron`,
+        num: `2-(1)`,
+        tag: `発音`,
+        type: `choice`,
+        promptHtml: `下線部の発音が他と異なるものを1つ選びなさい。`,
+        options: [
+          { val: `ア`, html: `abr<span class="ul-sound">oa</span>d` },
+          { val: `イ`, html: `r<span class="ul-sound">oa</span>d` },
+          { val: `ウ`, html: `b<span class="ul-sound">a</span>ll` },
+          { val: `エ`, html: `c<span class="ul-sound">o</span>st` }
+        ],
+        answer: `イ`,
+        hint: `「[オウ]」と伸ばす音か、「[オー]」と口を開ける音かを声に出して比べてみよう。`,
+        translation: `ア: 海外へ ／ イ: 道路 ／ ウ: ボール ／ エ: 費用・〜がかかる`,
+        explanation: `road（イ）の oa は [oʊ]（オウ）と二重母音で発音します。一方、abroad・ball・cost はすべて [ɔː]（オー）の音で発音します（[オウ]と[オー]は大違い）。`,
+        point: `road / boat / coat などの oa は [oʊ]（オウ）、all / broad / cost は [ɔː]（オー）！`
+      },
+      {
+        id: `q1-6`,
+        section: `s1`,
+        container: `list-s1-pron`,
+        num: `2-(2)`,
+        tag: `発音`,
+        type: `choice`,
+        promptHtml: `下線部の発音が他と異なるものを1つ選びなさい。`,
+        options: [
+          { val: `ア`, html: `f<span class="ul-sound">ir</span>st` },
+          { val: `イ`, html: `<span class="ul-sound">ear</span>th` },
+          { val: `ウ`, html: `h<span class="ul-sound">ear</span>t` },
+          { val: `エ`, html: `g<span class="ul-sound">ir</span>l` }
+        ],
+        answer: `ウ`,
+        hint: `「くらい [アー]」のグループ（earth, first, word, girl など）の中に、1つだけ「あかるい [アー]」になる重要な例外語があるよ！`,
+        translation: `ア: 最初の ／ イ: 地球 ／ ウ: 心・心臓 ／ エ: 少女`,
+        explanation: `first・earth・girl は口をあまり開けずに発音する「くらい [アー]（[ɜːr]）」の音です。heart（ウ）だけは同じ ear を含んでいても「あかるい [アー]（[ɑːr]：ハート）」になる定番の例外です。`,
+        point: `「くらい [アー]」（earth, learn, first, bird, word, thirty, world, Thursday）と例外の heart を必ず区別！`
+      },
+      {
+        id: `q1-7`,
+        section: `s1`,
+        container: `list-s1-pron`,
+        num: `2-(3)`,
+        tag: `発音`,
+        type: `choice`,
+        promptHtml: `下線部の発音が他と異なるものを1つ選びなさい。`,
+        options: [
+          { val: `ア`, html: `ma<span class="ul-sound">ch</span>ine` },
+          { val: `イ`, html: `kit<span class="ul-sound">ch</span>en` },
+          { val: `ウ`, html: `<span class="ul-sound">ch</span>eese` },
+          { val: `エ`, html: `<span class="ul-sound">ch</span>erry` }
+        ],
+        answer: `ア`,
+        hint: `ch には [tʃ]（チ）・[k]（ク）・[ʃ]（シュ）の3つの音があるよ。1つだけ「シュ」と読む単語はどれかな？`,
+        translation: `ア: 機械 ／ イ: 台所 ／ ウ: チーズ ／ エ: さくらんぼ`,
+        explanation: `kitchen・cheese・cherry の ch は [tʃ]（チ）と発音します。一方、machine（ア）は「マシーン」のように [ʃ]（シュ）と発音します。`,
+        point: `ch の3種類：①[tʃ] child, church ／ ②[k] school, stomach ／ ③[ʃ] machine, chef`
+      },
+      {
+        id: `q1-8`,
+        section: `s1`,
+        container: `list-s1-pron`,
+        num: `2-(4)`,
+        tag: `発音`,
+        type: `choice`,
+        promptHtml: `下線部の発音が他と異なるものを1つ選びなさい。`,
+        options: [
+          { val: `ア`, html: `<span class="ul-sound">th</span>ought` },
+          { val: `イ`, html: `<span class="ul-sound">th</span>ing` },
+          { val: `ウ`, html: `fif<span class="ul-sound">th</span>` },
+          { val: `エ`, html: `<span class="ul-sound">th</span>at` }
+        ],
+        answer: `エ`,
+        hint: `のどが震えない「無声音 [θ]」か、のどが震える「有声音 [ð]」かを見分けよう。指示語（あれ・これ・その）の th はどう発音する？`,
+        translation: `ア: 考えた（thinkの過去形） ／ イ: もの・こと ／ ウ: 5番目の ／ エ: あれ・その`,
+        explanation: `thought・thing・fifth（語尾の th は無声音）はすべて息だけで出す無声音 [θ] です。that（エ）は this / they / there / the などと同じ有声音 [ð] で発音します。`,
+        point: `指示語・代名詞の th（that, this, they, the）は有声音 [ð]、数字や語尾の th（fifth, south）は無声音 [θ]！`
+      },
+
+      // --- 大問(一) 3. 文の区切り ---
+      {
+        id: `q1-9`,
+        section: `s1`,
+        container: `list-s1-pause`,
+        num: `3-(1)`,
+        tag: `文の区切り`,
+        type: `choice`,
+        promptHtml: `1か所区切るとすれば最も適当な位置を選びなさい。<br><span class="q-sentence">Do you <span class="slash-mark">／ア</span> send <span class="slash-mark">／イ</span> your friends <span class="slash-mark">／ウ</span> e-mails <span class="slash-mark">／エ</span> every day?</span>`,
+        options: [
+          { val: `ア`, label: `Do you ／ send ...` },
+          { val: `イ`, label: `... send ／ your friends ...` },
+          { val: `ウ`, label: `... your friends ／ e-mails ...` },
+          { val: `エ`, label: `... e-mails ／ every day?` }
+        ],
+        answer: `エ`,
+        hint: `「誰に（your friends）・何を（e-mails）・送る（send）」のかたまりは途中で切らないよ。「時を表す副詞句」の直前を探してみよう！`,
+        translation: `あなたは毎日、友だちにEメールを送りますか？`,
+        explanation: `「Do you send your friends e-mails（友だちにメールを送りますか）」までが動詞と目的語のひとつの意味のかたまりです。後ろの every day が「時を表す副詞句」なので、その直前の「エ」で区切るのが最も自然です。`,
+        point: `時や場所を表す副詞句（every day, on Sunday 等）の前で区切る！`
+      },
+      {
+        id: `q1-10`,
+        section: `s1`,
+        container: `list-s1-pause`,
+        num: `3-(2)`,
+        tag: `文の区切り`,
+        type: `choice`,
+        promptHtml: `1か所区切るとすれば最も適当な位置を選びなさい。<br><span class="q-sentence">They have <span class="slash-mark">／ア</span> a lot of books <span class="slash-mark">／イ</span> about <span class="slash-mark">／ウ</span> wild animals <span class="slash-mark">／エ</span> in their library.</span>`,
+        options: [
+          { val: `ア`, label: `They have ／ a lot of ...` },
+          { val: `イ`, label: `... books ／ about ...` },
+          { val: `ウ`, label: `... about ／ wild animals ...` },
+          { val: `エ`, label: `... wild animals ／ in their library.` }
+        ],
+        answer: `エ`,
+        hint: `「a lot of books about wild animals（野生動物についてのたくさんの本）」はひとつのまとまり。いちばん最後の「場所を表すかたまり（前置詞＋場所）」の直前はどこかな？`,
+        translation: `彼らの図書館には、野生動物についての本がたくさんあります。`,
+        explanation: `「野生動物についてのたくさんの本（a lot of books about wild animals）」までが目的語のかたまりで、文末の「in their library（彼らの図書館に）」が場所を表す副詞句（前置詞のかたまり）です。したがって「エ」で区切るのが最も自然です。（ウのように前置詞 about とその後ろの名詞を引き離す区切り方はしません）`,
+        point: `前置詞の前でも、文末の「場所を表す副詞句（in their library）」の前で区切ろう！`
+      },
+      {
+        id: `q1-11`,
+        section: `s1`,
+        container: `list-s1-pause`,
+        num: `3-(3)`,
+        tag: `文の区切り`,
+        type: `choice`,
+        promptHtml: `1か所区切るとすれば最も適当な位置を選びなさい。<br><span class="q-sentence">The girl <span class="slash-mark">／ア</span> who is standing <span class="slash-mark">／イ</span> over there <span class="slash-mark">／ウ</span> is <span class="slash-mark">／エ</span> my sister.</span>`,
+        options: [
+          { val: `ア`, label: `The girl ／ who is ...` },
+          { val: `イ`, label: `... standing ／ over there ...` },
+          { val: `ウ`, label: `... over there ／ is ...` },
+          { val: `エ`, label: `... is ／ my sister.` }
+        ],
+        answer: `ウ`,
+        hint: `「あそこに立っているその少女は（The girl who is standing over there）」全体が長い主語になっているよ。主語が長い文は、主語の終わりの後（＝動詞の前）で区切ろう！`,
+        translation: `あそこに立っている少女は、私の姉（妹）です。`,
+        explanation: `関係代名詞 who 以下が The girl を後ろから説明しているため、「The girl who is standing over there」全体が1つの長い主語です。主語が長い場合は「主語の後（動詞 is の前）」である「ウ」で区切ると意味がとりやすくなります。`,
+        point: `主語が長い場合（関係代名詞・分詞などで飾られているとき）は、主語の後で区切る！`
+      },
+
+      // --- 大問(二) 二文書き換え ---
+      {
+        id: `q2-1`,
+        section: `s2`,
+        container: `list-s2`,
+        num: `2-(1)`,
+        tag: `間接疑問文 ⇔ 名詞`,
+        type: `input`,
+        pairA: `Do you know when Yumi was born?`,
+        pairBPrefix: `Do you know Yumi's `,
+        pairBSuffix: `.`,
+        answer: `birthday`,
+        caseSensitive: false,
+        hint: `「when Yumi was born（ユミがいつ生まれたか）」を「Yumi's（ユミの〜）」に続く1語の名詞で言い換えてみよう！`,
+        translation: `A: ユミがいつ生まれたか知っていますか？ ／ B: ユミの誕生日を知っていますか？`,
+        explanation: `「when ＋ 人 ＋ was born（いつ生まれたか）」という文の内容を、名詞1語「birthday（誕生日）」に言い換える問題です。Yumi's の後ろなので、名詞の birthday が入ります。`,
+        point: `「when S was born（いつ生まれたか）」＝「S's birthday（Sの誕生日）」`
+      },
+      {
+        id: `q2-2`,
+        section: `s2`,
+        container: `list-s2`,
+        num: `2-(2)`,
+        tag: `間接疑問文 ⇔ 名詞`,
+        type: `input`,
+        pairA: `Please tell me how much this bag is.`,
+        pairBPrefix: `Please tell me the `,
+        pairBSuffix: ` of this bag.`,
+        answer: `price`,
+        caseSensitive: false,
+        hint: `「how much this bag is（このかばんがいくらか）」を「the (   ) of this bag（このかばんの〜）」で表すよ。「価格・値段」を表す英単語は何かな？`,
+        translation: `A: このかばんがいくらか教えてください。 ／ B: このかばんの値段を教えてください。`,
+        explanation: `「how much A is（Aはいくらか）」を「the price of A（Aの値段）」という名詞表現で言い換えます。the と of の間には名詞が入ることからも price（価格）を導けます。`,
+        point: `「how much A is（はいくら）」＝「the price of A（の値段）」`
+      },
+      {
+        id: `q2-3`,
+        section: `s2`,
+        container: `list-s2`,
+        num: `2-(3)`,
+        tag: `have ⇔ 存在表現`,
+        type: `input`,
+        pairA: `A week has seven days.`,
+        pairBPrefix: ``,
+        pairBSuffix: ` are seven days in a week.`,
+        answer: `There`,
+        caseSensitive: true,
+        hint: `「〜には…がある」を表す定番の構文に書き換えるよ。後ろに「are seven days」が続いている点と、文頭なので最初の一文字に注意しよう！`,
+        translation: `A: 1週間には7日あります。 ／ B: 1週間には7日あります。`,
+        explanation: `「A has B（AにはBがある）」を「There is / are B in A」に書き換える問題です。文頭なので必ず大文字の「There」を書きます（seven days が複数なので後ろは are になっています）。`,
+        point: `「have 〜 ⇔ There is / are 〜」の書き換えと、文頭の大文字に注意！`
+      },
+      {
+        id: `q2-4`,
+        section: `s2`,
+        container: `list-s2`,
+        num: `2-(4)`,
+        tag: `関係代名詞 ⇔ 不定詞`,
+        type: `input`,
+        pairA: `I have a lot of homework which I have to do today.`,
+        pairBPrefix: `I have a lot of homework `,
+        pairBSuffix: ` do today.`,
+        answer: `to`,
+        caseSensitive: false,
+        hint: `関係代名詞節「which I have to do（私がしなければならない）」を、後ろの「do」とセットで「すべき」という意味を作る1語で言い換えよう！`,
+        translation: `A: 私は今日しなければならない宿題がたくさんあります。 ／ B: 私は今日すべき宿題がたくさんあります。`,
+        explanation: `関係代名詞で前の名詞を説明していた「homework which I have to do」を、to不定詞の形容詞的用法「homework to do（すべき宿題）」に言い換えます。空所には to が入ります。`,
+        point: `「名詞 ＋ 関係代名詞 ＋ S have to V」⇔「名詞 ＋ to V（形容詞的用法）」`
+      },
+
+      // --- 大問(三) Part A: 入試本番形式（5問） ---
+      {
+        id: `q3-1`,
+        section: `s3`,
+        container: `list-s3-exam`,
+        num: `3-A(1)`,
+        tag: `時の表現`,
+        type: `wordbank`,
+        prefix: `I get up `,
+        suffix: ` six o'clock in the morning every day.`,
+        choices: [`on`, `in`, `at`, `by`, `with`, `to`],
+        answer: `at`,
+        hint: `「6時ちょうど（six o'clock）」のようにピンポイントの「時刻」を表す前置詞はどれかな？`,
+        translation: `私は毎朝6時に起きます。`,
+        explanation: `時刻の一点（six o'clock など）の前には「at」を使います。点（at）＜ 線・日（on）＜ 広い空間・月年（in）のイメージで整理しましょう。`,
+        point: `時刻（何時）には at を使う！（at six o'clock）`
+      },
+      {
+        id: `q3-2`,
+        section: `s3`,
+        container: `list-s3-exam`,
+        num: `3-A(2)`,
+        tag: `時の表現`,
+        type: `wordbank`,
+        prefix: `We'll have our school festival `,
+        suffix: ` September 12th.`,
+        choices: [`on`, `in`, `at`, `by`, `with`, `to`],
+        answer: `on`,
+        hint: `September だけで終わっていたら月だけれど、後ろに「12th（12日）」がついているよ！「特定の日付・曜日」には何を使う？`,
+        translation: `私たちは9月12日に学校祭を行います。`,
+        explanation: `月だけ（in September）なら in ですが、「September 12th（9月12日）」のように特定の日付を表すときは「on」を使います。`,
+        point: `月だけなら in、日付や曜日がついたら on！（on September 12th）`
+      },
+      {
+        id: `q3-3`,
+        section: `s3`,
+        container: `list-s3-exam`,
+        num: `3-A(3)`,
+        tag: `熟語表現`,
+        type: `wordbank`,
+        prefix: `Let's meet `,
+        suffix: ` front of the department store tomorrow.`,
+        choices: [`on`, `in`, `at`, `by`, `with`, `to`],
+        answer: `in`,
+        hint: `後ろの「front of 〜」とつながって「〜の前で」という意味の熟語を作る前置詞を選ぼう！`,
+        translation: `明日、デパートの前で会いましょう。`,
+        explanation: `「in front of 〜」で「〜の前で」という重要熟語になります。look for（〜を探す）、listen to（〜を聞く）、at once（すぐに）とあわせて熟語として丸ごと覚えておきましょう。`,
+        point: `熟語を作る前置詞：in front of 〜（〜の前に）`
+      },
+      {
+        id: `q3-4`,
+        section: `s3`,
+        container: `list-s3-exam`,
+        num: `3-A(4)`,
+        tag: `手段・交通`,
+        type: `wordbank`,
+        prefix: `She usually comes to school `,
+        suffix: ` bike, but she walked to school this morning.`,
+        choices: [`on`, `in`, `at`, `by`, `with`, `to`],
+        answer: `by`,
+        hint: `「自転車で（交通手段）」を表す前置詞はどれかな？後ろに a/the がつかず bike だけになっているのもヒント！`,
+        translation: `彼女はふだん自転車で通学しますが、今朝は歩いて学校へ行きました。`,
+        explanation: `「by ＋ 乗り物（無冠詞）」で「〜（交通手段）で」を表します（by bike, by bus, by train）。`,
+        point: `手段を表す by（by bike / by bus / by train）※冠詞 a, the をつけない！`
+      },
+      {
+        id: `q3-5`,
+        section: `s3`,
+        container: `list-s3-exam`,
+        num: `3-A(5)`,
+        tag: `道具・体の部位`,
+        type: `wordbank`,
+        prefix: `My friend from India sometimes eats curry and rice `,
+        suffix: ` her fingers.`,
+        choices: [`on`, `in`, `at`, `by`, `with`, `to`],
+        answer: `with`,
+        hint: `「指を使って（＝道具・手足を使って）」食べる、という表現だよ。具体的な道具や体の部分を使うときの前置詞は？`,
+        translation: `インド出身の私の友だちは、時々手で（指を使って）カレーライスを食べます。`,
+        explanation: `具体的な道具や体の部分（pen, chopsticks, fingers など）を「使って」というときは「with」を使います。`,
+        point: `道具・体の部分を使って → with（with her fingers / with this pen）`
+      },
+
+      // --- 大問(三) Part B: 「時」の前置詞ドリル（8問） ---
+      {
+        id: `q3-6`,
+        section: `s3`,
+        container: `list-s3-time`,
+        num: `3-B(1)`,
+        tag: `時の前置詞`,
+        type: `wordbank`,
+        prefix: `I visited Nara `,
+        suffix: ` 2006.`,
+        choices: [`at`, `on`, `in`, `by`],
+        answer: `in`,
+        hint: `「2006年」という「年（広い期間）」を表すときの前置詞はどれかな？`,
+        translation: `私は2006年に奈良を訪れました。`,
+        explanation: `「年・月・季節」のように広い時間の枠を表すときは「in」を使います。`,
+        point: `年・月・季節（広い期間）＝ in（in 2006）`
+      },
+      {
+        id: `q3-7`,
+        section: `s3`,
+        container: `list-s3-time`,
+        num: `3-B(2)`,
+        tag: `時の前置詞`,
+        type: `wordbank`,
+        prefix: `We practice soccer `,
+        suffix: ` Wednesdays.`,
+        choices: [`at`, `on`, `in`, `by`],
+        answer: `on`,
+        hint: `「水曜日に（曜日）」を表すときの前置詞は？`,
+        translation: `私たちは毎週水曜日にサッカーの練習をします。`,
+        explanation: `曜日（Wednesdays＝毎週水曜日）や特定の日付の前には「on」を使います。`,
+        point: `曜日・日付 ＝ on（on Wednesdays）`
+      },
+      {
+        id: `q3-8`,
+        section: `s3`,
+        container: `list-s3-time`,
+        num: `3-B(3)`,
+        tag: `時の前置詞`,
+        type: `wordbank`,
+        prefix: `Ben gets up `,
+        suffix: ` six every morning.`,
+        choices: [`at`, `on`, `in`, `by`],
+        answer: `at`,
+        hint: `「six（6時）」という「時刻」の点には何を使うかな？`,
+        translation: `ベンは毎朝6時に起きます。`,
+        explanation: `時刻（six = six o'clock）の前には「at」を使います。`,
+        point: `時刻の一点 ＝ at（at six）`
+      },
+      {
+        id: `q3-9`,
+        section: `s3`,
+        container: `list-s3-time`,
+        num: `3-B(4)`,
+        tag: `時の前置詞`,
+        type: `wordbank`,
+        prefix: `I was born `,
+        suffix: ` January 2nd.`,
+        choices: [`at`, `on`, `in`, `by`],
+        answer: `on`,
+        hint: `「1月2日」という「日付」を表すときは、月だけのときと違って何を使うかな？`,
+        translation: `私は1月2日に生まれました。`,
+        explanation: `「January 2nd」のように「日」まで決まっている特定の日付の前には「on」を使います。`,
+        point: `月＋日（特定の日付）＝ on（on January 2nd）`
+      },
+      {
+        id: `q3-10`,
+        section: `s3`,
+        container: `list-s3-time`,
+        num: `3-B(5)`,
+        tag: `時の前置詞`,
+        type: `wordbank`,
+        prefix: `We studied English early `,
+        suffix: ` the morning.`,
+        choices: [`at`, `on`, `in`, `by`],
+        answer: `in`,
+        hint: `「朝に（午前中に）」を表す定番のまとまり「(   ) the morning」を思い出そう！`,
+        translation: `私たちは朝早くに英語を勉強しました。`,
+        explanation: `午前中・午後・夕方といった一日の時間帯を表すときは「in the morning / in the afternoon / in the evening」と「in」を使います。（※正午 at noon・夜 at night は at）`,
+        point: `in the morning / afternoon / evening はセットで覚えよう！`
+      },
+      {
+        id: `q3-11`,
+        section: `s3`,
+        container: `list-s3-time`,
+        num: `3-B(6)`,
+        tag: `時の前置詞`,
+        type: `wordbank`,
+        prefix: `We have much snow `,
+        suffix: ` winter.`,
+        choices: [`at`, `on`, `in`, `by`],
+        answer: `in`,
+        hint: `「冬に（季節）」を表すときの前置詞は？`,
+        translation: `冬にはたくさん雪が降ります。`,
+        explanation: `季節（spring, summer, fall, winter）を表すときは「in」を使います。`,
+        point: `季節 ＝ in（in winter）`
+      },
+      {
+        id: `q3-12`,
+        section: `s3`,
+        container: `list-s3-time`,
+        num: `3-B(7)`,
+        tag: `時の前置詞`,
+        type: `wordbank`,
+        prefix: `There are thirty days `,
+        suffix: ` November.`,
+        choices: [`at`, `on`, `in`, `by`],
+        answer: `in`,
+        hint: `今回は日付がつかず「November（11月）」だけだよ！「月」だけを表すときはどれかな？`,
+        translation: `11月は30日あります。`,
+        explanation: `日付がつかない「月」だけのときは「in」を使います（in November）。`,
+        point: `月だけ ＝ in（in November）※日付がついたら on！`
+      },
+      {
+        id: `q3-13`,
+        section: `s3`,
+        container: `list-s3-time`,
+        num: `3-B(8)`,
+        tag: `期限の表現`,
+        type: `wordbank`,
+        prefix: `Please finish your homework `,
+        suffix: ` tomorrow.`,
+        choices: [`at`, `on`, `in`, `by`],
+        answer: `by`,
+        hint: `「明日までに（期限）」宿題を終えなさい、と言っているよ。「〜までに（期限）」を表す前置詞は？`,
+        translation: `明日までに宿題を終えてください。`,
+        explanation: `動作が完了する期限「〜までに」を表すときは「by」を使います（by tomorrow）。「ずっと〜まで」という継続（until）との違いもよく狙われます。`,
+        point: `期限「〜までに」＝ by（by tomorrow）`
+      },
+
+      // --- 大問(三) Part C: 「手段・道具・言語」の前置詞ドリル（6問） ---
+      {
+        id: `q3-14`,
+        section: `s3`,
+        container: `list-s3-means`,
+        num: `3-C(1)`,
+        tag: `手段・交通`,
+        type: `wordbank`,
+        prefix: `I came to school `,
+        suffix: ` bus.`,
+        choices: [`by`, `in`, `with`, `on`, `without`],
+        answer: `by`,
+        hint: `「バスで（交通手段）」学校に来た、を表す前置詞は？`,
+        translation: `私はバスで学校へ来ました。`,
+        explanation: `交通手段を表すときは「by ＋ 乗り物（無冠詞）」で「by bus」とします。`,
+        point: `乗り物・交通手段 ＝ by（by bus）`
+      },
+      {
+        id: `q3-15`,
+        section: `s3`,
+        container: `list-s3-means`,
+        num: `3-C(2)`,
+        tag: `手段・例外`,
+        type: `wordbank`,
+        prefix: `I came to school `,
+        suffix: ` foot.`,
+        choices: [`by`, `in`, `with`, `on`, `without`],
+        answer: `on`,
+        hint: `注意！「徒歩で」のときだけは交通手段の「by」ではなく、足の上に体重を乗せるイメージの別の前置詞を使うよ！`,
+        translation: `私は徒歩で学校へ来ました。`,
+        explanation: `バスや電車は by ですが、「徒歩で」だけは例外で「on foot」と言います。入試で非常に引っかかりやすい定番ポイントです。`,
+        point: `重要例外！「徒歩で」だけは by ではなく on foot！`
+      },
+      {
+        id: `q3-16`,
+        section: `s3`,
+        container: `list-s3-means`,
+        num: `3-C(3)`,
+        tag: `道具の表現`,
+        type: `wordbank`,
+        prefix: `You must write `,
+        suffix: ` this pen.`,
+        choices: [`by`, `in`, `with`, `on`, `without`],
+        answer: `with`,
+        hint: `「this pen（このペン）」という具体的な道具を使って書くときは何を使う？`,
+        translation: `あなたはこのペンを使って書かなければなりません。`,
+        explanation: `ペンやはし、手などの具体的な道具を使うときは「with」を使います（with this pen）。`,
+        point: `道具を使って ＝ with（with this pen）`
+      },
+      {
+        id: `q3-17`,
+        section: `s3`,
+        container: `list-s3-means`,
+        num: `3-C(4)`,
+        tag: `〜なしで`,
+        type: `wordbank`,
+        prefix: `We cannot live `,
+        suffix: ` air and water.`,
+        choices: [`by`, `in`, `with`, `on`, `without`],
+        answer: `without`,
+        hint: `空気と水（air and water）「なしでは」生きられない（cannot live）、という文脈に合う前置詞を選ぼう！`,
+        translation: `私たちは空気と水なしでは生きられません。`,
+        explanation: `「〜なしで・〜を持たずに」を意味する「without」を使います（with の反対の意味）。`,
+        point: `「〜なしで」＝ without（without air and water）`
+      },
+      {
+        id: `q3-18`,
+        section: `s3`,
+        container: `list-s3-means`,
+        num: `3-C(5)`,
+        tag: `言語・表現`,
+        type: `wordbank`,
+        prefix: `Please write your name `,
+        suffix: ` English.`,
+        choices: [`by`, `in`, `with`, `on`, `without`],
+        answer: `in`,
+        hint: `「英語で（言語を使って）」名前を書いてください、というときの言語を表す前置詞は？`,
+        translation: `あなたの名前を英語で書いてください。`,
+        explanation: `言語・材料・方法（in English / in Japanese / in ink など）を表すときは「in」を使います。`,
+        point: `言語を表す前置詞 ＝ in（in English / in Japanese）`
+      },
+      {
+        id: `q3-19`,
+        section: `s3`,
+        container: `list-s3-means`,
+        num: `3-C(6)`,
+        tag: `状態・〜なしで`,
+        type: `wordbank`,
+        prefix: `"It's cold `,
+        suffix: ` a coat. You should wear your coat."`,
+        choices: [`by`, `in`, `with`, `on`, `without`],
+        answer: `without`,
+        hint: `後ろの文が「コートを着たほうがいいよ（You should wear your coat.）」と言っているよ。ということは、コートを「着ていないと（〜なしだと）」寒いんだね！`,
+        translation: `「コートなしでは寒いですよ。コートを着たほうがいいですよ。」`,
+        explanation: `「コートを着ない状態では（＝コートなしでは）寒い」という意味になるため、「without」が正解です。`,
+        point: `前後の文脈から「〜なしでは」＝ without を見抜こう！`
+      },
+
+      // --- 大問(四) 対話文の質問応答（5問） ---
+      {
+        id: `q4-1`,
+        section: `s4`,
+        container: `list-s4`,
+        num: `4-(1)`,
+        tag: `すすめへの応答`,
+        type: `s4`,
+        promptHtml: `<span class="q-sentence">Would you like some more cake?</span>`,
+        answer: `カ`,
+        hint: `「Would you like 〜?（〜はいかがですか）」というすすめに対する、丁寧な断り方（または受け方）を探そう！`,
+        translation: `質問：ケーキをもう少しおかわりはいかがですか？ ／ 答え：いいえ、結構です。もうおなかいっぱいです。`,
+        explanation: `「Would you like some more cake?（ケーキをもう少しどうですか）」に対して、「No, thank you. I'm full.（いいえ、結構です。おなかいっぱいです）」（カ）が自然です。`,
+        point: `Would you like 〜? の断り方 ＝ No, thank you. (I'm full.)`
+      },
+      {
+        id: `q4-2`,
+        section: `s4`,
+        container: `list-s4`,
+        num: `4-(2)`,
+        tag: `依頼への応答`,
+        type: `s4`,
+        promptHtml: `<span class="q-sentence">Will you pass me the salt?</span>`,
+        answer: `イ`,
+        hint: `「Will you pass me 〜?（〜を取っていただけますか）」というお願いに対して、物を手渡すときの決まり文句を選ぼう！`,
+        translation: `質問：塩を取っていただけますか？ ／ 答え：はい、どうぞ。`,
+        explanation: `「塩を取ってください（Will you pass me the salt?）」に対する自然な返答は、手渡すときの定番表現「Here you are.（はい、どうぞ）」（イ）です。`,
+        point: `物を渡すときの決まり文句 ＝ Here you are.`
+      },
+      {
+        id: `q4-3`,
+        section: `s4`,
+        container: `list-s4`,
+        num: `4-(3)`,
+        tag: `現在完了・経験`,
+        type: `s4`,
+        promptHtml: `<span class="q-sentence">I've been to Okinawa many times. Have you been there?</span>`,
+        answer: `ア`,
+        hint: `「行ったことがありますか（Have you been there?）」という経験を問う質問に対する返答を探そう！「一度もないけれど…」を表す語があるよ。`,
+        translation: `発話：私は沖縄に何度も行ったことがあります。あなたは行ったことがありますか？ ／ 答え：一度もありません。でも行ってみたいです。`,
+        explanation: `現在完了の経験「Have you been there?」に対して、「Never. But I'd love to go.（一度もありません。でもぜひ行ってみたいです）」（ア）がぴったり合います。`,
+        point: `Have you ever been to 〜? の否定応答 ＝ Never.（一度もない）`
+      },
+      {
+        id: `q4-4`,
+        section: `s4`,
+        container: `list-s4`,
+        num: `4-(4)`,
+        tag: `疑問詞・道案内`,
+        type: `s4`,
+        promptHtml: `<span class="q-sentence">Could you tell me which train goes to Matsuyama Station?</span>`,
+        answer: `エ`,
+        hint: `「which train goes to Matsuyama Station（どの電車が松山駅に行くか）」を尋ねているよ！電車の乗り場・ホームを教える文はどれかな？`,
+        translation: `質問：どの電車が松山駅に行くか教えていただけますか？ ／ 答え：3番線の電車に乗ってください。`,
+        explanation: `「どの電車（which train）が松山駅へ行くか」に対する答えは、「Take the train on Track 3.（3番線の電車に乗ってください）」（エ）です。`,
+        point: `which train（どの電車）→ Take the train on Track 3（乗り方の指示）`
+      },
+      {
+        id: `q4-5`,
+        section: `s4`,
+        container: `list-s4`,
+        num: `4-(5)`,
+        tag: `疑問詞・待ち合わせ`,
+        type: `s4`,
+        promptHtml: `<span class="q-sentence">Where shall we meet after school?</span>`,
+        answer: `オ`,
+        hint: `最初の疑問詞「Where（どこで）」と「shall we（〜しましょうか）」に注目！「場所」を提案している答えを選ぼう。`,
+        translation: `質問：放課後、どこで会いましょうか？ ／ 答え：図書館の門のところに集まりましょう。`,
+        explanation: `「Where shall we meet ...?（どこで会いましょうか）」に対して、「Let's get together at the gate of the library.（図書館の門に集まりましょう）」（オ）で場所を提案しています。`,
+        point: `Where shall we 〜?（どこで〜しようか）→ Let's ... at [場所]`
+      }
+    ];
+
+    const state = {
+      answers: {},    // { [qId]: { value: string, isCorrect: boolean, warnCase?: boolean } }
+      hintsOpen: {},  // { [qId]: boolean }
+      activeFilter: `all`
+    };
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, `&amp;`)
+        .replace(/</g, `&lt;`)
+        .replace(/>/g, `&gt;`)
+        .replace(/"/g, `&quot;`)
+        .replace(/'/g, `&#39;`);
+    }
+
+    function getQuestionById(id) {
+      for (let i = 0; i < QUESTIONS.length; i++) {
+        if (QUESTIONS[i].id === id) return QUESTIONS[i];
+      }
+      return null;
+    }
+
+    function getUsedS4Map() {
+      const used = {};
+      for (let i = 0; i < QUESTIONS.length; i++) {
+        const q = QUESTIONS[i];
+        if (q.section === `s4` && state.answers[q.id]) {
+          const val = state.answers[q.id].value;
+          if (!used[val]) used[val] = [];
+          used[val].push(q.num);
+        }
+      }
+      return used;
+    }
+
+    function buildHintSvg() {
+      return `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>`;
+    }
+
+    function renderAllQuestions() {
+      const containers = {};
+      for (let i = 0; i < QUESTIONS.length; i++) {
+        const q = QUESTIONS[i];
+        if (!containers[q.container]) {
+          const el = document.getElementById(q.container);
+          if (el) {
+            el.innerHTML = ``;
+            containers[q.container] = el;
+          }
+        }
+      }
+
+      for (let i = 0; i < QUESTIONS.length; i++) {
+        const q = QUESTIONS[i];
+        const container = containers[q.container];
+        if (!container) continue;
+
+        const card = document.createElement(`article`);
+        card.className = `q-card`;
+        card.id = `card-${q.id}`;
+        card.setAttribute(`data-section`, q.section);
+
+        // Prompt HTML
+        let promptBlock = ``;
+        if (q.dialogue) {
+          promptBlock = q.dialogue.map(function (line) {
+            return `<div class="q-dialogue-line"><span class="q-speaker">${line.sp}</span><span class="q-sentence">${line.html}</span></div>`;
+          }).join(``);
+        } else if (q.type === `input`) {
+          promptBlock = `
+            <div class="q-dialogue-line"><span class="q-speaker">A:</span><span class="q-sentence">${escapeHtml(q.pairA)}</span></div>
+            <div class="q-dialogue-line"><span class="q-speaker">B:</span><span class="q-sentence">${escapeHtml(q.pairBPrefix)}<span class="blank-slot" id="slot-${q.id}">( ? )</span>${escapeHtml(q.pairBSuffix)}</span></div>
+          `;
+        } else if (q.type === `wordbank`) {
+          promptBlock = `<div class="q-sentence">${escapeHtml(q.prefix)}<span class="blank-slot" id="slot-${q.id}">( ? )</span>${escapeHtml(q.suffix)}</div>`;
+        } else {
+          promptBlock = `<div>${q.promptHtml}</div>`;
+        }
+
+        // Interaction HTML
+        let interactionHtml = ``;
+        if (q.type === `choice`) {
+          const isSingleCol = q.container === `list-s1-pause`;
+          const gridCls = isSingleCol ? `options-grid options-grid--single` : `options-grid`;
+          const btns = q.options.map(function (opt) {
+            const inner = opt.html ? opt.html : escapeHtml(opt.label);
+            return `
+              <button type="button" class="opt-btn" data-qid="${q.id}" data-val="${opt.val}" onclick="submitChoice('${q.id}', '${opt.val}')">
+                <span class="opt-sym">${opt.val}</span>
+                <span class="opt-text">${inner}</span>
+              </button>
+            `;
+          }).join(``);
+          interactionHtml = `<div class="${gridCls}" role="group" aria-label="問${q.num}の選択肢">${btns}</div>`;
+        } else if (q.type === `input`) {
+          interactionHtml = `
+            <div class="input-row">
+              <div class="field-group">
+                <label class="field-label" for="input-${q.id}">空所に入る英単語（1語）を入力</label>
+                <input type="text" class="text-input" id="input-${q.id}" autocomplete="off" autocapitalize="none" spellcheck="false" onkeydown="handleInputKey(event, '${q.id}')" oninput="clearInputError('${q.id}')">
+                <p class="field-error-msg" id="err-${q.id}" hidden></p>
+              </div>
+              <button type="button" class="button" onclick="submitTextInput('${q.id}')">判定する</button>
+            </div>
+          `;
+        } else if (q.type === `wordbank`) {
+          const btns = q.choices.map(function (w) {
+            return `
+              <button type="button" class="opt-btn opt-btn--chip" data-qid="${q.id}" data-val="${w}" onclick="submitChoice('${q.id}', '${w}')">
+                <span>${w}</span>
+              </button>
+            `;
+          }).join(``);
+          interactionHtml = `
+            <div class="field-group">
+              <span class="field-label">【語群】当てはまる語をタップ</span>
+              <div class="options-grid options-grid--chips" role="group" aria-label="問${q.num}の語群">${btns}</div>
+            </div>
+          `;
+        } else if (q.type === `s4`) {
+          const btns = S4_CHOICES.map(function (c) {
+            return `
+              <button type="button" class="opt-btn" data-qid="${q.id}" data-val="${c.sym}" onclick="submitChoice('${q.id}', '${c.sym}')">
+                <span class="opt-sym">${c.sym}</span>
+                <span class="opt-text">${escapeHtml(c.text)}</span>
+                <span class="opt-used-badge" id="used-badge-${q.id}-${c.sym}" hidden>他で使用中</span>
+              </button>
+            `;
+          }).join(``);
+          interactionHtml = `<div class="options-grid options-grid--single" role="group" aria-label="問${q.num}の応答選択肢">${btns}</div>`;
+        }
+
+        card.innerHTML = `
+          <div class="q-header">
+            <span class="q-num">問 ${q.num}</span>
+            <span class="q-tag">${q.tag}</span>
+            <span class="q-status" id="status-${q.id}">未解答</span>
+          </div>
+          <div class="q-prompt">${promptBlock}</div>
+          <div class="hint-row">
+            <button type="button" class="hint-btn" id="hint-btn-${q.id}" aria-expanded="false" aria-controls="hint-box-${q.id}" onclick="toggleHint('${q.id}')">
+              ${buildHintSvg()}
+              <span>💡 解き方のヒントを見る</span>
+            </button>
+          </div>
+          <div class="hint-box" id="hint-box-${q.id}" hidden>
+            <div class="hint-box-title">💡 解き方のヒント・注目ポイント</div>
+            <div>${escapeHtml(q.hint)}</div>
+          </div>
+          ${interactionHtml}
+          <div class="feedback-panel" id="fb-${q.id}" hidden></div>
+        `;
+
+        container.appendChild(card);
+      }
+    }
+
+    function renderS4Board() {
+      const boardGrid = document.getElementById(`s4-board-grid`);
+      if (!boardGrid) return;
+      const usedMap = getUsedS4Map();
+      boardGrid.innerHTML = S4_CHOICES.map(function (c) {
+        const usedBy = usedMap[c.sym] || [];
+        const isUsed = usedBy.length > 0;
+        const usedTag = isUsed ? `<span class="board-used-tag">問${usedBy.join(`, `)}で使用</span>` : ``;
+        return `
+          <div class="board-item${isUsed ? ` is-used` : ``}">
+            <span class="board-sym">${c.sym}</span>
+            <span>${escapeHtml(c.text)}</span>
+            ${usedTag}
+          </div>
+        `;
+      }).join(``);
+    }
+
+    function updateQuestionVisual(q) {
+      const ans = state.answers[q.id];
+      const statusEl = document.getElementById(`status-${q.id}`);
+      const fbEl = document.getElementById(`fb-${q.id}`);
+      const cardEl = document.getElementById(`card-${q.id}`);
+      const slotEl = document.getElementById(`slot-${q.id}`);
+      const hintBtn = document.getElementById(`hint-btn-${q.id}`);
+      const hintBox = document.getElementById(`hint-box-${q.id}`);
+
+      // Hint state
+      const isHintOpen = Boolean(state.hintsOpen[q.id]);
+      if (hintBtn && hintBox) {
+        hintBtn.setAttribute(`aria-expanded`, isHintOpen ? `true` : `false`);
+        const spanEl = hintBtn.querySelector(`span`);
+        if (spanEl) {
+          spanEl.textContent = isHintOpen ? `💡 解き方のヒントを閉じる` : `💡 解き方のヒントを見る`;
+        }
+        hintBox.hidden = !isHintOpen;
+      }
+
+      // Reset option button classes
+      if (cardEl) {
+        const optBtns = cardEl.querySelectorAll(`.opt-btn`);
+        for (let i = 0; i < optBtns.length; i++) {
+          const b = optBtns[i];
+          b.classList.remove(`is-selected`, `is-correct-choice`, `is-wrong-choice`);
+          if (ans) {
+            const val = b.getAttribute(`data-val`);
+            if (val === q.answer) {
+              b.classList.add(`is-correct-choice`);
+            } else if (val === ans.value && !ans.isCorrect) {
+              b.classList.add(`is-wrong-choice`);
+            }
+          }
+        }
+      }
+
+      // Text input restore
+      if (q.type === `input`) {
+        const inp = document.getElementById(`input-${q.id}`);
+        if (inp && ans && inp.value !== ans.value) {
+          inp.value = ans.value;
+        } else if (inp && !ans) {
+          inp.value = ``;
+        }
+      }
+
+      // Slot restore
+      if (slotEl) {
+        slotEl.classList.remove(`is-correct`, `is-wrong`);
+        if (ans) {
+          slotEl.textContent = ans.value;
+          slotEl.classList.add(ans.isCorrect ? `is-correct` : `is-wrong`);
+        } else {
+          slotEl.textContent = `( ? )`;
+        }
+      }
+
+      // Status badge & feedback panel
+      if (!ans) {
+        if (statusEl) {
+          statusEl.className = `q-status`;
+          statusEl.textContent = `未解答`;
+        }
+        if (fbEl) {
+          fbEl.hidden = true;
+          fbEl.innerHTML = ``;
+        }
+        return;
+      }
+
+      if (statusEl) {
+        statusEl.className = ans.isCorrect ? `q-status q-status--correct` : `q-status q-status--wrong`;
+        statusEl.textContent = ans.isCorrect ? `〇 正解` : `✕ 要確認`;
+      }
+
+      if (fbEl) {
+        fbEl.hidden = false;
+        fbEl.className = ans.isCorrect
+          ? `feedback-panel feedback-panel--correct`
+          : `feedback-panel feedback-panel--wrong`;
+
+        const verdictHtml = ans.isCorrect
+          ? `<div class="feedback-verdict feedback-verdict--correct">〇 正解！（解答：${escapeHtml(q.answer)}）</div>`
+          : `<div class="feedback-verdict feedback-verdict--wrong">✕ 惜しい！（あなたの解答：${escapeHtml(ans.value)} ／ 正解：${escapeHtml(q.answer)}）</div>`;
+
+        const warnHtml = ans.warnCase
+          ? `<div class="feedback-warn-note">※ スペルは合っています！文頭なので最初の文字を大文字の「${escapeHtml(q.answer)}」で書くようにしましょう。</div>`
+          : ``;
+
+        fbEl.innerHTML = `
+          ${verdictHtml}
+          ${warnHtml}
+          <div class="feedback-block">
+            <span class="feedback-block-label">【文の意味】</span>
+            <span>${escapeHtml(q.translation)}</span>
+          </div>
+          <div class="feedback-block">
+            <span class="feedback-block-label">【解説・考え方の手順】</span>
+            <span>${escapeHtml(q.explanation)}</span>
+          </div>
+          <div class="feedback-point">📌 入試チェックPoint：${escapeHtml(q.point)}</div>
+        `;
+      }
+    }
+
+    function updateS4UsedBadges() {
+      const usedMap = getUsedS4Map();
+      for (let i = 0; i < QUESTIONS.length; i++) {
+        const q = QUESTIONS[i];
+        if (q.section !== `s4`) continue;
+        for (let j = 0; j < S4_CHOICES.length; j++) {
+          const sym = S4_CHOICES[j].sym;
+          const badge = document.getElementById(`used-badge-${q.id}-${sym}`);
+          if (!badge) continue;
+          const usedBy = usedMap[sym] || [];
+          const usedElsewhere = usedBy.filter(function (num) { return num !== q.num; });
+          if (usedElsewhere.length > 0) {
+            badge.hidden = false;
+            badge.textContent = `問${usedElsewhere.join(`, `)}で使用`;
+          } else {
+            badge.hidden = true;
+          }
+        }
+      }
+      renderS4Board();
+    }
+
+    function updateStatsAndFilters() {
+      const total = QUESTIONS.length;
+      let answeredCount = 0;
+      let correctCount = 0;
+      let wrongCount = 0;
+
+      for (let i = 0; i < total; i++) {
+        const q = QUESTIONS[i];
+        const ans = state.answers[q.id];
+        if (ans) {
+          answeredCount++;
+          if (ans.isCorrect) correctCount++;
+          else wrongCount++;
+        }
+      }
+
+      const statAnswered = document.getElementById(`stat-answered`);
+      const statCorrect = document.getElementById(`stat-correct`);
+      const statRate = document.getElementById(`stat-rate`);
+      const progressText = document.getElementById(`progress-summary-text`);
+      const progressBar = document.getElementById(`progress-bar`);
+      const barCorrect = document.getElementById(`bar-correct`);
+      const barWrong = document.getElementById(`bar-wrong`);
+      const cntWrong = document.getElementById(`cnt-wrong`);
+
+      if (statAnswered) statAnswered.innerHTML = `${answeredCount} <span class="stat-sub">/ ${total}</span>`;
+      if (statCorrect) statCorrect.innerHTML = `${correctCount} <span class="stat-sub">問</span>`;
+      if (statRate) {
+        const pct = answeredCount > 0 ? Math.round((correctCount / answeredCount) * 100) : `—`;
+        statRate.innerHTML = `${pct} <span class="stat-sub">%</span>`;
+      }
+      if (progressText) {
+        const remaining = total - answeredCount;
+        progressText.textContent = remaining === 0 ? `全問解答完了！` : `残り ${remaining}問`;
+      }
+      if (progressBar) progressBar.setAttribute(`aria-valuenow`, String(answeredCount));
+      if (barCorrect) barCorrect.style.width = `${(correctCount / total) * 100}%`;
+      if (barWrong) barWrong.style.width = `${(wrongCount / total) * 100}%`;
+      if (cntWrong) cntWrong.textContent = String(wrongCount);
+
+      applyFilterVisibility();
+    }
+
+    function applyFilterVisibility() {
+      const f = state.activeFilter;
+      const filterIds = [`all`, `s1`, `s2`, `s3`, `s4`, `wrong`];
+      for (let i = 0; i < filterIds.length; i++) {
+        const btn = document.getElementById(`filter-${filterIds[i]}`);
+        if (btn) {
+          btn.classList.toggle(`is-active`, filterIds[i] === f);
+        }
+      }
+
+      const sectionVisibleCounts = { s1: 0, s2: 0, s3: 0, s4: 0 };
+      let totalVisible = 0;
+
+      for (let i = 0; i < QUESTIONS.length; i++) {
+        const q = QUESTIONS[i];
+        const card = document.getElementById(`card-${q.id}`);
+        if (!card) continue;
+
+        let show = false;
+        if (f === `all`) {
+          show = true;
+        } else if (f === `wrong`) {
+          const ans = state.answers[q.id];
+          show = Boolean(ans && !ans.isCorrect);
+        } else {
+          show = q.section === f;
+        }
+
+        card.hidden = !show;
+        if (show) {
+          sectionVisibleCounts[q.section]++;
+          totalVisible++;
+        }
+      }
+
+      const secKeys = [`s1`, `s2`, `s3`, `s4`];
+      for (let i = 0; i < secKeys.length; i++) {
+        const key = secKeys[i];
+        const secEl = document.getElementById(`section-${key}`);
+        if (secEl) {
+          secEl.hidden = sectionVisibleCounts[key] === 0;
+        }
+      }
+
+      // Hide sub-group headings if all questions in that list are hidden
+      const listIds = [`list-s1-stress`, `list-s1-pron`, `list-s1-pause`, `list-s3-exam`, `list-s3-time`, `list-s3-means`];
+      for (let i = 0; i < listIds.length; i++) {
+        const listEl = document.getElementById(listIds[i]);
+        if (!listEl) continue;
+        const visibleCards = listEl.querySelectorAll(`.q-card:not([hidden])`);
+        const prev = listEl.previousElementSibling;
+        if (prev && prev.classList.contains(`sub-group-title`)) {
+          prev.hidden = visibleCards.length === 0;
+        }
+      }
+
+      const emptyState = document.getElementById(`wrong-empty-state`);
+      if (emptyState) {
+        emptyState.hidden = !(f === `wrong` && totalVisible === 0);
+      }
+    }
+
+    function toggleHint(qId) {
+      state.hintsOpen[qId] = !state.hintsOpen[qId];
+      const q = getQuestionById(qId);
+      if (q) updateQuestionVisual(q);
+      persistState();
+    }
+
+    function submitChoice(qId, val) {
+      const q = getQuestionById(qId);
+      if (!q) return;
+      state.answers[qId] = {
+        value: val,
+        isCorrect: val === q.answer
+      };
+      updateQuestionVisual(q);
+      if (q.section === `s4`) updateS4UsedBadges();
+      updateStatsAndFilters();
+      persistState();
+    }
+
+    function clearInputError(qId) {
+      const inp = document.getElementById(`input-${qId}`);
+      const err = document.getElementById(`err-${qId}`);
+      if (inp) inp.classList.remove(`has-error`);
+      if (err) {
+        err.hidden = true;
+        err.textContent = ``;
+      }
+    }
+
+    function handleInputKey(ev, qId) {
+      if (ev.key === `Enter`) {
+        ev.preventDefault();
+        submitTextInput(qId);
+      }
+    }
+
+    function submitTextInput(qId) {
+      const q = getQuestionById(qId);
+      const inp = document.getElementById(`input-${qId}`);
+      const err = document.getElementById(`err-${qId}`);
+      if (!q || !inp) return;
+
+      const raw = inp.value.trim();
+      if (!raw) {
+        inp.classList.add(`has-error`);
+        if (err) {
+          err.hidden = false;
+          err.textContent = `空所に入る英単語を1語入力してから「判定する」を押してください。`;
+        }
+        inp.focus();
+        return;
+      }
+      if (/\s/.test(raw)) {
+        inp.classList.add(`has-error`);
+        if (err) {
+          err.hidden = false;
+          err.textContent = `大問(二)の解答は1語です。スペースを入れずに1語だけ入力してください。`;
+        }
+        inp.focus();
+        return;
+      }
+
+      clearInputError(qId);
+
+      let isCorrect = false;
+      let warnCase = false;
+      if (q.caseSensitive) {
+        if (raw === q.answer) {
+          isCorrect = true;
+        } else if (raw.toLowerCase() === q.answer.toLowerCase()) {
+          isCorrect = false;
+          warnCase = true;
+        }
+      } else {
+        isCorrect = raw.toLowerCase() === q.answer.toLowerCase();
+      }
+
+      state.answers[qId] = {
+        value: raw,
+        isCorrect: isCorrect,
+        warnCase: warnCase
+      };
+      updateQuestionVisual(q);
+      updateStatsAndFilters();
+      persistState();
+    }
+
+    function setFilter(filterKey) {
+      state.activeFilter = filterKey;
+      applyFilterVisibility();
+      persistState();
+    }
+
+    function resetAllAnswers(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.classList.add(`button--warning-armed`);
+        const span = btn.querySelector(`span`);
+        if (span) span.textContent = `もう一度押すとリセット`;
+        setTimeout(function () {
+          if (btn.dataset.armed === `true`) {
+            btn.dataset.armed = `false`;
+            btn.classList.remove(`button--warning-armed`);
+            const s = btn.querySelector(`span`);
+            if (s) s.textContent = `すべてリセット`;
+          }
+        }, 4000);
+        return;
+      }
+
+      btn.dataset.armed = `false`;
+      btn.classList.remove(`button--warning-armed`);
+      const span = btn.querySelector(`span`);
+      if (span) span.textContent = `すべてリセット`;
+
+      state.answers = {};
+      state.hintsOpen = {};
+      state.activeFilter = `all`;
+
+      for (let i = 0; i < QUESTIONS.length; i++) {
+        clearInputError(QUESTIONS[i].id);
+        updateQuestionVisual(QUESTIONS[i]);
+      }
+      updateS4UsedBadges();
+      updateStatsAndFilters();
+      persistState();
+    }
+
+    async function loadSavedState() {
+      if (!window.notebookAppApi || typeof window.notebookAppApi.getAppState !== `function`) {
+        return null;
+      }
+      try {
+        return await window.notebookAppApi.getAppState();
+      } catch (e) {
+        return null;
+      }
+    }
+
+    async function persistState() {
+      const statusEl = document.getElementById(`save-status`);
+      if (!window.notebookAppApi || typeof window.notebookAppApi.setAppState !== `function`) {
+        return;
+      }
+      try {
+        await window.notebookAppApi.setAppState({
+          answers: state.answers,
+          hintsOpen: state.hintsOpen,
+          activeFilter: state.activeFilter
+        });
+        if (statusEl) statusEl.textContent = `解答状況・ヒント状態を保存しました。`;
+      } catch (e) {
+        if (statusEl) statusEl.textContent = `保存に失敗しました（現在の画面ではそのまま続行できます）。`;
+      }
+    }
+
+    async function initApp() {
+      renderAllQuestions();
+      renderS4Board();
+
+      const saved = await loadSavedState();
+      if (saved && typeof saved === `object`) {
+        if (saved.answers && typeof saved.answers === `object`) {
+          state.answers = saved.answers;
+        }
+        if (saved.hintsOpen && typeof saved.hintsOpen === `object`) {
+          state.hintsOpen = saved.hintsOpen;
+        }
+        if (typeof saved.activeFilter === `string`) {
+          state.activeFilter = saved.activeFilter;
+        }
+      }
+
+      for (let i = 0; i < QUESTIONS.length; i++) {
+        updateQuestionVisual(QUESTIONS[i]);
+      }
+      updateS4UsedBadges();
+      updateStatsAndFilters();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    initApp();
+  </script>
+</body>
+</html>
