@@ -1,0 +1,2507 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="kiln">
+  <title>令和9年度入試対策講座 国語｜松山東雲高等学校 段階式インタラクティブ問題集</title>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&family=Shippori+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces: unbleached linen and river clay (Kiln) */
+      --background: #f4f1ea;
+      --surface-container-low: #ebe6db;
+      --surface-container: #e3ddd0;
+      --surface-container-high: #d9d1c2;
+      --surface-paper: #faf8f3;
+
+      /* Ink */
+      --on-surface: #1c1b18;
+      --on-surface-variant: #5e5a51;
+
+      /* Rules */
+      --outline: #1c1b18;
+      --outline-variant: #d2cbbd;
+
+      /* Accents */
+      --primary: #1c1b18;
+      --on-primary: #f4f1ea;
+      --primary-container: #ebe6db;
+      --on-primary-container: #1c1b18;
+      --secondary: #4a5d46;
+      --tertiary: #9e3b2b;
+      --error: #9e2a22;
+      --on-error: #f4f1ea;
+
+      /* Semantic tokens harmonized with Kiln */
+      --positive: #365733;
+      --positive-container: #dde6da;
+      --warning: #7d5618;
+      --warning-container: #efe5ce;
+      --error-container: #f0dcd9;
+      --focus: #9e3b2b;
+
+      /* Data series */
+      --data-1: #4a5d46;
+      --data-2: #9e3b2b;
+      --data-3: #1c1b18;
+      --data-4: #8a6f48;
+      --data-context: #c7bfb0;
+
+      /* Fonts */
+      --font-headline: 'Shippori Mincho', 'Noto Sans JP', serif;
+      --font-body: 'Noto Sans JP', 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'Geist Mono', 'Noto Sans JP', monospace;
+
+      /* Shape */
+      --rounded: 0.125rem;
+      --rounded-lg: 0.125rem;
+      --rounded-full: 0.125rem;
+
+      /* Style effects */
+      --rule-sumi-left: 2px solid var(--outline);
+      --rule-moss-left: 3px solid var(--secondary);
+      --rule-cinnabar-left: 3px solid var(--tertiary);
+      --rule-sumi: 1px solid var(--outline);
+      --rule-linen: 1px solid var(--outline-variant);
+      --label-tracking: 0.14em;
+
+      /* Type scale (Focused Tool) */
+      --display-size: clamp(1.625rem, 1.3rem + 1.3vw, 2.25rem);
+      --headline-size: clamp(1.1875rem, 1.05rem + 0.5vw, 1.4375rem);
+      --subhead-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+      --body-size: clamp(0.9375rem, 0.92rem + 0.12vw, 1rem);
+      --label-size: 0.75rem;
+
+      /* Spacing scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { overflow-x: clip; margin: 0; padding: 0; }
+    header { position: static !important; }
+
+    body {
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible,
+    select:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-lg);
+      padding: var(--space-lg) var(--space-md) var(--space-2xl);
+      max-width: 840px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Header & Title Block */
+    .title-block {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-md);
+      padding-bottom: var(--space-lg);
+      border-bottom: var(--rule-sumi);
+    }
+
+    .title-text {
+      flex: 1 1 auto;
+    }
+
+    .kicker {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      color: var(--secondary);
+      margin-bottom: var(--space-xs);
+    }
+
+    .display {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--display-size);
+      line-height: 1.18;
+      letter-spacing: -0.01em;
+      color: var(--on-surface);
+      margin: 0;
+    }
+
+    .subhead-moss {
+      font-family: var(--font-headline);
+      font-weight: 500;
+      font-size: var(--subhead-size);
+      line-height: 1.45;
+      color: var(--secondary);
+      margin: var(--space-sm) 0 0;
+    }
+
+    .seal-stamp {
+      flex: 0 0 auto;
+      border: 1px solid var(--tertiary);
+      color: var(--tertiary);
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 0.75rem;
+      letter-spacing: 0.14em;
+      padding: var(--space-sm) var(--space-xs);
+      writing-mode: vertical-rl;
+      border-radius: var(--rounded);
+      user-select: none;
+    }
+
+    /* Progress Dashboard */
+    .dashboard-section {
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+
+    .washi-card {
+      background: var(--surface-container-low);
+      border-left: var(--rule-sumi-left);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+    }
+
+    .kpi-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      color: var(--on-surface-variant);
+      margin-bottom: var(--space-xs);
+    }
+
+    .kpi-value {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--headline-size);
+      line-height: 1.2;
+      font-variant-numeric: lining-nums tabular-nums;
+      color: var(--on-surface);
+    }
+
+    .kpi-value.accent-moss { color: var(--positive); }
+    .kpi-value.accent-cinnabar { color: var(--tertiary); }
+
+    .kpi-note {
+      font-size: var(--label-size);
+      font-weight: 500;
+      color: var(--secondary);
+      margin-top: var(--space-xs);
+    }
+
+    .progress-track-wrap {
+      background: var(--surface-container-low);
+      border: var(--rule-linen);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    .progress-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm);
+      flex-wrap: wrap;
+    }
+
+    .progress-title {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      color: var(--on-surface);
+    }
+
+    .progress-bar-bg {
+      width: 100%;
+      height: 8px;
+      background: var(--data-context);
+      border-radius: var(--rounded);
+      overflow: hidden;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--data-1);
+      transition: width var(--dur-long) var(--ease-out);
+    }
+
+    .cat-mastery-row {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: var(--space-xs);
+      padding-top: var(--space-xs);
+    }
+
+    .cat-mini {
+      display: grid;
+      gap: 3px;
+    }
+
+    .cat-mini-label {
+      font-size: 0.6875rem;
+      color: var(--on-surface-variant);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .cat-mini-bar {
+      height: 4px;
+      background: var(--surface-container-high);
+      border-radius: var(--rounded);
+      overflow: hidden;
+    }
+
+    .cat-mini-fill {
+      height: 100%;
+      background: var(--data-1);
+      width: 0%;
+      transition: width var(--dur-short) var(--ease-out);
+    }
+
+    /* Handbook Accordion */
+    .handbook-panel {
+      border-top: var(--rule-linen);
+      border-bottom: var(--rule-linen);
+      padding: var(--space-sm) 0;
+    }
+
+    .handbook-toggle {
+      width: 100%;
+      min-height: 46px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      background: var(--surface-container-low);
+      border: var(--rule-linen);
+      border-left: var(--rule-moss-left);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      cursor: pointer;
+      text-align: left;
+      font-weight: 600;
+      font-size: var(--body-size);
+      transition: background-color var(--dur-micro) var(--ease-in-out);
+    }
+
+    .handbook-toggle:hover { background: var(--surface-container); }
+
+    .handbook-body {
+      display: none;
+      padding-top: var(--space-md);
+    }
+
+    .handbook-body.is-open { display: block; }
+
+    .handbook-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-sm);
+    }
+
+    .handbook-card {
+      background: var(--surface-paper);
+      border: var(--rule-linen);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+    }
+
+    .handbook-card h3 {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 600;
+      margin: 0 0 var(--space-xs);
+      color: var(--on-surface);
+    }
+
+    .handbook-card ul {
+      margin: 0;
+      padding-left: 1.15rem;
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .handbook-card strong {
+      color: var(--on-surface);
+      font-weight: 600;
+    }
+
+    /* Controls & Filters */
+    .controls-block {
+      display: grid;
+      gap: var(--space-sm);
+      padding-bottom: var(--space-sm);
+      border-bottom: var(--rule-linen);
+    }
+
+    .control-group-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      margin-bottom: var(--space-xs);
+      display: block;
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .filter-btn {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--rule-linen);
+      border-radius: var(--rounded);
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--on-surface);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      transition: background-color var(--dur-micro) var(--ease-in-out), border-color var(--dur-micro) var(--ease-in-out);
+    }
+
+    .filter-btn:hover { background: var(--surface-container); }
+
+    .filter-btn.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    .utility-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      padding-top: var(--space-xs);
+    }
+
+    .utility-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .btn-outline {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background: var(--surface-paper);
+      border: var(--rule-sumi);
+      border-radius: var(--rounded);
+      font-size: 0.8125rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-in-out);
+    }
+
+    .btn-outline:hover { background: var(--surface-container); }
+
+    .btn-outline.is-armed {
+      background: var(--error);
+      color: var(--on-error);
+      border-color: var(--error);
+    }
+
+    .visible-count {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+
+    /* Question Cards */
+    .questions-list {
+      display: grid;
+      gap: var(--space-lg);
+    }
+
+    .q-card {
+      background: var(--surface-paper);
+      border: var(--rule-linen);
+      border-left: var(--rule-sumi-left);
+      border-radius: var(--rounded);
+      padding: var(--space-lg) var(--space-md);
+      display: grid;
+      gap: var(--space-md);
+      transition: opacity var(--dur-short) var(--ease-out);
+    }
+
+    .q-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      padding-bottom: var(--space-sm);
+      border-bottom: var(--rule-linen);
+    }
+
+    .q-meta-left {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .q-id-badge {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      background: var(--surface-container);
+      color: var(--on-surface);
+      padding: 2px var(--space-sm);
+      border-radius: var(--rounded);
+    }
+
+    .q-cat-tag {
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--secondary);
+      border: var(--rule-linen);
+      background: var(--surface-container-low);
+      padding: 2px var(--space-sm);
+      border-radius: var(--rounded);
+    }
+
+    .q-status-badge {
+      font-size: var(--label-size);
+      font-weight: 600;
+      padding: 2px var(--space-sm);
+      border-radius: var(--rounded);
+      border: var(--rule-linen);
+      background: var(--surface-container-low);
+      color: var(--on-surface-variant);
+    }
+
+    .q-status-badge.status-ok {
+      background: var(--positive-container);
+      color: var(--positive);
+      border-color: var(--positive);
+    }
+
+    .q-status-badge.status-partial {
+      background: var(--warning-container);
+      color: var(--warning);
+      border-color: var(--warning);
+    }
+
+    .q-status-badge.status-ng {
+      background: var(--error-container);
+      color: var(--error);
+      border-color: var(--error);
+    }
+
+    .q-weak-flag {
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--tertiary);
+    }
+
+    /* Passage box */
+    .passage-wrap {
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .passage-toggle-btn {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: var(--space-xs) var(--space-sm);
+      background: var(--surface-container-low);
+      border: var(--rule-linen);
+      border-radius: var(--rounded);
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--secondary);
+      cursor: pointer;
+    }
+
+    .passage-box {
+      background: var(--surface-container-low);
+      border-left: var(--rule-moss-left);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      font-family: var(--font-headline);
+      font-size: 0.96875rem;
+      line-height: 1.85;
+      color: var(--on-surface);
+      display: none;
+    }
+
+    .passage-box.is-open { display: block; }
+
+    .passage-source {
+      display: block;
+      margin-top: var(--space-sm);
+      font-family: var(--font-body);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      text-align: right;
+    }
+
+    .q-prompt {
+      font-size: 1rem;
+      font-weight: 500;
+      line-height: 1.7;
+      color: var(--on-surface);
+      margin: 0;
+    }
+
+    .q-prompt u {
+      text-decoration: none;
+      border-bottom: 2px solid var(--outline);
+      padding-bottom: 1px;
+    }
+
+    .q-box-blank {
+      display: inline-block;
+      border: 1.5px solid var(--outline);
+      background: var(--background);
+      padding: 0 var(--space-xs);
+      margin: 0 2px;
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: 0.875rem;
+      line-height: 1.35;
+      border-radius: var(--rounded);
+    }
+
+    .q-quote-block {
+      background: var(--background);
+      border: var(--rule-linen);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      font-family: var(--font-headline);
+      font-size: 1rem;
+      line-height: 1.75;
+    }
+
+    /* Interactive Answer Areas */
+    .interaction-area {
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .sub-item {
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .sub-label {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--on-surface);
+    }
+
+    .choice-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-sm);
+    }
+
+    .choice-grid.two-col {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .choice-btn {
+      min-height: 46px;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--background);
+      border: var(--rule-linen);
+      border-radius: var(--rounded);
+      text-align: left;
+      font-size: 0.9375rem;
+      line-height: 1.45;
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      transition: background-color var(--dur-micro) var(--ease-in-out), border-color var(--dur-micro) var(--ease-in-out);
+    }
+
+    .choice-btn:hover { background: var(--surface-container-low); }
+
+    .choice-btn.is-selected {
+      background: var(--surface-container);
+      border-color: var(--outline);
+      font-weight: 600;
+    }
+
+    .choice-btn.is-correct {
+      background: var(--positive-container);
+      border-color: var(--positive);
+      color: var(--positive);
+      font-weight: 600;
+    }
+
+    .choice-btn.is-wrong {
+      background: var(--error-container);
+      border-color: var(--error);
+      color: var(--error);
+    }
+
+    .choice-prefix {
+      font-family: var(--font-label);
+      font-weight: 600;
+      flex: 0 0 auto;
+    }
+
+    .input-field-group {
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .input-label {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--on-surface);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm);
+      flex-wrap: wrap;
+    }
+
+    .char-counter {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--secondary);
+      font-weight: 500;
+    }
+
+    .char-counter.is-over {
+      color: var(--error);
+      font-weight: 600;
+    }
+
+    .text-input,
+    .text-area {
+      width: 100%;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--background);
+      border: var(--rule-sumi);
+      border-radius: var(--rounded);
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+
+    .text-input { min-height: 46px; }
+    .text-area { min-height: 88px; resize: vertical; }
+
+    .check-input-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .btn-primary-sm {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background: var(--primary);
+      color: var(--on-primary);
+      border: var(--rule-sumi);
+      border-radius: var(--rounded);
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-primary-sm:hover { opacity: 0.9; }
+
+    .instant-feedback {
+      font-size: 0.875rem;
+      font-weight: 600;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+      display: none;
+    }
+
+    .instant-feedback.is-visible { display: inline-block; }
+    .instant-feedback.is-ok {
+      background: var(--positive-container);
+      color: var(--positive);
+    }
+    .instant-feedback.is-ng {
+      background: var(--error-container);
+      color: var(--error);
+    }
+
+    /* 3-Step Progressive Disclosure */
+    .steps-container {
+      display: grid;
+      gap: var(--space-sm);
+      padding-top: var(--space-xs);
+    }
+
+    .step-btn-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+
+    .step-toggle {
+      min-height: 46px;
+      padding: var(--space-xs) var(--space-sm);
+      background: var(--surface-container-low);
+      border: var(--rule-linen);
+      border-radius: var(--rounded);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 2px;
+      text-align: left;
+      transition: background-color var(--dur-micro) var(--ease-in-out), border-color var(--dur-micro) var(--ease-in-out);
+    }
+
+    .step-toggle:hover { background: var(--surface-container); }
+
+    .step-toggle-kicker {
+      font-family: var(--font-label);
+      font-size: 0.6875rem;
+      letter-spacing: 0.06em;
+      color: var(--on-surface-variant);
+    }
+
+    .step-toggle.step-hint.is-open {
+      background: var(--positive-container);
+      border-color: var(--secondary);
+    }
+
+    .step-toggle.step-exp.is-open {
+      background: var(--surface-container-high);
+      border-color: var(--outline);
+    }
+
+    .step-toggle.step-ans.is-open {
+      background: var(--error-container);
+      border-color: var(--tertiary);
+    }
+
+    .step-panel {
+      display: none;
+      padding: var(--space-md);
+      border-radius: var(--rounded);
+      font-size: 0.9375rem;
+      line-height: 1.7;
+    }
+
+    .step-panel.is-open { display: block; }
+
+    .step-panel-hint {
+      background: var(--surface-container-low);
+      border-left: var(--rule-moss-left);
+    }
+
+    .step-panel-exp {
+      background: var(--surface-container-low);
+      border-left: var(--rule-sumi-left);
+    }
+
+    .step-panel-ans {
+      background: var(--background);
+      border: var(--rule-linen);
+      border-left: var(--rule-cinnabar-left);
+    }
+
+    .step-panel-title {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      margin: 0 0 var(--space-xs);
+    }
+
+    .step-panel-hint .step-panel-title { color: var(--secondary); }
+    .step-panel-exp .step-panel-title { color: var(--on-surface); }
+    .step-panel-ans .step-panel-title { color: var(--tertiary); }
+
+    .step-panel p, .step-panel ul {
+      margin: 0;
+    }
+
+    .step-panel ul {
+      padding-left: 1.2rem;
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .ans-highlight {
+      font-family: var(--font-headline);
+      font-size: 1.0625rem;
+      font-weight: 600;
+      color: var(--on-surface);
+    }
+
+    /* Self-grade & Trap Checklist */
+    .review-footer {
+      border-top: var(--rule-linen);
+      padding-top: var(--space-md);
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .self-grade-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    .self-grade-label {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--on-surface-variant);
+    }
+
+    .grade-btn-group {
+      display: flex;
+      gap: var(--space-sm);
+      flex-wrap: wrap;
+    }
+
+    .grade-btn {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background: var(--background);
+      border: var(--rule-linen);
+      border-radius: var(--rounded);
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .grade-btn:hover { background: var(--surface-container-low); }
+
+    .grade-btn.grade-ok.is-active {
+      background: var(--positive);
+      color: var(--on-primary);
+      border-color: var(--positive);
+    }
+
+    .grade-btn.grade-partial.is-active {
+      background: var(--warning);
+      color: var(--on-primary);
+      border-color: var(--warning);
+    }
+
+    .grade-btn.grade-ng.is-active {
+      background: var(--error);
+      color: var(--on-error);
+      border-color: var(--error);
+    }
+
+    .trap-box {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .trap-title {
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-surface-variant);
+    }
+
+    .trap-list {
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .trap-item {
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      padding: var(--space-xs) var(--space-sm);
+      background: var(--surface-paper);
+      border: var(--rule-linen);
+      border-radius: var(--rounded);
+      font-size: 0.875rem;
+      cursor: pointer;
+    }
+
+    .trap-item input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--tertiary);
+      flex: 0 0 auto;
+      margin: 0;
+    }
+
+    .empty-state {
+      background: var(--surface-container-low);
+      border-left: var(--rule-sumi-left);
+      border-radius: var(--rounded);
+      padding: var(--space-xl) var(--space-md);
+      text-align: center;
+      display: none;
+      gap: var(--space-md);
+    }
+
+    .empty-state.is-visible { display: grid; }
+
+    .site-footer {
+      border-top: var(--rule-linen);
+      padding-top: var(--space-md);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    @media (max-width: 640px) {
+      body { padding: 0; }
+      .page-grid {
+        padding: var(--space-md) var(--space-sm) var(--space-xl);
+        gap: var(--space-md);
+      }
+      .kpi-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: var(--space-xs);
+      }
+      .washi-card { padding: var(--space-sm); }
+      .cat-mastery-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .choice-grid.two-col {
+        grid-template-columns: 1fr;
+      }
+      .step-btn-row {
+        grid-template-columns: 1fr;
+      }
+      .q-card { padding: var(--space-md) var(--space-sm); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-grid">
+    <header class="title-block">
+      <div class="title-text">
+        <div class="kicker">MATSUYAMA SHINONOME · KOKUGO</div>
+        <h1 class="display">令和9年度入試対策講座 国語</h1>
+        <p class="subhead-moss">「ヒント → 詳細解説 → 解答」の3段階で解き方を身につける スマホ対応インタラクティブ問題集</p>
+      </div>
+      <div class="seal-stamp" aria-hidden="true">国語対策</div>
+    </header>
+
+    <section class="dashboard-section" aria-label="学習進捗サマリー">
+      <div class="kpi-grid">
+        <div class="washi-card">
+          <div class="kpi-label">DONE</div>
+          <div class="kpi-value" id="stat-done">0 / 20</div>
+          <div class="kpi-note">自己採点済み</div>
+        </div>
+        <div class="washi-card">
+          <div class="kpi-label">CORRECT</div>
+          <div class="kpi-value accent-moss" id="stat-correct">0問</div>
+          <div class="kpi-note" id="stat-rate">正答率 --%</div>
+        </div>
+        <div class="washi-card">
+          <div class="kpi-label">REVIEW</div>
+          <div class="kpi-value accent-cinnabar" id="stat-review">0問</div>
+          <div class="kpi-note" id="stat-traps">つまずき 0件</div>
+        </div>
+      </div>
+
+      <div class="progress-track-wrap">
+        <div class="progress-header">
+          <span class="progress-title" id="progress-summary-text">全体の進捗：まずは第1問から、ヒントを活用して解いてみましょう。</span>
+        </div>
+        <div class="progress-bar-bg">
+          <div class="progress-bar-fill" id="progress-bar-fill"></div>
+        </div>
+        <div class="cat-mastery-row" id="cat-mastery-row"></div>
+      </div>
+    </section>
+
+    <section class="handbook-panel" aria-label="対策講座 解法ハンドブック">
+      <button type="button" class="handbook-toggle" id="handbook-toggle-btn" onclick="toggleHandbook()">
+        <span>対策講座 解法ハンドブック（公式ポイント早見表）</span>
+        <span id="handbook-toggle-icon">＋ 開く</span>
+      </button>
+      <div class="handbook-body" id="handbook-body">
+        <div class="handbook-grid">
+          <div class="handbook-card">
+            <h3>1. 漢字・語彙・四字熟語</h3>
+            <ul>
+              <li><strong>同音異義語</strong>：「国を<strong>治</strong>める」「成果を<strong>収</strong>める」「学を<strong>修</strong>める」「税を<strong>納</strong>める」を区別。</li>
+              <li><strong>送り仮名</strong>：「耕す（たがやす）」「壊す（こわす）」など不要な送り仮名を入れない。</li>
+              <li><strong>四字熟語</strong>：4文字のうち1字の穴埋めは、熟語全体の意味から逆算する（単<strong>刀</strong>直入・試<strong>行</strong>錯誤）。</li>
+            </ul>
+          </div>
+          <div class="handbook-card">
+            <h3>2. 接続詞と品詞の識別</h3>
+            <ul>
+              <li><strong>接続詞</strong>：順接（だから）・逆接（しかし）・選択（それとも）・理由（なぜなら：文末「〜からだ」が目印）。</li>
+              <li><strong>副詞 vs 連体詞</strong>：下に<strong>動詞</strong>が続くのが副詞、下に<strong>名詞</strong>が続くのが連体詞（「た・な・か・の・る」）。</li>
+              <li><strong>用言の判定</strong>：終止形に戻して「ウ段＝動詞」「い＝形容詞」「だ＝形容動詞」。</li>
+            </ul>
+          </div>
+          <div class="handbook-card">
+            <h3>3. 現代文（論説・小説）</h3>
+            <ul>
+              <li><strong>字数条件</strong>：句読点（、。）も1字に数える。抜き出しは一字一句変えない。</li>
+              <li><strong>論説文</strong>：指示語は直前を見る。「AではなくB」の対比構造を押さえる。</li>
+              <li><strong>小説</strong>：「口に出した言葉」と「視線・行動・心の声」のズレに注目して心情を読む。</li>
+            </ul>
+          </div>
+          <div class="handbook-card">
+            <h3>4. 古文・歴史的仮名遣い</h3>
+            <ul>
+              <li><strong>仮名遣い</strong>：語中・語尾のハ行→ワ行／ゐ・ゑ・を→い・え・お／ぢ・づ→じ・ず。長音「けふ→きょう」「やう→よう」に注意。</li>
+              <li><strong>例外</strong>：語頭のハ行（はな・ひと）と助詞「は・へ・を」は直さない。</li>
+              <li><strong>主語と会話</strong>：省略された主語は直前の人物＋動作から補う。会話は「〜と いひければ」の「と」の直前まで。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls-block" aria-label="問題フィルターと操作">
+      <div>
+        <span class="control-group-label">分野で絞り込む</span>
+        <div class="filter-row" id="category-filters">
+          <button type="button" class="filter-btn is-active" data-cat="all" onclick="setCategoryFilter('all')">すべて (20)</button>
+          <button type="button" class="filter-btn" data-cat="kanji" onclick="setCategoryFilter('kanji')">漢字・語彙 (4)</button>
+          <button type="button" class="filter-btn" data-cat="grammar" onclick="setCategoryFilter('grammar')">接続詞・品詞 (4)</button>
+          <button type="button" class="filter-btn" data-cat="essay" onclick="setCategoryFilter('essay')">論理的文章 (4)</button>
+          <button type="button" class="filter-btn" data-cat="novel" onclick="setCategoryFilter('novel')">小説 (3)</button>
+          <button type="button" class="filter-btn" data-cat="kobun" onclick="setCategoryFilter('kobun')">古文・古典 (5)</button>
+        </div>
+      </div>
+
+      <div>
+        <span class="control-group-label">学習状況で絞り込む</span>
+        <div class="filter-row" id="status-filters">
+          <button type="button" class="filter-btn is-active" data-status="all" onclick="setStatusFilter('all')">すべて表示</button>
+          <button type="button" class="filter-btn" data-status="todo" onclick="setStatusFilter('todo')">未完了のみ</button>
+          <button type="button" class="filter-btn" data-status="review" onclick="setStatusFilter('review')">要復習のみ（✕・△・つまずき）</button>
+        </div>
+      </div>
+
+      <div class="utility-row">
+        <span class="visible-count" id="visible-count">表示中：20問</span>
+        <div class="utility-actions">
+          <button type="button" class="btn-outline" onclick="collapseAllSteps()">ヒント・解説・解答をすべて閉じる</button>
+          <button type="button" class="btn-outline" id="reset-all-btn" onclick="handleResetAll(this)">学習記録をリセット</button>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <div class="questions-list" id="questions-list"></div>
+      <div class="empty-state" id="empty-state">
+        <p id="empty-state-msg">該当する問題はありません。フィルター条件を切り替えてみてください。</p>
+        <div>
+          <button type="button" class="btn-primary-sm" onclick="clearAllFilters()">すべての問題を表示する</button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div>出典：松山東雲高等学校 令和9年度入試対策講座【国語】資料、令和8年度 推薦・一般入学試験国語（『宇治拾遺物語』、佐伯啓思、瀬尾まいこ）、古典の読み方・歴史的仮名遣い整理ノート</div>
+      <div>学習のヒント：まずは「1. ヒント」で解き方の着眼点を確認し、自力で考えてから「2. 詳細解説」→「3. 解答」の順に開いて自己採点しましょう。</div>
+    </footer>
+  </div>
+
+  <api-shim></api-shim>
+  <script>
+    const PASSAGES = {
+      essayA: {
+        title: `課題文A（論理的文章・論説）`,
+        source: `令和8年度 松山東雲高等学校 推薦入試 国語 大問一（佐伯啓思の文章より）`,
+        html: `先日、ある新聞の人生相談に次のような依頼が寄せられていた。<br>心理学を勉強中の十代女性からで、自分は、人間の様々な心理的反応に関心があって心理学を学んだ。心理学を勉強するとかえってイライラし、周囲への不信感が募ってくる。これでは頭がパンクすると思い、自分なりに考えた解決方法は、何も考えずに、心理学を都合のよいように利用して適当に生きていくのがよいと思うが、アドバイスをほしい、というのである。<br><u>これ</u>に対する哲学者の回答は、知識というものは、自分が生きていく道具だが、それは「善く生きる」ための道具であり、都合のよいことだけではなく、都合の悪いことも含め、考えることをあきらめずに学問や人間に向き合ってもらいたい、というようなことであった。`
+      },
+      essayB: {
+        title: `課題文B（論理的文章・情報と考える力）`,
+        source: `対策講座・国語 論理的文章演習より`,
+        html: `私たちは普段、スマートフォンや検索エンジンを使えば、知りたい情報にすぐたどり着くことができる。便利になった一方で、答えを素早く手に入れることに慣れてしまうと、自分の頭でじっくり考える時間や、疑問を抱き続ける力を<u>手放しやすくなるのではないだろうか。</u><br>もちろん、調べることや情報を集めること自体は大切である。しかし、集めた情報をそのまま正しいと思い込み、自分の体験や実感と結びつけないままにしてしまうと、<u>表面的な理解にとどまってしまう</u>。大切なのは、情報を「持つ」ことだけでなく、それを自分の中で噛み砕き、なぜそうなるのかを問い直す姿勢である。`
+      },
+      novelC: {
+        title: `課題文C（小説・部活と自分像）`,
+        source: `令和8年度 松山東雲高等学校 推薦入試 国語 大問四（瀬尾まいこの文章より）`,
+        html: `「渡部君の力がいるんだ。来てくれなきゃ、明日も明後日も来るよ。そして、毎日同じようなことを言って、渡部君を嫌な気持ちにさせてしまう。今日よりも明日、明日よりも明後日、日が経てばその分、もっと踏みこんでしまう」<br>こんなの脅しだ。こんな手を教師が使っていいのか。こんなばからしい脅しに乗ってどうする。だけど、上原の通達は何よりも効いた。<br>何度も迷って失敗して、まさに試行錯誤を繰りかえして、俺は今の俺をつかんだ。騒がずはしゃがず冷静で、音楽や美術が好きで知的であか抜けている。ハングリー精神はゼロで、無駄な努力はせず、いつも余裕が溢れている。ちゃんとなりきれているのか、これが正解なのかもわからない。だけど、こういう俺でいれば大丈夫なのだ。<br><u>それを今、崩されては困る。</u>`
+      },
+      novelD: {
+        title: `課題文D（小説・言動と内面のズレ）`,
+        source: `対策講座・国語 小説演習より`,
+        html: `「別に、気にしてないよ」と翔太は笑った。けれど、視線は机の隅から動かない。さっきの班会議で、自分の案が却下されたことをまだ引きずっているのだ。周囲が次の議題に移る中、翔太は胸の奥に <span class="q-box-blank">A</span> 感情を抱えたまま、ノートにペンを走らせた。`
+      },
+      kobunE: {
+        title: `課題文E（古文・『宇治拾遺物語』氷魚の説話）`,
+        source: `令和8年度 松山東雲高等学校 推薦入試 国語 大問五（『宇治拾遺物語』より）`,
+        html: `これも今は昔、ある僧、人のもとへ行きけり。酒などすすめけるに、氷魚（注：アユの稚魚）はじめて<u>①出できたりければ</u>、あるじ、めづらしと思ひて、もてなしけり。あるじ、ようの事ありて、内へ入りて、又<u>②出でたりけるに</u>、この氷魚の、ことのほかにすくなくなりたりければ、あるじ、<u>③いかにと思へども</u>、<u>aいふべきやう</u>もなければ、物がたりして<u>bゐたりける</u>に、この僧の鼻より氷魚の一つ、ふと出でたりければ、あるじ、<u>④あやしうおぼえて</u>、「その御鼻より氷魚の出でたるは、いかなる事にか」といひければ、<u>⑤とりもあへず</u>、「このごろの氷魚は目鼻より降り候なるぞ」といひたりければ、人みな、「は」とわらひけりとなむ。`
+      }
+    };
+
+    const CATEGORIES = [
+      { id: `kanji`, label: `漢字・語彙`, short: `漢字` },
+      { id: `grammar`, label: `接続詞・品詞`, short: `文法` },
+      { id: `essay`, label: `論理的文章`, short: `論理` },
+      { id: `novel`, label: `小説`, short: `小説` },
+      { id: `kobun`, label: `古文・古典`, short: `古文` }
+    ];
+
+    const QUESTIONS = [
+      {
+        id: `q01`,
+        num: `Q01`,
+        category: `kanji`,
+        tag: `KANJI · 読み 01`,
+        title: `漢字の読み①（誤読しやすい音読み）`,
+        prompt: `対策講座「読みの問題」より。次の――線の漢字の読みとして正しいものを、それぞれ選びなさい。<br>(1) 力を<u>誇示</u>する　(2) <u>俊敏</u>な動き`,
+        type: `sub-choice`,
+        subItems: [
+          {
+            label: `(1) 誇示`,
+            options: [
+              { key: `ア`, text: `ほじ` },
+              { key: `イ`, text: `こじ` },
+              { key: `ウ`, text: `かじ` },
+              { key: `エ`, text: `きょじ` }
+            ],
+            answerKey: `イ`
+          },
+          {
+            label: `(2) 俊敏`,
+            options: [
+              { key: `ア`, text: `いんびん` },
+              { key: `イ`, text: `じゅんびん` },
+              { key: `ウ`, text: `しゅんびん` },
+              { key: `エ`, text: `しんみん` }
+            ],
+            answerKey: `ウ`
+          }
+        ],
+        hint: `<ul><li>(1)「誇」は訓読みの「ほこる」に引っ張られず、<strong>音読み（誇張・誇大と同じ音）</strong>を思い出しましょう。</li><li>(2)「俊」は「俊才・俊足」と同じ音、「敏」は「敏感」と同じ音です。</li></ul>`,
+        explanation: `<ul><li>(1) <strong>誇示（こじ）</strong>：「ほこる」という訓読みから「ほじ」と誤読しやすい頻出語です。「誇」の音読みは「コ」で、自分の力や成果を大げさに示して誇るという意味になります。</li><li>(2) <strong>俊敏（しゅんびん）</strong>：対策講座でも誤答例「いんびん」に注意が促された語です。「俊」は「すぐれている（シュン）」、したがって「しゅんびん（動きや判断がすばやく鋭いこと）」と読みます。</li></ul>`,
+        answer: `(1) イ：こじ　／　(2) ウ：しゅんびん`,
+        traps: [
+          `訓読み「ほこる」に引っ張られて「ほじ」と読んでしまった`,
+          `「俊」の読み（しゅん）があいまいだった`
+        ]
+      },
+      {
+        id: `q02`,
+        num: `Q02`,
+        category: `kanji`,
+        tag: `KANJI · 読み 02`,
+        title: `漢字の読み②（訓読みと連濁）`,
+        prompt: `対策講座「読みの問題」より。次の――線の読みを、すべてひらがなで入力して確認しましょう。<br>(1) <u>眠気</u>を覚ます　(2) 建物を<u>壊</u>す　(3) <u>日頃</u>`,
+        type: `text-check`,
+        inputs: [
+          { id: `i1`, label: `(1) 眠気（ひらがなで入力）`, placeholder: `例：ねむけ`, acceptable: [`ねむけ`], maxLen: null },
+          { id: `i2`, label: `(2) 壊す（「こわ」または「こわす」）`, placeholder: `例：こわす`, acceptable: [`こわす`, `こわ`], maxLen: null },
+          { id: `i3`, label: `(3) 日頃（濁点に注意）`, placeholder: `例：ひごろ`, acceptable: [`ひごろ`], maxLen: null }
+        ],
+        hint: `<ul><li>(1) 音読み「みんき」ではなく、日常でよく使う<strong>和語の読み方</strong>（寒気・吐き気と同じ「〜け」）です。</li><li>(2)「破壊」の「壊」の訓読み。「壊れる（こわれる）」の他動詞です。</li><li>(3)「日」＋「頃」。2つの語がくっつくとき「ころ」が濁る（連濁）か声に出して確かめましょう。</li></ul>`,
+        explanation: `<ul><li>(1) <strong>眠気（ねむけ）</strong>：「眠い」＋「気（け）」が結びついた読み方です（寒気＝さむけ、吐き気＝はきけ と同じグループ）。</li><li>(2) <strong>壊す（こわす）</strong>：送り仮名「す」を含めて「こわす」、下線部の「壊」だけなら「こわ」です。</li><li>(3) <strong>日頃（ひごろ）</strong>：対策講座プリントの冒頭で確認された表現。「頃」が後ろにつくため濁って「ひごろ（ふだん・毎日）」と読みます。</li></ul>`,
+        answer: `(1) ねむけ　／　(2) こわす（壊＝こわ）　／　(3) ひごろ`,
+        traps: [
+          `「眠気」を音読みで「みんき」と読んでしまった`,
+          `「日頃」の濁点（ごろ）を落として「ひころ」にしてしまった`
+        ]
+      },
+      {
+        id: `q03`,
+        num: `Q03`,
+        category: `kanji`,
+        tag: `KANJI · 書き 03`,
+        title: `漢字の書き（同音異義語と送り仮名）`,
+        prompt: `対策講座「書きの問題」より。次の――線のひらがなを漢字（必要な送り仮名つき）に直して入力しましょう。<br>(1) 結果を<u>すいそく</u>する　(2) 学校に<u>きんむ</u>する　(3) 国を<u>おさ</u>める　(4) 畑を<u>たがや</u>す`,
+        type: `text-check`,
+        inputs: [
+          { id: `i1`, label: `(1) すいそく`, placeholder: `漢字2字`, acceptable: [`推測`], maxLen: null },
+          { id: `i2`, label: `(2) きんむ`, placeholder: `漢字2字`, acceptable: [`勤務`], maxLen: null },
+          { id: `i3`, label: `(3) おさめる（送り仮名も含めて入力）`, placeholder: `例：◯める`, acceptable: [`治める`], maxLen: null },
+          { id: `i4`, label: `(4) たがやす（送り仮名も含めて入力）`, placeholder: `例：◯す`, acceptable: [`耕す`], maxLen: null }
+        ],
+        hint: `<ul><li>(1)(2) 熟語の意味から漢字を組み合わせよう（「推しはかる」「勤めて務める」）。</li><li>(3)「おさめる」は同音異義語が4つ（治・収・修・納）あります。「国・水害・病」など<strong>世の中を整える</strong>漢字を選びましょう。</li><li>(4) 送り仮名に注意！余計な「や」を入れない形にしよう。</li></ul>`,
+        explanation: `<ul><li>(1) <strong>推測</strong>：「推」の右側は「隹（ふるとり・横棒4本）」です。</li><li>(2) <strong>勤務</strong>：「勤」の右側と「務」の右下に、どちらも「力」が入ります。</li><li>(3) <strong>治める</strong>：同音異義語の使い分けが重要です。「国を<strong>治</strong>める（政治を整える）」「成果を<strong>収</strong>める（手に入れる）」「学問を<strong>修</strong>める（身につける）」「税金を<strong>納</strong>める（差し出す）」。</li><li>(4) <strong>耕す</strong>：左側は「耒（すきへん：横棒3本）」に「井」。送り仮名は「す」だけなので「耕やす×」に注意しましょう。</li></ul>`,
+        answer: `(1) 推測　／　(2) 勤務　／　(3) 治める　／　(4) 耕す`,
+        traps: [
+          `「治める」を「収める・修める・納める」と取り違えた`,
+          `「耕す」の送り仮名を「耕やす」と余計につけてしまった`,
+          `「推」の横棒や「勤・務」の字形があいまいだった`
+        ]
+      },
+      {
+        id: `q04`,
+        num: `Q04`,
+        category: `kanji`,
+        tag: `VOCAB · 四字熟語 04`,
+        title: `四字熟語の1字穴埋め（過去問形式）`,
+        prompt: `令和8年度 推薦入試（大問四）と同じ出題形式です。文中の空欄に当てはまる漢字を1字ずつ答えなさい。<br>・上原は「渡部君、単 <span class="q-box-blank">A</span> 直入に言った」<br>・何度も迷って失敗して、まさに試 <span class="q-box-blank">B</span> 錯誤を繰りかえした。`,
+        type: `text-check`,
+        inputs: [
+          { id: `i1`, label: `空欄 A（単□直入）`, placeholder: `漢字1字`, acceptable: [`刀`], maxLen: null },
+          { id: `i2`, label: `空欄 B（試□錯誤）`, placeholder: `漢字1字`, acceptable: [`行`], maxLen: null }
+        ],
+        hint: `<ul><li>東雲の国語では、四字熟語のうち<strong>1字だけを四角囲みで空欄にする</strong>問題が出ます。</li><li>[A]「たんとうちょくにゅう」：一本の○○だけで敵陣へまっすぐ切り込む様子。</li><li>[B]「しこうさくご」：ためしに○○（おこな）ってみて、間違いを繰り返しながら正解を探すこと。</li></ul>`,
+        explanation: `<ul><li>[A] <strong>刀</strong>（単刀直入）：前置きを省いていきなり本題に入るという意味。「短」や「当」と書かないよう注意しましょう。</li><li>[B] <strong>行</strong>（試行錯誤）：「試して<strong>行</strong>う」から「行」が入ります。「思考」に引っ張られて「考」と書いてしまうミスが非常に多いので気をつけましょう。</li></ul>`,
+        answer: `[A] 刀（単刀直入）　／　[B] 行（試行錯誤）`,
+        traps: [
+          `「単刀直入」を「単当」や「短刀」と混同した`,
+          `「試行錯誤」の「行」を「考」と書いてしまった`
+        ]
+      },
+      {
+        id: `q05`,
+        num: `Q05`,
+        category: `grammar`,
+        tag: `GRAMMAR · 接続詞 05`,
+        title: `接続詞の文脈判断`,
+        prompt: `対策講座「2 接続詞を上手に使えるようになろう！」より。次の(1)〜(4)の（　）に入る最も適当な接続詞を選びなさい。<br>(1) 制服がかわいい。（　）東雲を受験しよう。<br>(2) 女子校に興味がある。（　）ちょっと不安もある。<br>(3) 県立を受けるか。（　）東雲を受けるか。<br>(4) 東雲を受けようと思う。（　）先生が優しそうだからだ。`,
+        type: `sub-choice`,
+        subItems: [
+          {
+            label: `(1) 制服がかわいい。（　）東雲を受験しよう。`,
+            options: [
+              { key: `ア`, text: `しかし` },
+              { key: `イ`, text: `だから` },
+              { key: `ウ`, text: `なぜなら` },
+              { key: `エ`, text: `それとも` }
+            ],
+            answerKey: `イ`
+          },
+          {
+            label: `(2) 女子校に興味がある。（　）ちょっと不安もある。`,
+            options: [
+              { key: `ア`, text: `しかし` },
+              { key: `イ`, text: `だから` },
+              { key: `ウ`, text: `なぜなら` },
+              { key: `エ`, text: `それとも` }
+            ],
+            answerKey: `ア`
+          },
+          {
+            label: `(3) 県立を受けるか。（　）東雲を受けるか。`,
+            options: [
+              { key: `ア`, text: `しかし` },
+              { key: `イ`, text: `だから` },
+              { key: `ウ`, text: `なぜなら` },
+              { key: `エ`, text: `それとも` }
+            ],
+            answerKey: `エ`
+          },
+          {
+            label: `(4) 東雲を受けようと思う。（　）先生が優しそうだからだ。`,
+            options: [
+              { key: `ア`, text: `しかし` },
+              { key: `イ`, text: `だから` },
+              { key: `ウ`, text: `なぜなら` },
+              { key: `エ`, text: `それとも` }
+            ],
+            answerKey: `ウ`
+          }
+        ],
+        hint: `<ul><li>前の文と後ろの文が<strong>①順接（原因→結果） ②逆接（＋と−） ③選択（AかBか） ④理由補足（〜からだ）</strong>のどれでつながっているか確認します。</li><li>特に(4)は、後ろの文末が「<strong>〜からだ</strong>」で終わっているのが大きな合図です。</li></ul>`,
+        explanation: `<ul><li>(1) <strong>イ（だから）</strong>：〔順接〕理由「かわいい」を受けて結論「受験しよう」へつなぎます（類語：そこで）。</li><li>(2) <strong>ア（しかし）</strong>：〔逆接〕「興味がある（＋）」と「不安もある（−）」の反対内容を結びます（類語：けれども）。</li><li>(3) <strong>エ（それとも）</strong>：〔選択〕「県立」か「東雲」かのどちらかを選ぶ関係です（類語：または）。</li><li>(4) <strong>ウ（なぜなら）</strong>：〔理由〕文末「〜だからだ」と呼応して理由を説明する接続詞です。</li></ul>`,
+        answer: `(1) イ：だから　(2) ア：しかし　(3) エ：それとも　(4) ウ：なぜなら`,
+        traps: [
+          `「だから（順接）」と「なぜなら（理由）」を逆に選んでしまった`,
+          `文末の「〜からだ」のサインを見落とした`
+        ]
+      },
+      {
+        id: `q06`,
+        num: `Q06`,
+        category: `grammar`,
+        tag: `GRAMMAR · 品詞 06`,
+        title: `副詞と連体詞の見分け方`,
+        prompt: `対策講座「3 品詞の分類はコツをつかめば簡単！（その1）」より。次の①〜④の――線の単語は、「副詞」「連体詞」のどちらですか。`,
+        type: `sub-choice`,
+        subItems: [
+          {
+            label: `① <u>まったく</u> わからない`,
+            options: [{ key: `ア`, text: `副詞` }, { key: `イ`, text: `連体詞` }],
+            answerKey: `ア`
+          },
+          {
+            label: `② <u>あの</u> ヒーロー`,
+            options: [{ key: `ア`, text: `副詞` }, { key: `イ`, text: `連体詞` }],
+            answerKey: `イ`
+          },
+          {
+            label: `③ <u>おかしな</u> 話`,
+            options: [{ key: `ア`, text: `副詞` }, { key: `イ`, text: `連体詞` }],
+            answerKey: `イ`
+          },
+          {
+            label: `④ <u>ぎっしり</u> つまっている`,
+            options: [{ key: `ア`, text: `副詞` }, { key: `イ`, text: `連体詞` }],
+            answerKey: `ア`
+          }
+        ],
+        hint: `<ul><li>見分けるポイントは<strong>「すぐ下に続く言葉の種類」</strong>だけです！</li><li>下に<strong>動詞・形容詞など（用言）</strong>が続く → <strong>副詞</strong>（例：まったく・やがて・すっかり）。</li><li>下に<strong>名詞（体言）</strong>が続く → <strong>連体詞</strong>（覚え方：<strong>た・な・か・の・る</strong>＝たいした・おかしな・かの・あの・ある）。</li></ul>`,
+        explanation: `<ul><li>① まったく（<strong>副詞</strong>）：下に「わからない（動詞＋助動詞）」が続きます。</li><li>② あの（<strong>連体詞</strong>）：下に「ヒーロー（名詞）」が続きます。覚え方「た・な・か・<strong>の</strong>・る」の仲間です。</li><li>③ おかしな（<strong>連体詞</strong>）：下に「話（名詞）」が続きます。「おかしだ×」と言い切れないので形容動詞ではなく、語尾が「な」の連体詞です。</li><li>④ ぎっしり（<strong>副詞</strong>）：下に「つまっている（動詞）」が続き、状態を表します。</li></ul>`,
+        answer: `① ア：副詞　② イ：連体詞　③ イ：連体詞　④ ア：副詞`,
+        traps: [
+          `「おかしな」を形だけで形容動詞や形容詞だと思ってしまった`,
+          `すぐ後ろの言葉が名詞か動詞かを確認しなかった`
+        ]
+      },
+      {
+        id: `q07`,
+        num: `Q07`,
+        category: `grammar`,
+        tag: `GRAMMAR · 終止形 07`,
+        title: `動詞・形容詞・形容動詞の判定`,
+        prompt: `対策講座「識別のコツ その2」より。次の(1)〜(3)の――線の単語は、動詞・形容詞・形容動詞のどれですか。終止形に直して判定しなさい。`,
+        type: `sub-choice`,
+        subItems: [
+          {
+            label: `(1) 手紙を <u>書いた</u>`,
+            options: [{ key: `ア`, text: `動詞` }, { key: `イ`, text: `形容詞` }, { key: `ウ`, text: `形容動詞` }],
+            answerKey: `ア`
+          },
+          {
+            label: `(2) 顔が <u>赤く</u> なる`,
+            options: [{ key: `ア`, text: `動詞` }, { key: `イ`, text: `形容詞` }, { key: `ウ`, text: `形容動詞` }],
+            answerKey: `イ`
+          },
+          {
+            label: `(3) <u>ふしぎな</u> 出来事`,
+            options: [{ key: `ア`, text: `動詞` }, { key: `イ`, text: `形容詞` }, { key: `ウ`, text: `形容動詞` }],
+            answerKey: `ウ`
+          }
+        ],
+        hint: `<ul><li>文中の形のまま見ないで、必ず<strong>「言い切りの形（終止形）」</strong>に戻します！</li><li>語尾が「ウ段」なら<strong>動詞</strong>、「い」なら<strong>形容詞</strong>、「だ」なら<strong>形容動詞</strong>です。</li></ul>`,
+        explanation: `<ul><li>(1) 「書いた」→「<strong>書く</strong>」（ウ段で終わる）→ <strong>ア（動詞）</strong>。※「た」は過去の助動詞。</li><li>(2) 「赤く」→「<strong>赤い</strong>」（「い」で終わる）→ <strong>イ（形容詞）</strong>。</li><li>(3) 「ふしぎな」→「<strong>ふしぎだ</strong>」（「だ」で終わる）→ <strong>ウ（形容動詞）</strong>。連体詞「大きな」は「大きだ×」と言えないのでここで区別できます。</li></ul>`,
+        answer: `(1) ア：動詞（書く）　(2) イ：形容詞（赤い）　(3) ウ：形容動詞（ふしぎだ）`,
+        traps: [
+          `「赤く」の形だけを見て品詞を迷った`,
+          `「ふしぎな」を終止形「ふしぎだ」に直さず連体詞と混同した`
+        ]
+      },
+      {
+        id: `q08`,
+        num: `Q08`,
+        category: `grammar`,
+        tag: `GRAMMAR · 総合練習 08`,
+        title: `対策講座「★練習問題★」品詞の総仕上げ`,
+        prompt: `対策講座の練習文より。次の文の①〜⑤の品詞をそれぞれ選びなさい。<br><div class="q-quote-block">「<u>①まるい</u>顔と<u>②大きな</u>目、<u>③赤い</u>ほっぺた、あんこが<u>④ぎっしり</u>つまっている顔を持つ<u>⑤あの</u>ヒーローは誰でしょう。」</div>`,
+        type: `sub-choice`,
+        subItems: [
+          {
+            label: `① まるい（顔）`,
+            options: [{ key: `ア`, text: `形容詞` }, { key: `イ`, text: `連体詞` }, { key: `ウ`, text: `副詞` }],
+            answerKey: `ア`
+          },
+          {
+            label: `② 大きな（目）`,
+            options: [{ key: `ア`, text: `形容詞` }, { key: `イ`, text: `連体詞` }, { key: `ウ`, text: `副詞` }],
+            answerKey: `イ`
+          },
+          {
+            label: `③ 赤い（ほっぺた）`,
+            options: [{ key: `ア`, text: `形容詞` }, { key: `イ`, text: `連体詞` }, { key: `ウ`, text: `副詞` }],
+            answerKey: `ア`
+          },
+          {
+            label: `④ ぎっしり（つまっている）`,
+            options: [{ key: `ア`, text: `形容詞` }, { key: `イ`, text: `連体詞` }, { key: `ウ`, text: `副詞` }],
+            answerKey: `ウ`
+          },
+          {
+            label: `⑤ あの（ヒーロー）`,
+            options: [{ key: `ア`, text: `形容詞` }, { key: `イ`, text: `連体詞` }, { key: `ウ`, text: `副詞` }],
+            answerKey: `イ`
+          }
+        ],
+        hint: `<ul><li>最大のひっかけは②「大きな」！「大きい」なら形容詞ですが、「大きな」は「大きなだ×」「大きない×」と言い切れず活用しません。</li><li>「大きな」「小さな」「おかしな」の3つは名詞の前にだけつく<strong>連体詞</strong>です。</li></ul>`,
+        explanation: `<ul><li>① まるい：終止形「まるい」→ <strong>形容詞</strong></li><li>② 大きな：活用せず、後ろの名詞「目」を修飾 → <strong>連体詞</strong>（超頻出！）</li><li>③ 赤い：終止形「赤い」→ <strong>形容詞</strong></li><li>④ ぎっしり：後ろの動詞「つまっている」を修飾 → <strong>副詞</strong></li><li>⑤ あの：活用せず、後ろの名詞「ヒーロー」を修飾 → <strong>連体詞</strong></li></ul>`,
+        answer: `① 形容詞　② 連体詞　③ 形容詞　④ 副詞　⑤ 連体詞`,
+        traps: [
+          `「大きな」を「大きい」と同じ形容詞だと誤認した`,
+          `「ぎっしり」が何を修飾しているか確認し忘れた`
+        ]
+      },
+      {
+        id: `q09`,
+        num: `Q09`,
+        category: `essay`,
+        tag: `ESSAY · 指示語 09`,
+        passageId: `essayA`,
+        passageDefaultOpen: true,
+        title: `論理的文章①：指示語「これ」の内容`,
+        prompt: `課題文A（令和8年度推薦・大問一）について、傍線「<u>これ</u>に対する哲学者の回答は〜」の「これ」が指す内容として最も適当なものを1つ選びなさい。`,
+        type: `sub-choice`,
+        subItems: [
+          {
+            label: `最も適当な選択肢`,
+            options: [
+              { key: `ア`, text: `心理学を学ぶと周囲への不信感が募ってしまうという事実。` },
+              { key: `イ`, text: `心理学を都合のよいように利用して適当に生きていくのがよいかという人生相談の依頼内容。` },
+              { key: `ウ`, text: `知識とは自分が「善く生きる」ための道具であるという哲学者の考え方。` },
+              { key: `エ`, text: `考えることをあきらめずに学問や人間に向き合いたいという十代女性の決意。` }
+            ],
+            answerKey: `イ`
+          }
+        ],
+        hint: `<ul><li>指示語「これ」は原則として<strong>すぐ前の文・段落</strong>を指します。</li><li>「<strong>何に対する『回答』なのか</strong>」を意識して、前の段落で相談者が何を尋ねたのかを確認しましょう。</li></ul>`,
+        explanation: `<ul><li>直前の段落全体で、十代女性が「心理学を都合よく利用して適当に生きていくのがよいと思うが、アドバイスをほしい」と人生相談を寄せています。哲学者の回答はそれに対する返答なので、<strong>イ</strong>が正解です。</li><li>アは相談の一部しか含んでおらず不十分、ウは「回答」そのもの、エは主語（相談者／哲学者）が逆転しています。</li></ul>`,
+        answer: `イ：心理学を都合のよいように利用して適当に生きていくのがよいかという人生相談の依頼内容。`,
+        traps: [
+          `指示語の直前の一部分（イライラ・不信感）だけを見て選んでしまった`,
+          `後ろの文の「回答」と内容が混ざってしまった`
+        ]
+      },
+      {
+        id: `q10`,
+        num: `Q10`,
+        category: `essay`,
+        tag: `ESSAY · 対比と要旨 10`,
+        passageId: `essayA`,
+        passageDefaultOpen: false,
+        title: `論理的文章②：主張の対比を読み取る`,
+        prompt: `課題文Aにおいて、十代女性が考えた「解決方法」と哲学者の「回答」との最も大きな違いとして適当なものを1つ選びなさい。`,
+        type: `sub-choice`,
+        subItems: [
+          {
+            label: `最も適当な選択肢`,
+            options: [
+              { key: `ア`, text: `女性は心理学の知識を不要だと考えているが、哲学者は専門知識を増やすこと自体が目的だと述べている。` },
+              { key: `イ`, text: `女性は周囲への不信感をなくすために他者と関わらない道を選んだが、哲学者は他者を無条件に信じるべきだと述べている。` },
+              { key: `ウ`, text: `女性は考えずに都合よく知識を利用して生きようとしたが、哲学者は都合の悪いことも含め考え続ける姿勢を大切にしている。` },
+              { key: `エ`, text: `女性は感情を抑えようとしたが、哲学者は感情よりも論理だけを優先すべきだと述べている。` }
+            ],
+            answerKey: `ウ`
+          }
+        ],
+        hint: `<ul><li>論説文では<strong>「対比（AではなくBだ）」</strong>のキーワードに注目します。</li><li>本文で繰り返されている言葉「<strong>都合のよい</strong>（⇔都合の悪い）」「<strong>何も考えずに</strong>（⇔考えることをあきらめずに）」を対比させてみましょう。</li></ul>`,
+        explanation: `<ul><li>女性は「何も考えずに、心理学を都合のよいように利用して適当に生きる」のに対し、哲学者は「都合のよいことだけではなく、都合の悪いことも含め、考えることをあきらめずに向き合う」よう述べています。よって<strong>ウ</strong>が正解です。</li><li>ア「不要」、イ「無条件に信じる」、エ「論理だけ」のように、本文に書かれていない極端な言葉が入っている選択肢は誤答の典型です。</li></ul>`,
+        answer: `ウ：女性は考えずに都合よく知識を利用して生きようとしたが、哲学者は都合の悪いことも含め考え続ける姿勢を大切にしている。`,
+        traps: [
+          `本文にない極端な言い回し（「不要」「無条件」「論理だけ」）に気づかなかった`,
+          `「都合のよい／悪い」「考える」という対比のキーワードを比べなかった`
+        ]
+      },
+      {
+        id: `q11`,
+        num: `Q11`,
+        category: `essay`,
+        tag: `ESSAY · 抜き出し 11`,
+        passageId: `essayB`,
+        passageDefaultOpen: true,
+        title: `論理的文章③：字数制限付き抜き出し`,
+        prompt: `課題文Bより。傍線「手放しやすくなるのではないだろうか。」とあるが、手放しやすくなるものは何か。文中から<strong>十五字以内</strong>で1つ抜き出して書きなさい。（※句読点も1字とする）`,
+        type: `text-check`,
+        inputs: [
+          {
+            id: `i1`,
+            label: `本文から一字一句そのまま抜き出す（15字以内）`,
+            placeholder: `15字以内で入力`,
+            acceptable: [`自分の頭でじっくり考える時間`, `疑問を抱き続ける力`],
+            maxLen: 15,
+            minLen: 1
+          }
+        ],
+        hint: `<ul><li>「<strong>何を</strong>手放しやすくなるのか」を問われているので、傍線のすぐ前にある<strong>助詞「を」</strong>を探します。</li><li>「〜時間や、〜力<strong>を</strong>手放しやすくなる」の箇所から、15字以内にぴったり収まるまとまりを1つだけ抜き出しましょう。</li></ul>`,
+        explanation: `<ul><li>傍線の直前に「自分の頭でじっくり考える時間や、疑問を抱き続ける力を」と2つの対象が並んでいます。</li><li>「自分の頭でじっくり考える時間」（14字）、または「疑問を抱き続ける力」（9字）のどちらか1つをそのまま抜き出します。</li><li>両方つなげると25字で字数オーバーになり、最後の「を」を含めると文法的に不自然になるため注意が必要です。</li></ul>`,
+        answer: `自分の頭でじっくり考える時間（14字） または 疑問を抱き続ける力（9字）`,
+        traps: [
+          `「や、」で並んだ2つを両方書いて15字を超えてしまった`,
+          `後ろの助詞「を」まで含めて抜き出してしまった`,
+          `本文の漢字・送り仮名を自分の言葉に変えてしまった`
+        ]
+      },
+      {
+        id: `q12`,
+        num: `Q12`,
+        category: `essay`,
+        tag: `ESSAY · 条件記述 12`,
+        passageId: `essayB`,
+        passageDefaultOpen: false,
+        title: `論理的文章④：理由をまとめる記述（25〜35字）`,
+        prompt: `課題文Bより。傍線「表面的な理解にとどまってしまう」について、その理由として本文で述べられていることを、文中の言葉を生かしながら<strong>二十五字以上三十五字以内</strong>で説明しなさい。（※句読点も1字とする）`,
+        type: `textarea-count`,
+        inputId: `i1`,
+        label: `理由を25字以上35字以内で書く（文末は「〜から。」など）`,
+        placeholder: `例：集めた情報をそのまま…`,
+        minLen: 25,
+        maxLen: 35,
+        hint: `<ul><li>「なぜ表面的な理解にとどまってしまうのか」の理由は、傍線の<strong>直前にある「〜てしまうと、」</strong>の文にあります。</li><li>入るべき要素は2つ：①「集めた情報をそのまま正しいと思い込む」こと、②「自分の体験や実感と結びつけない」こと。両方を30字前後にまとめよう。</li></ul>`,
+        explanation: `<ul><li>本文の「しかし、集めた情報をそのまま正しいと思い込み、自分の体験や実感と結びつけないままにしてしまうと、表面的な理解にとどまってしまう。」を根拠にします。</li><li>そのまま写すと字数オーバーになるため、「〜ままにしてしまう」などを削り、<strong>「集めた情報をそのまま正しいと思い込み、実感と結びつけないから。」（30字）</strong>のように2要素を入れて整えます。</li></ul>`,
+        answer: `解答例：集めた情報をそのまま正しいと思い込み、実感と結びつけないから。（30字）`,
+        traps: [
+          `「思い込むこと」と「体験・実感と結びつけないこと」の片方が抜けた`,
+          `25字未満、または36字以上になってしまった`,
+          `理由を聞かれているのに「〜から。」「〜ため。」で結ばなかった`
+        ]
+      },
+      {
+        id: `q13`,
+        num: `Q13`,
+        category: `novel`,
+        tag: `NOVEL · 心情根拠 13`,
+        passageId: `novelC`,
+        passageDefaultOpen: true,
+        title: `小説①：指示語と築き上げた自分像`,
+        prompt: `課題文C（令和8年度推薦・大問四）より。傍線「<u>それを今、崩されては困る。</u>」とあるが、主人公「俺（渡部君）」がこう思った理由として最も適当なものを1つ選びなさい。`,
+        type: `sub-choice`,
+        subItems: [
+          {
+            label: `最も適当な選択肢`,
+            options: [
+              { key: `ア`, text: `吹奏楽部の練習が忙しく、これ以上運動部の練習に参加する体力が残っていないから。` },
+              { key: `イ`, text: `試行錯誤の末にようやく手に入れた「冷静で余裕のある自分」のスタイルを壊したくないから。` },
+              { key: `ウ`, text: `教師の上原が駅伝の練習に厳しすぎて、毎日の指導に耐えられないと感じたから。` },
+              { key: `エ`, text: `自分が音楽や美術の才能に限界を感じており、今さら別の分野に挑戦したくないから。` }
+            ],
+            answerKey: `イ`
+          }
+        ],
+        hint: `<ul><li>指示語「それ」は、すぐ前の段落で主人公が語っている<strong>「今の俺」の姿</strong>を指しています。</li><li>「俺」はどんな人物になりきって、それをどう評価しているか（「こういう俺でいれば大丈夫なのだ」）に注目しましょう。</li></ul>`,
+        explanation: `<ul><li>直前の段落で「俺」は、何度も迷って失敗し試行錯誤してつかんだ「冷静で、知的であか抜けていて、いつも余裕が溢れている自分」について、「こういう俺でいれば大丈夫なのだ」と記しています。</li><li>その大切に保ってきた自分像を駅伝参加で崩されたくないという心理なので、<strong>イ</strong>が正解です。ア・ウ・エは本文に書かれていない勝手な推測です。</li></ul>`,
+        answer: `イ：試行錯誤の末にようやく手に入れた「冷静で余裕のある自分」のスタイルを壊したくないから。`,
+        traps: [
+          `指示語「それ」を前の段落の「今の俺」と結びつけずに考えた`,
+          `本文に書かれていない「部活が忙しいだろう」などの思い込みで選んだ`
+        ]
+      },
+      {
+        id: `q14`,
+        num: `Q14`,
+        category: `novel`,
+        tag: `NOVEL · 会話と本音 14`,
+        passageId: `novelC`,
+        passageDefaultOpen: false,
+        title: `小説②：セリフの裏にある心理の動き`,
+        prompt: `課題文Cで、上原は「来てくれなきゃ、明日も明後日も来るよ。〜もっと踏みこんでしまう」と言い、「俺」はそれを「ばからしい脅し」だと思いながらも「上原の通達は何よりも効いた」と感じています。なぜ効いたのか、最も適当なものを選びなさい。`,
+        type: `sub-choice`,
+        subItems: [
+          {
+            label: `最も適当な選択肢`,
+            options: [
+              { key: `ア`, text: `上原に毎日しつこく踏み込まれると、周囲に自分の必死さや裏の努力が知られ、保ってきた「余裕のある自分」が崩れてしまうと思ったから。` },
+              { key: `イ`, text: `教師の言うことに逆らうと、学校生活での内申や成績に影響が出ると恐れたから。` },
+              { key: `ウ`, text: `上原が本当に音楽室の楽器や備品を持ち出してしまうのではないかと心配したから。` },
+              { key: `エ`, text: `実は「俺」も最初から駅伝に出たいと思っており、誘われるのを待っていたから。` }
+            ],
+            answerKey: `ア`
+          }
+        ],
+        hint: `<ul><li>1つの段落だけで考えず、<strong>次の段落（「何度も迷って失敗して…崩されては困る」）までつなげて読む</strong>のが小説読解のコツ！</li><li>上原に「毎日来られて、もっと踏みこまれる」と、主人公が一番守りたい何が脅かされるでしょうか？</li></ul>`,
+        explanation: `<ul><li>「俺」は「無駄な努力はせず、いつも余裕が溢れている」自分を演じることで安心感を得ています。</li><li>もし上原が毎日やって来て心に「踏みこんで」くれば、無理して作ってきた「余裕のある仮面」が剥がれ、せっかくつかんだ今の自分が崩れてしまいます。だからこそ「何よりも効いた」のです。よって<strong>ア</strong>が正解です。</li></ul>`,
+        answer: `ア：上原に毎日しつこく踏み込まれると、周囲に自分の必死さや裏の努力が知られ、保ってきた「余裕のある自分」が崩れてしまうと思ったから。`,
+        traps: [
+          `「脅し」という言葉の表面だけを見て、次の段落の心理とつなげなかった`
+        ]
+      },
+      {
+        id: `q15`,
+        num: `Q15`,
+        category: `novel`,
+        tag: `NOVEL · 描写のズレ 15`,
+        passageId: `novelD`,
+        passageDefaultOpen: true,
+        title: `小説③：笑顔と行動のズレを読む`,
+        prompt: `課題文Dより。<br>(1) 文中の <span class="q-box-blank">A</span> に入る最も適当な語句を選びなさい。<br>(2) 翔太が「気にしてないよ」と笑った背景にある「引っかかっている出来事」を、文中から<strong>十五字以内</strong>で抜き出しなさい。（※句読点も1字）`,
+        type: `mixed-choice-text`,
+        subItems: [
+          {
+            label: `(1) 空欄 A に入る語句`,
+            options: [
+              { key: `ア`, text: `納得` },
+              { key: `イ`, text: `わだかまり` },
+              { key: `ウ`, text: `達成感` },
+              { key: `エ`, text: `安心` }
+            ],
+            answerKey: `イ`
+          }
+        ],
+        inputs: [
+          {
+            id: `i1`,
+            label: `(2) 引っかかっている出来事（文中から15字以内）`,
+            placeholder: `15字以内で抜き出し`,
+            acceptable: [`自分の案が却下されたこと`],
+            maxLen: 15,
+            minLen: 1
+          }
+        ],
+        hint: `<ul><li>小説の鉄則：<strong>「口で言っていること（笑顔）」と「視線・行動・心の声」のズレ（けれど）</strong>に注目！</li><li>(1)「まだ引きずっている」に合う、心の中に残るモヤモヤを表す言葉はどれ？</li><li>(2)「何を」引きずっているのか、「〜をまだ引きずっているのだ」の直前を見よう！</li></ul>`,
+        explanation: `<ul><li>(1) <strong>イ（わだかまり）</strong>：「気にしてないよ」と笑いながらも、視線が机の隅から動かず、心の中に釈然としない思いが残っている状態＝「わだかまり」が入ります。</li><li>(2) 直前の「さっきの班会議で、自分の案が却下されたことをまだ引きずっているのだ」から、15字以内に収まる核心部分「<strong>自分の案が却下されたこと</strong>」（12字）を抜き出します。「さっきの班会議で、」まで入れると21字になり字数オーバーになります。</li></ul>`,
+        answer: `(1) イ：わだかまり　／　(2) 自分の案が却下されたこと（12字）`,
+        traps: [
+          `「けれど」の前後にある笑顔と視線の矛盾を見落とした`,
+          `「さっきの班会議で、」まで抜き出して15字を超えてしまった`
+        ]
+      },
+      {
+        id: `q16`,
+        num: `Q16`,
+        category: `kobun`,
+        tag: `KOBUN · 仮名遣い 16`,
+        title: `歴史的仮名遣い①（基本の変換）`,
+        prompt: `対策講座「4 古典は音読が命！」練習問題より。次の歴史的仮名遣いを、すべてひらがなの現代仮名遣いに直して入力しなさい。`,
+        type: `text-check`,
+        inputs: [
+          { id: `i1`, label: `(1) うぐひす`, placeholder: `ひらがなで入力`, acceptable: [`うぐいす`], maxLen: null },
+          { id: `i2`, label: `(2) かへる`, placeholder: `ひらがなで入力`, acceptable: [`かえる`], maxLen: null },
+          { id: `i3`, label: `(3) おほかみ`, placeholder: `ひらがなで入力`, acceptable: [`おおかみ`], maxLen: null },
+          { id: `i4`, label: `(4) ゑしゃく`, placeholder: `ひらがなで入力`, acceptable: [`えしゃく`], maxLen: null }
+        ],
+        hint: `<ul><li>基本ルール2つで解けます！</li><li>① 語中・語尾の「<strong>は・ひ・ふ・へ・ほ</strong>」 → 「<strong>わ・い・う・え・お</strong>」</li><li>② ワ行の「<strong>ゐ・ゑ・を</strong>」 → 「<strong>い・え・お</strong>」</li><li>書いたら必ず頭の中で音読し、現代の日本語として自然か確かめよう。</li></ul>`,
+        explanation: `<ul><li>(1) うぐ<strong>ひ</strong>す → <strong>うぐいす</strong>（語中の「ひ」→「い」）</li><li>(2) か<strong>へ</strong>る → <strong>かえる</strong>（語中の「へ」→「え」）</li><li>(3) お<strong>ほ</strong>かみ → <strong>おおかみ</strong>（語中の「ほ」→「お」。「おうかみ」とは書かないので注意！）</li><li>(4) <strong>ゑ</strong>しゃく → <strong>えしゃく</strong>（「ゑ」→「え」。お辞儀や挨拶の「会釈」のこと）</li></ul>`,
+        answer: `(1) うぐいす　／　(2) かえる　／　(3) おおかみ　／　(4) えしゃく`,
+        traps: [
+          `「おほかみ」を「おうかみ」と「う」にしてしまった`,
+          `「ゑ」を「い」と混同して「いしゃく」にしてしまった`
+        ]
+      },
+      {
+        id: `q17`,
+        num: `Q17`,
+        category: `kobun`,
+        tag: `KOBUN · 仮名遣い応用 17`,
+        title: `歴史的仮名遣い②（長音と2か所変換）`,
+        prompt: `令和8年度 推薦入試（大問五）と入試頻出語より。次の傍線を、すべてひらがなの現代仮名遣いに直して入力しなさい。`,
+        type: `text-check`,
+        inputs: [
+          { id: `i1`, label: `(1) いふべきやう（推薦・大問五）`, placeholder: `ひらがなで入力`, acceptable: [`いうべきよう`], maxLen: null },
+          { id: `i2`, label: `(2) ゐたりける（推薦・大問五）`, placeholder: `ひらがなで入力`, acceptable: [`いたりける`], maxLen: null },
+          { id: `i3`, label: `(3) けふ（今日）`, placeholder: `ひらがなで入力`, acceptable: [`きょう`], maxLen: null },
+          { id: `i4`, label: `(4) かはづ（蛙）`, placeholder: `ひらがなで入力`, acceptable: [`かわず`], maxLen: null }
+        ],
+        hint: `<ul><li>「う・ふ」が絡むルール：① 動詞の語尾「いふ」は「いう」、②「〜やう」は「<strong>〜よう</strong>」、③ エ段＋う／ふ（けふ→けう）は「<strong>〜ょう</strong>」（きょう）！</li><li>(1)と(4)は<strong>直す場所が2か所</strong>あります。1か所直しただけで終わりにせず、1字ずつ最後まで確かめよう！</li></ul>`,
+        explanation: `<ul><li>(1) <strong>いうべきよう</strong>：「い<strong>ふ</strong>」→「い<strong>う</strong>」と、「<strong>やう</strong>」→「<strong>よう</strong>」の2か所を直します。</li><li>(2) <strong>いたりける</strong>：「<strong>ゐ</strong>」→「<strong>い</strong>」に直します。</li><li>(3) <strong>きょう</strong>：「けふ」→「けう」→エ段＋う＝「<strong>きょう</strong>」（「てふ→ちょう」と同じ規則）。</li><li>(4) <strong>かわず</strong>：語中の「は」→「わ」だけでなく、最後の「<strong>づ</strong>」→「<strong>ず</strong>」の2か所を直します。</li></ul>`,
+        answer: `(1) いうべきよう　／　(2) いたりける　／　(3) きょう　／　(4) かわず`,
+        traps: [
+          `「いふべきやう」や「かはづ」で1か所だけ直して2か所目を忘れた`,
+          `「けふ」を「けう」のまま止めて「きょう」に直さなかった`
+        ]
+      },
+      {
+        id: `q18`,
+        num: `Q18`,
+        category: `kobun`,
+        tag: `KOBUN · 主語判別 18`,
+        passageId: `kobunE`,
+        passageDefaultOpen: true,
+        title: `古文①：省略された主語を見抜く`,
+        prompt: `課題文E（令和8年度推薦・大問五『宇治拾遺物語』）について、傍線①「出できたりければ」、②「出でたりけるに」の主語をそれぞれ選びなさい。`,
+        type: `sub-choice`,
+        subItems: [
+          {
+            label: `① 出できたりければ`,
+            options: [
+              { key: `ア`, text: `あるじ` },
+              { key: `イ`, text: `僧` },
+              { key: `ウ`, text: `客人たち` },
+              { key: `エ`, text: `氷魚` }
+            ],
+            answerKey: `エ`
+          },
+          {
+            label: `② 出でたりけるに`,
+            options: [
+              { key: `ア`, text: `あるじ` },
+              { key: `イ`, text: `僧` },
+              { key: `ウ`, text: `客人たち` },
+              { key: `エ`, text: `氷魚` }
+            ],
+            answerKey: `ア`
+          }
+        ],
+        hint: `<ul><li>古文では主語がよく省略されますが、<strong>直前の名詞・人物</strong>と<strong>動作の意味（誰が／何が出てきたのか）</strong>を合わせれば必ず判別できます。</li><li>①「氷魚はじめて〜」に続く動詞。「珍しいと思ってもてなした」ものといえば？</li><li>②「あるじ、ようの事ありて、内へ入りて、又〜」。奥の部屋に入って、再び座敷に出てきたのは誰？</li></ul>`,
+        explanation: `<ul><li>① <strong>エ（氷魚）</strong>：「氷魚はじめて出できたりければ」＝「ちょうど氷魚が出てきたので（旬の珍しい魚として食膳に出たので）」。直前の「氷魚」が主語です。</li><li>② <strong>ア（あるじ）</strong>：「あるじ、ようの事ありて、内へ入りて、又出でたりけるに」＝「主人が用事で奥に入り、再び出てきたところ」。「あるじ」の行動が連続しています。</li></ul>`,
+        answer: `① エ：氷魚　／　② ア：あるじ`,
+        traps: [
+          `「あるじ」の家の話なので①も「あるじ」だと思い込んでしまった`,
+          `動作（出る）の直前にある人物やモノを確認しなかった`
+        ]
+      },
+      {
+        id: `q19`,
+        num: `Q19`,
+        category: `kobun`,
+        tag: `KOBUN · 単語と訳 19`,
+        passageId: `kobunE`,
+        passageDefaultOpen: false,
+        title: `古文②：頻出古文単語と理由の現代語訳`,
+        prompt: `課題文Eについて答えなさい。<br>(1) 傍線⑤「<u>とりもあへず</u>」の文中での意味を選びなさい。<br>(2) 傍線④「<u>あやしうおぼえて</u>」は、あるじの不思議に思う気持ちを表している。あるじは何を不思議に思ったのか、<strong>十五字以内の現代語</strong>で書きなさい。`,
+        type: `mixed-choice-text`,
+        subItems: [
+          {
+            label: `(1) 「とりもあへず」の意味`,
+            options: [
+              { key: `ア`, text: `まず最初に` },
+              { key: `イ`, text: `即座に` },
+              { key: `ウ`, text: `適当に` },
+              { key: `エ`, text: `簡単に` }
+            ],
+            answerKey: `イ`
+          }
+        ],
+        inputs: [
+          {
+            id: `i1`,
+            label: `(2) 不思議に思ったこと（15字以内の現代語）`,
+            placeholder: `例：僧の鼻から…（15字以内）`,
+            acceptable: [`僧の鼻から氷魚が出たこと。`, `僧の鼻から氷魚が出たこと`],
+            maxLen: 15,
+            minLen: 1
+          }
+        ],
+        hint: `<ul><li>(1) 主人から「どうして鼻から氷魚が出ているのか」と問われた僧が、間髪入れずに言い訳を返した場面をイメージしよう（現代語の「とりあえず」と意味が違う超頻出古語！）。</li><li>(2) 「あやし（不思議だ）」の<strong>すぐ前の文</strong>（「この僧の鼻より氷魚の一つ、ふと出でたりければ」）を15字以内の現代語に直します。「誰の」を落とさないのがコツ！</li></ul>`,
+        explanation: `<ul><li>(1) <strong>イ（即座に）</strong>：「とりもあへず」は「すぐさま・とっさに・その場で即座に」という意味です。「とりあえず（まず最初に）」とは違うので要注意です。</li><li>(2) 直前の「この僧の鼻より氷魚の一つ、ふと出でたりければ」を現代語にします。「<strong>僧の鼻から氷魚が出たこと。</strong>」（13字）と書けば、「誰の鼻から・何が出たか」が漏れなく15字以内に収まります。</li></ul>`,
+        answer: `(1) イ：即座に　／　(2) 解答例：僧の鼻から氷魚が出たこと。（13字）`,
+        traps: [
+          `「とりもあへず」を現代語の「とりあえず（まず最初に）」と混同した`,
+          `15字記述で「僧の」を書き落としたり、16字以上になった`
+        ]
+      },
+      {
+        id: `q20`,
+        num: `Q20`,
+        category: `kobun`,
+        tag: `KOBUN · 会話文と文法 20`,
+        passageId: `kobunE`,
+        passageDefaultOpen: false,
+        title: `古文③：会話文の抜き出し＆係り結び`,
+        prompt: `課題文Eについて答えなさい。<br>(1) 文中にある「あるじの言葉」と「僧の言葉」をそれぞれ抜き出し、<strong>最初と最後の4字</strong>を本文のまま書きなさい。（※引用の「と」は含めない）<br>(2) 本文末尾「人みな、『は』とわらひけりとな<u>む</u>。」の係助詞「なむ」の結び（省略された文末）は何形になりますか。`,
+        type: `mixed-text-choice`,
+        inputs: [
+          { id: `i1`, label: `あるじの言葉・最初の4字`, placeholder: `4字`, acceptable: [`その御鼻`], maxLen: 4, minLen: 4 },
+          { id: `i2`, label: `あるじの言葉・最後の4字`, placeholder: `4字`, acceptable: [`る事にか`], maxLen: 4, minLen: 4 },
+          { id: `i3`, label: `僧の言葉・最初の4字`, placeholder: `4字`, acceptable: [`このごろ`], maxLen: 4, minLen: 4 },
+          { id: `i4`, label: `僧の言葉・最後の4字`, placeholder: `4字`, acceptable: [`候なるぞ`], maxLen: 4, minLen: 4 }
+        ],
+        subItems: [
+          {
+            label: `(2) 係助詞「なむ」に対する結びの活用形`,
+            options: [
+              { key: `ア`, text: `未然形` },
+              { key: `イ`, text: `連用形` },
+              { key: `ウ`, text: `連体形` },
+              { key: `エ`, text: `已然形` }
+            ],
+            answerKey: `ウ`
+          }
+        ],
+        hint: `<ul><li>(1) 古文の本文にはカギ括弧「　」がありません。会話の終わりを探す最大の目印は<strong>「〜と いひければ（と言ったので）」の「と」の直前</strong>です！漢字も1文字として数え、句読点は除いて4字ずつ取り出そう。</li><li>(2) 係り結びの法則：「<strong>ぞ・なむ・や・か → ？形</strong>」「こそ → 已然形」。</li></ul>`,
+        explanation: `<ul><li>(1) 発言の終わりの「と」の直前までが会話文です。<ul><li>あるじ：「<strong>その御鼻</strong>より氷魚の出でたるは、いかな<strong>る事にか</strong>」（と いひければ）→ 最初：<strong>その御鼻</strong> ／ 最後：<strong>る事にか</strong></li><li>僧：「<strong>このごろ</strong>の氷魚は目鼻より降り<strong>候なるぞ</strong>」（と いひたりければ）→ 最初：<strong>このごろ</strong> ／ 最後：<strong>候なるぞ</strong>（「候」も漢字1字で数えます）</li></ul></li><li>(2) <strong>ウ（連体形）</strong>：「ぞ・なむ（強調）」「や・か（疑問・反語）」の結びは<strong>連体形</strong>、「こそ（強調）」の結びは<strong>已然形</strong>です。末尾の「〜となむ。」は下に「語り伝へたる（連体形）」が省略された定型です。</li></ul>`,
+        answer: `(1) あるじ：その御鼻 〜 る事にか ／ 僧：このごろ 〜 候なるぞ　／　(2) ウ：連体形`,
+        traps: [
+          `会話文の後ろの「と」まで文字数に含めてしまった`,
+          `漢字「御」「事」「候」の文字数を数え間違えた`,
+          `「なむ（連体形）」と「こそ（已然形）」を取り違えた`
+        ]
+      }
+    ];
+
+    const DEFAULT_STATE = {
+      categoryFilter: `all`,
+      statusFilter: `all`,
+      handbookOpen: false,
+      answers: {},
+      textInputs: {},
+      grades: {},
+      traps: {},
+      openSteps: {},
+      openPassages: {}
+    };
+
+    let appState = JSON.parse(JSON.stringify(DEFAULT_STATE));
+
+    function cloneState(obj) {
+      return JSON.parse(JSON.stringify(obj));
+    }
+
+    async function loadAppState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            appState = Object.assign(cloneState(DEFAULT_STATE), saved);
+            if (!appState.answers) appState.answers = {};
+            if (!appState.textInputs) appState.textInputs = {};
+            if (!appState.grades) appState.grades = {};
+            if (!appState.traps) appState.traps = {};
+            if (!appState.openSteps) appState.openSteps = {};
+            if (!appState.openPassages) appState.openPassages = {};
+          }
+        }
+      } catch (e) {
+        // Fallback silently to default state
+      }
+    }
+
+    async function persistAppState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+          await window.notebookAppApi.setAppState(appState);
+        }
+      } catch (e) {
+        // Ignore persistence errors in non-host environments
+      }
+    }
+
+    function normalizeText(str) {
+      return (str || ``).replace(/\s+/g, ``).trim();
+    }
+
+    function hasAnyTrap(qId) {
+      const t = appState.traps[qId];
+      if (!t) return false;
+      return Object.keys(t).some(function (k) { return t[k] === true; });
+    }
+
+    function countAllTraps() {
+      let total = 0;
+      QUESTIONS.forEach(function (q) {
+        const t = appState.traps[q.id];
+        if (!t) return;
+        Object.keys(t).forEach(function (k) {
+          if (t[k] === true) total += 1;
+        });
+      });
+      return total;
+    }
+
+    function isQuestionNeedsReview(qId) {
+      const g = appState.grades[qId];
+      return g === `ng` || g === `partial` || hasAnyTrap(qId);
+    }
+
+    function isQuestionVisible(q) {
+      if (appState.categoryFilter !== `all` && q.category !== appState.categoryFilter) {
+        return false;
+      }
+      if (appState.statusFilter === `todo`) {
+        return !appState.grades[q.id];
+      }
+      if (appState.statusFilter === `review`) {
+        return isQuestionNeedsReview(q.id);
+      }
+      return true;
+    }
+
+    function isStepOpen(qId, stepName) {
+      return !!(appState.openSteps[qId] && appState.openSteps[qId][stepName]);
+    }
+
+    function isPassageOpen(q) {
+      if (!q.passageId) return false;
+      if (appState.openPassages.hasOwnProperty(q.id)) {
+        return !!appState.openPassages[q.id];
+      }
+      return !!q.passageDefaultOpen;
+    }
+
+    function renderPassageHtml(q) {
+      if (!q.passageId || !PASSAGES[q.passageId]) return ``;
+      const p = PASSAGES[q.passageId];
+      const open = isPassageOpen(q);
+      return `
+        <div class="passage-wrap">
+          <button type="button" class="passage-toggle-btn" onclick="togglePassage('${q.id}')">
+            <span>${p.title}</span>
+            <span>${open ? `▲ 閉じる` : `▼ 課題文を読む`}</span>
+          </button>
+          <div class="passage-box ${open ? `is-open` : ``}" id="passage-${q.id}">
+            ${p.html}
+            <span class="passage-source">出典：${p.source}</span>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderSubChoicesHtml(q) {
+      if (!q.subItems || q.subItems.length === 0) return ``;
+      return q.subItems.map(function (sub, sIdx) {
+        const selectedKey = appState.answers[q.id] ? appState.answers[q.id][sIdx] : null;
+        const twoCol = sub.options.length <= 3 ? `two-col` : ``;
+        const buttonsHtml = sub.options.map(function (opt) {
+          let stateClass = ``;
+          if (selectedKey === opt.key) {
+            stateClass = opt.key === sub.answerKey ? `is-correct` : `is-wrong`;
+          }
+          return `
+            <button type="button" class="choice-btn ${stateClass}" onclick="selectChoice('${q.id}', ${sIdx}, '${opt.key}')">
+              <span class="choice-prefix">${opt.key}</span>
+              <span>${opt.text}</span>
+            </button>
+          `;
+        }).join(``);
+
+        let feedbackHtml = ``;
+        if (selectedKey) {
+          if (selectedKey === sub.answerKey) {
+            feedbackHtml = `<div class="instant-feedback is-visible is-ok">〇 正解です（${sub.answerKey}）</div>`;
+          } else {
+            feedbackHtml = `<div class="instant-feedback is-visible is-ng">✕ 選択：${selectedKey}（ヒントや解説で根拠を確認しましょう）</div>`;
+          }
+        }
+
+        return `
+          <div class="sub-item">
+            <div class="sub-label">${sub.label}</div>
+            <div class="choice-grid ${twoCol}">${buttonsHtml}</div>
+            ${feedbackHtml}
+          </div>
+        `;
+      }).join(``);
+    }
+
+    function renderInputsHtml(q) {
+      if (!q.inputs || q.inputs.length === 0) return ``;
+      const stored = appState.textInputs[q.id] || {};
+      const fieldsHtml = q.inputs.map(function (inp) {
+        const val = stored[inp.id] || ``;
+        let counterHtml = ``;
+        if (inp.maxLen) {
+          const len = val.length;
+          const isOver = len > inp.maxLen || (inp.minLen && len > 0 && len < inp.minLen);
+          const rangeText = inp.minLen && inp.minLen !== inp.maxLen
+            ? `${inp.minLen}〜${inp.maxLen}字`
+            : `${inp.maxLen}字以内`;
+          counterHtml = `<span class="char-counter ${isOver ? `is-over` : ``}" id="counter-${q.id}-${inp.id}">現在 ${len} 字 / ${rangeText}</span>`;
+        }
+        return `
+          <div class="input-field-group">
+            <label class="input-label" for="input-${q.id}-${inp.id}">
+              <span>${inp.label}</span>
+              ${counterHtml}
+            </label>
+            <input
+              type="text"
+              class="text-input"
+              id="input-${q.id}-${inp.id}"
+              value="${val.replace(/"/g, `&quot;`)}"
+              placeholder="${inp.placeholder}"
+              oninput="onTextInputChange('${q.id}', '${inp.id}', this.value, ${inp.minLen || 0}, ${inp.maxLen || 0})"
+            >
+          </div>
+        `;
+      }).join(``);
+
+      return `
+        <div class="sub-item">
+          ${fieldsHtml}
+          <div class="check-input-row">
+            <button type="button" class="btn-primary-sm" onclick="checkTextInputs('${q.id}')">入力をチェック（即時判定）</button>
+            <span class="instant-feedback" id="input-fb-${q.id}"></span>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderTextareaHtml(q) {
+      if (q.type !== `textarea-count`) return ``;
+      const stored = appState.textInputs[q.id] || {};
+      const val = stored[q.inputId] || ``;
+      const len = val.length;
+      const isInvalid = len > 0 && (len < q.minLen || len > q.maxLen);
+      return `
+        <div class="input-field-group">
+          <label class="input-label" for="input-${q.id}-${q.inputId}">
+            <span>${q.label}</span>
+            <span class="char-counter ${isInvalid ? `is-over` : ``}" id="counter-${q.id}-${q.inputId}">現在 ${len} 字 / ${q.minLen}〜${q.maxLen}字（句読点含む）</span>
+          </label>
+          <textarea
+            class="text-area"
+            id="input-${q.id}-${q.inputId}"
+            placeholder="${q.placeholder}"
+            oninput="onTextInputChange('${q.id}', '${q.inputId}', this.value, ${q.minLen}, ${q.maxLen})"
+          >${val}</textarea>
+        </div>
+      `;
+    }
+
+    function getStatusBadgeHtml(qId) {
+      const g = appState.grades[qId];
+      if (g === `ok`) return `<span class="q-status-badge status-ok">〇 正解</span>`;
+      if (g === `partial`) return `<span class="q-status-badge status-partial">△ あと少し</span>`;
+      if (g === `ng`) return `<span class="q-status-badge status-ng">✕ 要復習</span>`;
+      return `<span class="q-status-badge">未採点</span>`;
+    }
+
+    function renderQuestions() {
+      const container = document.getElementById(`questions-list`);
+      const emptyEl = document.getElementById(`empty-state`);
+      const countEl = document.getElementById(`visible-count`);
+      if (!container || !emptyEl || !countEl) return;
+
+      const visibleQuestions = QUESTIONS.filter(isQuestionVisible);
+      countEl.textContent = `表示中：${visibleQuestions.length}問 / 全${QUESTIONS.length}問`;
+
+      if (visibleQuestions.length === 0) {
+        container.innerHTML = ``;
+        emptyEl.classList.add(`is-visible`);
+        return;
+      }
+
+      emptyEl.classList.remove(`is-visible`);
+
+      container.innerHTML = visibleQuestions.map(function (q) {
+        const catObj = CATEGORIES.find(function (c) { return c.id === q.category; });
+        const catLabel = catObj ? catObj.label : q.category;
+        const weakHtml = hasAnyTrap(q.id) ? `<span class="q-weak-flag">★ つまずき記録あり</span>` : ``;
+        const hintOpen = isStepOpen(q.id, `hint`);
+        const expOpen = isStepOpen(q.id, `exp`);
+        const ansOpen = isStepOpen(q.id, `ans`);
+        const grade = appState.grades[q.id] || ``;
+        const trapMap = appState.traps[q.id] || {};
+
+        const trapsHtml = q.traps.map(function (tText, tIdx) {
+          const checked = trapMap[tIdx] ? `checked` : ``;
+          return `
+            <label class="trap-item">
+              <input type="checkbox" ${checked} onchange="toggleTrap('${q.id}', ${tIdx}, this.checked)">
+              <span>${tText}</span>
+            </label>
+          `;
+        }).join(``);
+
+        return `
+          <article class="q-card" id="card-${q.id}">
+            <div class="q-card-header">
+              <div class="q-meta-left">
+                <span class="q-id-badge">${q.tag}</span>
+                <span class="q-cat-tag">${catLabel}</span>
+                ${getStatusBadgeHtml(q.id)}
+              </div>
+              ${weakHtml}
+            </div>
+
+            ${renderPassageHtml(q)}
+
+            <p class="q-prompt">${q.prompt}</p>
+
+            <div class="interaction-area">
+              ${renderSubChoicesHtml(q)}
+              ${renderInputsHtml(q)}
+              ${renderTextareaHtml(q)}
+            </div>
+
+            <div class="steps-container">
+              <div class="step-btn-row">
+                <button type="button" class="step-toggle step-hint ${hintOpen ? `is-open` : ``}" onclick="toggleStep('${q.id}', 'hint')">
+                  <span class="step-toggle-kicker">STEP 01 · HINT</span>
+                  <span>${hintOpen ? `▲ ヒントを閉じる` : `▼ 1. ヒントを見る`}</span>
+                </button>
+                <button type="button" class="step-toggle step-exp ${expOpen ? `is-open` : ``}" onclick="toggleStep('${q.id}', 'exp')">
+                  <span class="step-toggle-kicker">STEP 02 · PROCESS</span>
+                  <span>${expOpen ? `▲ 詳細解説を閉じる` : `▼ 2. 詳細解説を見る`}</span>
+                </button>
+                <button type="button" class="step-toggle step-ans ${ansOpen ? `is-open` : ``}" onclick="toggleStep('${q.id}', 'ans')">
+                  <span class="step-toggle-kicker">STEP 03 · ANSWER</span>
+                  <span>${ansOpen ? `▲ 解答を閉じる` : `▼ 3. 解答を見る`}</span>
+                </button>
+              </div>
+
+              <div class="step-panel step-panel-hint ${hintOpen ? `is-open` : ``}">
+                <div class="step-panel-title">STEP 01｜ヒント（解き方の着眼点）</div>
+                ${q.hint}
+              </div>
+
+              <div class="step-panel step-panel-exp ${expOpen ? `is-open` : ``}">
+                <div class="step-panel-title">STEP 02｜詳細解説（思考プロセスと根拠）</div>
+                ${q.explanation}
+              </div>
+
+              <div class="step-panel step-panel-ans ${ansOpen ? `is-open` : ``}">
+                <div class="step-panel-title">STEP 03｜模範解答</div>
+                <p class="ans-highlight">${q.answer}</p>
+              </div>
+            </div>
+
+            <div class="review-footer">
+              <div class="self-grade-row">
+                <span class="self-grade-label">即時自己採点：</span>
+                <div class="grade-btn-group">
+                  <button type="button" class="grade-btn grade-ok ${grade === `ok` ? `is-active` : ``}" onclick="setGrade('${q.id}', 'ok')">〇 正解</button>
+                  <button type="button" class="grade-btn grade-partial ${grade === `partial` ? `is-active` : ``}" onclick="setGrade('${q.id}', 'partial')">△ あと少し</button>
+                  <button type="button" class="grade-btn grade-ng ${grade === `ng` ? `is-active` : ``}" onclick="setGrade('${q.id}', 'ng')">✕ 要復習</button>
+                </div>
+              </div>
+
+              <div class="trap-box">
+                <div class="trap-title">つまずきやすい部分チェック（当てはまる項目にチェックを入れると「要復習」に自動で集まります）</div>
+                <div class="trap-list">
+                  ${trapsHtml}
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join(``);
+    }
+
+    function updateDashboard() {
+      const total = QUESTIONS.length;
+      let doneCount = 0;
+      let okCount = 0;
+      let reviewCount = 0;
+
+      QUESTIONS.forEach(function (q) {
+        const g = appState.grades[q.id];
+        if (g) doneCount += 1;
+        if (g === `ok`) okCount += 1;
+        if (isQuestionNeedsReview(q.id)) reviewCount += 1;
+      });
+
+      const trapTotal = countAllTraps();
+      const rate = doneCount > 0 ? Math.round((okCount / doneCount) * 100) : null;
+      const pct = Math.round((doneCount / total) * 100);
+
+      const doneEl = document.getElementById(`stat-done`);
+      const correctEl = document.getElementById(`stat-correct`);
+      const rateEl = document.getElementById(`stat-rate`);
+      const reviewEl = document.getElementById(`stat-review`);
+      const trapsEl = document.getElementById(`stat-traps`);
+      const barEl = document.getElementById(`progress-bar-fill`);
+      const summaryEl = document.getElementById(`progress-summary-text`);
+      const catRowEl = document.getElementById(`cat-mastery-row`);
+
+      if (doneEl) doneEl.textContent = `${doneCount} / ${total}`;
+      if (correctEl) correctEl.textContent = `${okCount}問`;
+      if (rateEl) rateEl.textContent = rate !== null ? `正答率 ${rate}%` : `正答率 --%`;
+      if (reviewEl) reviewEl.textContent = `${reviewCount}問`;
+      if (trapsEl) trapsEl.textContent = `つまずき ${trapTotal}件`;
+      if (barEl) barEl.style.width = `${pct}%`;
+
+      if (summaryEl) {
+        if (doneCount === 0) {
+          summaryEl.textContent = `全体の進捗：まずは第1問から、ヒントを活用して解いてみましょう。`;
+        } else if (doneCount < total) {
+          summaryEl.textContent = `全体の進捗：${pct}% 完了（${doneCount}/${total}問 自己採点済み）`;
+        } else {
+          summaryEl.textContent = `全20問完了！ 要復習（${reviewCount}問）のつまずき箇所を仕上げましょう。`;
+        }
+      }
+
+      if (catRowEl) {
+        catRowEl.innerHTML = CATEGORIES.map(function (cat) {
+          const catQs = QUESTIONS.filter(function (q) { return q.category === cat.id; });
+          const catDone = catQs.filter(function (q) { return !!appState.grades[q.id]; }).length;
+          const catPct = catQs.length > 0 ? Math.round((catDone / catQs.length) * 100) : 0;
+          return `
+            <div class="cat-mini">
+              <div class="cat-mini-label">${cat.short} ${catDone}/${catQs.length}</div>
+              <div class="cat-mini-bar"><div class="cat-mini-fill" style="width:${catPct}%"></div></div>
+            </div>
+          `;
+        }).join(``);
+      }
+    }
+
+    function updateFilterButtonsUI() {
+      const catBtns = document.querySelectorAll(`#category-filters .filter-btn`);
+      catBtns.forEach(function (btn) {
+        if (btn.dataset.cat === appState.categoryFilter) {
+          btn.classList.add(`is-active`);
+        } else {
+          btn.classList.remove(`is-active`);
+        }
+      });
+
+      const statusBtns = document.querySelectorAll(`#status-filters .filter-btn`);
+      statusBtns.forEach(function (btn) {
+        if (btn.dataset.status === appState.statusFilter) {
+          btn.classList.add(`is-active`);
+        } else {
+          btn.classList.remove(`is-active`);
+        }
+      });
+    }
+
+    function updateHandbookUI() {
+      const body = document.getElementById(`handbook-body`);
+      const icon = document.getElementById(`handbook-toggle-icon`);
+      if (!body || !icon) return;
+      if (appState.handbookOpen) {
+        body.classList.add(`is-open`);
+        icon.textContent = `− 閉じる`;
+      } else {
+        body.classList.remove(`is-open`);
+        icon.textContent = `＋ 開く`;
+      }
+    }
+
+    function toggleHandbook() {
+      appState.handbookOpen = !appState.handbookOpen;
+      updateHandbookUI();
+      persistAppState();
+    }
+
+    function setCategoryFilter(cat) {
+      appState.categoryFilter = cat;
+      updateFilterButtonsUI();
+      renderQuestions();
+      persistAppState();
+    }
+
+    function setStatusFilter(st) {
+      appState.statusFilter = st;
+      updateFilterButtonsUI();
+      renderQuestions();
+      persistAppState();
+    }
+
+    function clearAllFilters() {
+      appState.categoryFilter = `all`;
+      appState.statusFilter = `all`;
+      updateFilterButtonsUI();
+      renderQuestions();
+      persistAppState();
+    }
+
+    function togglePassage(qId) {
+      const q = QUESTIONS.find(function (item) { return item.id === qId; });
+      if (!q) return;
+      const next = !isPassageOpen(q);
+      appState.openPassages[qId] = next;
+      const box = document.getElementById(`passage-${qId}`);
+      if (box) {
+        renderQuestions();
+      }
+      persistAppState();
+    }
+
+    function toggleStep(qId, stepName) {
+      if (!appState.openSteps[qId]) appState.openSteps[qId] = {};
+      appState.openSteps[qId][stepName] = !appState.openSteps[qId][stepName];
+      renderQuestions();
+      persistAppState();
+    }
+
+    function collapseAllSteps() {
+      appState.openSteps = {};
+      renderQuestions();
+      persistAppState();
+    }
+
+    function selectChoice(qId, subIdx, key) {
+      if (!appState.answers[qId]) appState.answers[qId] = {};
+      appState.answers[qId][subIdx] = key;
+
+      const q = QUESTIONS.find(function (item) { return item.id === qId; });
+      if (q && q.subItems && (!q.inputs || q.inputs.length === 0)) {
+        const allAnswered = q.subItems.every(function (sub, idx) {
+          return !!appState.answers[qId][idx];
+        });
+        if (allAnswered) {
+          const allCorrect = q.subItems.every(function (sub, idx) {
+            return appState.answers[qId][idx] === sub.answerKey;
+          });
+          appState.grades[qId] = allCorrect ? `ok` : `ng`;
+        }
+      }
+
+      updateDashboard();
+      renderQuestions();
+      persistAppState();
+    }
+
+    function onTextInputChange(qId, inputId, val, minLen, maxLen) {
+      if (!appState.textInputs[qId]) appState.textInputs[qId] = {};
+      appState.textInputs[qId][inputId] = val;
+
+      if (maxLen > 0) {
+        const counter = document.getElementById(`counter-${qId}-${inputId}`);
+        if (counter) {
+          const len = val.length;
+          const isOver = len > maxLen || (minLen > 0 && len > 0 && len < minLen);
+          const rangeText = minLen > 0 && minLen !== maxLen ? `${minLen}〜${maxLen}字` : `${maxLen}字以内`;
+          counter.textContent = `現在 ${len} 字 / ${rangeText}`;
+          if (isOver) {
+            counter.classList.add(`is-over`);
+          } else {
+            counter.classList.remove(`is-over`);
+          }
+        }
+      }
+      persistAppState();
+    }
+
+    function checkTextInputs(qId) {
+      const q = QUESTIONS.find(function (item) { return item.id === qId; });
+      if (!q || !q.inputs) return;
+      const stored = appState.textInputs[qId] || {};
+      const fb = document.getElementById(`input-fb-${qId}`);
+      if (!fb) return;
+
+      let filledCount = 0;
+      let matchCount = 0;
+      q.inputs.forEach(function (inp) {
+        const val = normalizeText(stored[inp.id] || ``);
+        if (val.length > 0) filledCount += 1;
+        const matched = inp.acceptable.some(function (acc) {
+          return normalizeText(acc) === val;
+        });
+        if (matched) matchCount += 1;
+      });
+
+      fb.classList.remove(`is-ok`, `is-ng`);
+      fb.classList.add(`is-visible`);
+
+      if (filledCount === 0) {
+        fb.classList.add(`is-ng`);
+        fb.textContent = `解答欄に入力してからチェックしてください。`;
+        return;
+      }
+
+      if (matchCount === q.inputs.length) {
+        fb.classList.add(`is-ok`);
+        fb.textContent = `〇 すべて正解です！詳細解説で根拠も確認しましょう。`;
+        if (!q.subItems || q.subItems.length === 0) {
+          appState.grades[qId] = `ok`;
+          updateDashboard();
+          const card = document.getElementById(`card-${qId}`);
+          if (card) {
+            const badge = card.querySelector(`.q-status-badge`);
+            if (badge) {
+              badge.className = `q-status-badge status-ok`;
+              badge.textContent = `〇 正解`;
+            }
+          }
+        }
+      } else {
+        fb.classList.add(`is-ng`);
+        fb.textContent = `${q.inputs.length}問中 ${matchCount}問一致。ヒント・詳細解説で確認してみましょう。`;
+      }
+      persistAppState();
+    }
+
+    function setGrade(qId, gradeVal) {
+      if (appState.grades[qId] === gradeVal) {
+        delete appState.grades[qId];
+      } else {
+        appState.grades[qId] = gradeVal;
+      }
+      updateDashboard();
+      renderQuestions();
+      persistAppState();
+    }
+
+    function toggleTrap(qId, trapIdx, isChecked) {
+      if (!appState.traps[qId]) appState.traps[qId] = {};
+      appState.traps[qId][trapIdx] = isChecked;
+      updateDashboard();
+      renderQuestions();
+      persistAppState();
+    }
+
+    function handleResetAll(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.classList.add(`is-armed`);
+        btn.textContent = `本当にリセットする（再タップ）`;
+        setTimeout(function () {
+          if (btn.dataset.armed === `true`) {
+            btn.dataset.armed = `false`;
+            btn.classList.remove(`is-armed`);
+            btn.textContent = `学習記録をリセット`;
+          }
+        }, 4000);
+        return;
+      }
+      btn.dataset.armed = `false`;
+      btn.classList.remove(`is-armed`);
+      btn.textContent = `学習記録をリセット`;
+
+      appState = cloneState(DEFAULT_STATE);
+      updateFilterButtonsUI();
+      updateHandbookUI();
+      updateDashboard();
+      renderQuestions();
+      persistAppState();
+    }
+
+    async function initApp() {
+      await loadAppState();
+      updateFilterButtonsUI();
+      updateHandbookUI();
+      updateDashboard();
+      renderQuestions();
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+          window.notebookAppApi.notifyAppReady();
+        }
+      } catch (e) {
+        // Ignore if not running inside host shim
+      }
+    }
+
+    initApp();
+  </script>
+</body>
+</html>
